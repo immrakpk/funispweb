@@ -1,0 +1,32 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="800" height="1000" viewBox="0 0 800 1000" role="img" aria-labelledby="ember-circuit-card-title ember-circuit-card-desc">
+  <title id="ember-circuit-card-title">Ember Circuit original concept artwork</title>
+  <desc id="ember-circuit-card-desc">Ember Circuit card art showing a compact furnace warrior with a dangerously bright reactor heart and vented limbs in a colossal descending foundry of chains, crucibles, molten channels, and black iron.</desc>
+  <defs>
+    <linearGradient id="ember-circuit-card-bg" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#03050B"/><stop offset=".5" stop-color="#090D1A"/><stop offset="1" stop-color="#FFD35A" stop-opacity=".16"/></linearGradient>
+    <radialGradient id="ember-circuit-card-atmosphere"><stop stop-color="#FF784A" stop-opacity=".2"/><stop offset="1" stop-color="#FF784A" stop-opacity="0"/></radialGradient>
+    <radialGradient id="ember-circuit-card-sun"><stop stop-color="#FFF2B0"/><stop offset=".34" stop-color="#FF784A"/><stop offset="1" stop-color="#FFD35A" stop-opacity=".08"/></radialGradient>
+    <linearGradient id="ember-circuit-card-beam"><stop stop-color="#FF784A" stop-opacity="0"/><stop offset="1" stop-color="#FF784A"/></linearGradient>
+    <linearGradient id="ember-circuit-card-glass"><stop stop-color="#FF784A" stop-opacity=".1"/><stop offset=".5" stop-color="#F5FBFF" stop-opacity=".65"/><stop offset="1" stop-color="#FFD35A" stop-opacity=".18"/></linearGradient>
+    <linearGradient id="ember-circuit-card-planet" x2="1" y2="1"><stop stop-color="#FF784A"/><stop offset=".5" stop-color="#FFD35A"/><stop offset="1" stop-color="#111633"/></linearGradient>
+    <linearGradient id="ember-circuit-card-ghost" y2="1"><stop stop-color="#FF784A" stop-opacity=".12"/><stop offset="1" stop-color="#FFD35A" stop-opacity=".55"/></linearGradient>
+    <linearGradient id="ember-circuit-card-trail"><stop stop-color="#FFD35A" stop-opacity="0"/><stop offset=".55" stop-color="#FFD35A"/><stop offset="1" stop-color="#FF784A"/></linearGradient>
+    <linearGradient id="ember-circuit-card-overlay"><stop stop-color="#03050B"/><stop offset="1" stop-color="#03050B" stop-opacity="0"/></linearGradient>
+    <linearGradient id="ember-circuit-card-bottom" x1="0" y1="1" x2="0" y2="0"><stop stop-color="#03050B"/><stop offset="1" stop-color="#03050B" stop-opacity="0"/></linearGradient>
+    <pattern id="ember-circuit-card-grid" width="72" height="72" patternUnits="userSpaceOnUse"><path d="M72 0H0V72" fill="none" stroke="#FFD35A" stroke-width="1" opacity=".1"/></pattern>
+    <filter id="ember-circuit-card-glow" x="-80%" y="-80%" width="260%" height="260%"><feGaussianBlur stdDeviation="6.4" result="blur"/><feMerge><feMergeNode in="blur"/><feMergeNode in="SourceGraphic"/></feMerge></filter>
+    <filter id="ember-circuit-card-hot" x="-100%" y="-100%" width="300%" height="300%"><feGaussianBlur stdDeviation="14.4" result="blur"/><feMerge><feMergeNode in="blur"/><feMergeNode in="SourceGraphic"/></feMerge></filter>
+  </defs>
+  <rect width="800" height="1000" fill="url(#ember-circuit-card-bg)"/>
+  <rect width="800" height="1000" fill="url(#ember-circuit-card-grid)" transform="skewX(-3)"/>
+  <ellipse cx="496" cy="430" rx="416" ry="560" fill="url(#ember-circuit-card-atmosphere)"/>
+  <g opacity=".75"><circle cx="620.2" cy="624" r="2.4" fill="#FFD35A" opacity="0.2"/><circle cx="495.8" cy="807" r="1.8" fill="#FFD35A" opacity="0.5"/><circle cx="226.1" cy="131.2" r="0.9" fill="#FFD35A" opacity="0.4"/><circle cx="410.5" cy="758.9" r="1.8" fill="#FFD35A" opacity="0.4"/><circle cx="741.8" cy="45.5" r="1.7" fill="#FFD35A" opacity="0.7"/><circle cx="113.8" cy="636.3" r="1.1" fill="#FFD35A" opacity="0.4"/><circle cx="432.1" cy="138.8" r="1.1" fill="#FFD35A" opacity="0.3"/><circle cx="715" cy="172.3" r="1.6" fill="#FFD35A" opacity="0.5"/><circle cx="111.3" cy="231.4" r="1.1" fill="#FFD35A" opacity="0.5"/><circle cx="83.7" cy="811.4" r="2.4" fill="#FFD35A" opacity="0.5"/><circle cx="377.6" cy="104.3" r="0.8" fill="#FFD35A" opacity="0.5"/><circle cx="309.1" cy="341.6" r="1.5" fill="#FFD35A" opacity="0.5"/><circle cx="58.6" cy="493.6" r="1.3" fill="#FFD35A" opacity="0.3"/><circle cx="493.9" cy="418" r="1.8" fill="#FFD35A" opacity="0.3"/><circle cx="243.7" cy="441.8" r="1.4" fill="#FFD35A" opacity="0.3"/><circle cx="11" cy="53.4" r="1.4" fill="#FFD35A" opacity="0.5"/><circle cx="236.7" cy="412.9" r="1.6" fill="#FFD35A" opacity="0.5"/><circle cx="148.1" cy="627.7" r="1.7" fill="#FFD35A" opacity="0.4"/><circle cx="345.5" cy="344.6" r="2.4" fill="#FFD35A" opacity="0.3"/><circle cx="510.7" cy="371.1" r="1.4" fill="#FFD35A" opacity="0.2"/><circle cx="640.1" cy="315.1" r="1.4" fill="#FFD35A" opacity="0.3"/><circle cx="55.3" cy="329.5" r="1.8" fill="#FFD35A" opacity="0.2"/></g>
+  <g><path d="M0 1000V280l96 130 80 -180 112 220 112 -330 128 280 128 -120 144 200V1000z" fill="#120A09" stroke="#FF784A" stroke-opacity=".22" stroke-width="3"/>
+    <ellipse cx="476.8" cy="520" rx="88" ry="110" fill="none" stroke="#FF784A" stroke-width="4" opacity="0.24"/><ellipse cx="476.8" cy="520" rx="152" ry="190" fill="none" stroke="#FF784A" stroke-width="6" opacity="0.38"/><ellipse cx="476.8" cy="520" rx="224" ry="280" fill="none" stroke="#FF784A" stroke-width="8" opacity="0.52"/>
+    <path d="M380.8 380l56 -100h80l56 100 64 90 -32 320h-224l-32 -320z" fill="#171213" stroke="#FFD35A" stroke-width="5"/>
+    <circle cx="476.8" cy="550" r="60" fill="#FF784A" filter="url(#ember-circuit-card-hot)"/>
+    <path d="M432.8 550l44 -90 44 90 -44 100z" fill="#FFF4C9"/>
+    <path d="M388.8 850l-40 160m216 -160l40 160" stroke="#FF784A" stroke-width="18"/>
+    <path d="M144 1000q32 -170 64 0z" fill="#FFD35A" opacity=".38" filter="url(#ember-circuit-card-hot)"/><path d="M248 1000q32 -250 64 0z" fill="#FF784A" opacity=".38" filter="url(#ember-circuit-card-hot)"/><path d="M352 1000q32 -330 64 0z" fill="#FFD35A" opacity=".38" filter="url(#ember-circuit-card-hot)"/><path d="M624 1000q32 -170 64 0z" fill="#FF784A" opacity=".38" filter="url(#ember-circuit-card-hot)"/><path d="M720 1000q32 -250 64 0z" fill="#FFD35A" opacity=".38" filter="url(#ember-circuit-card-hot)"/></g>
+  <rect y="720" width="800" height="280" fill="url(#ember-circuit-card-bottom)" opacity=".56"/>
+  <path d="M28 80V35H80M720 965H772V920" fill="none" stroke="#FF784A" stroke-width="2.4" opacity=".46"/>
+</svg>

@@ -1,0 +1,19 @@
+{
+  "name": "FunISP — Publishing Worlds Worth Entering",
+  "short_name": "FunISP",
+  "description": "Explore imaginative game worlds in the FunISP publishing signal archive.",
+  "id": "./",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "background_color": "#03060a",
+  "theme_color": "#03060a",
+  "icons": [
+    {
+      "src": "images/brand/favicon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any"
+    }
+  ]
+}

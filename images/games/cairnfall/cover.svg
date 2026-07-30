@@ -1,0 +1,37 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="800" height="1200" viewBox="0 0 800 1200" role="img" aria-labelledby="cairnfall-cover-title cairnfall-cover-desc">
+  <title id="cairnfall-cover-title">Cairnfall original concept artwork</title>
+  <desc id="cairnfall-cover-desc">Cairnfall cover art showing a tiny mountaineer beside a warm stone cairn on a fragmented floating peak against a vast alpine shelf above blue cloud seas, windblown snow and distant suspended mountains.</desc>
+  <defs>
+    <linearGradient id="cairnfall-cover-bg" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#03050B"/><stop offset=".5" stop-color="#090D1A"/><stop offset="1" stop-color="#8BD8E8" stop-opacity=".16"/></linearGradient>
+    <radialGradient id="cairnfall-cover-atmosphere"><stop stop-color="#FFB45E" stop-opacity=".2"/><stop offset="1" stop-color="#FFB45E" stop-opacity="0"/></radialGradient>
+    <radialGradient id="cairnfall-cover-sun"><stop stop-color="#FFF2B0"/><stop offset=".34" stop-color="#FFB45E"/><stop offset="1" stop-color="#8BD8E8" stop-opacity=".08"/></radialGradient>
+    <linearGradient id="cairnfall-cover-beam"><stop stop-color="#FFB45E" stop-opacity="0"/><stop offset="1" stop-color="#FFB45E"/></linearGradient>
+    <linearGradient id="cairnfall-cover-glass"><stop stop-color="#FFB45E" stop-opacity=".1"/><stop offset=".5" stop-color="#F5FBFF" stop-opacity=".65"/><stop offset="1" stop-color="#8BD8E8" stop-opacity=".18"/></linearGradient>
+    <linearGradient id="cairnfall-cover-planet" x2="1" y2="1"><stop stop-color="#FFB45E"/><stop offset=".5" stop-color="#8BD8E8"/><stop offset="1" stop-color="#111633"/></linearGradient>
+    <linearGradient id="cairnfall-cover-ghost" y2="1"><stop stop-color="#FFB45E" stop-opacity=".12"/><stop offset="1" stop-color="#8BD8E8" stop-opacity=".55"/></linearGradient>
+    <linearGradient id="cairnfall-cover-trail"><stop stop-color="#8BD8E8" stop-opacity="0"/><stop offset=".55" stop-color="#8BD8E8"/><stop offset="1" stop-color="#FFB45E"/></linearGradient>
+    <linearGradient id="cairnfall-cover-overlay"><stop stop-color="#03050B"/><stop offset="1" stop-color="#03050B" stop-opacity="0"/></linearGradient>
+    <linearGradient id="cairnfall-cover-bottom" x1="0" y1="1" x2="0" y2="0"><stop stop-color="#03050B"/><stop offset="1" stop-color="#03050B" stop-opacity="0"/></linearGradient>
+    <pattern id="cairnfall-cover-grid" width="72" height="72" patternUnits="userSpaceOnUse"><path d="M72 0H0V72" fill="none" stroke="#FFB45E" stroke-width="1" opacity=".1"/></pattern>
+    <filter id="cairnfall-cover-glow" x="-80%" y="-80%" width="260%" height="260%"><feGaussianBlur stdDeviation="6.4" result="blur"/><feMerge><feMergeNode in="blur"/><feMergeNode in="SourceGraphic"/></feMerge></filter>
+    <filter id="cairnfall-cover-hot" x="-100%" y="-100%" width="300%" height="300%"><feGaussianBlur stdDeviation="14.4" result="blur"/><feMerge><feMergeNode in="blur"/><feMergeNode in="SourceGraphic"/></feMerge></filter>
+  </defs>
+  <rect width="800" height="1200" fill="url(#cairnfall-cover-bg)"/>
+  <rect width="800" height="1200" fill="url(#cairnfall-cover-grid)" transform="skewX(-1.6)"/>
+  <ellipse cx="520" cy="516" rx="416" ry="672" fill="url(#cairnfall-cover-atmosphere)"/>
+  <g opacity=".75"><circle cx="584.6" cy="883.3" r="2.4" fill="#FFB45E" opacity="0.6"/><circle cx="539.6" cy="368.7" r="0.8" fill="#FFB45E" opacity="0.2"/><circle cx="736.6" cy="28.5" r="1.2" fill="#FFB45E" opacity="0.2"/><circle cx="523.7" cy="788.8" r="1.5" fill="#FFB45E" opacity="0.5"/><circle cx="241.8" cy="932.7" r="1.8" fill="#FFB45E" opacity="0.7"/><circle cx="195.3" cy="782.3" r="1.4" fill="#FFB45E" opacity="0.3"/><circle cx="180.4" cy="553.7" r="1.7" fill="#FFB45E" opacity="0.6"/><circle cx="555.2" cy="754.9" r="0.7" fill="#FFB45E" opacity="0.2"/><circle cx="719.9" cy="589.1" r="1.8" fill="#FFB45E" opacity="0.4"/><circle cx="514.7" cy="870.8" r="2.4" fill="#FFB45E" opacity="0.4"/><circle cx="155.1" cy="555.1" r="1.7" fill="#FFB45E" opacity="0.4"/><circle cx="312.6" cy="764.5" r="1.8" fill="#FFB45E" opacity="0.2"/><circle cx="675.4" cy="900.3" r="1.5" fill="#FFB45E" opacity="0.7"/><circle cx="701.2" cy="483" r="1.4" fill="#FFB45E" opacity="0.3"/><circle cx="650.4" cy="331.6" r="1" fill="#FFB45E" opacity="0.5"/><circle cx="91.4" cy="557.4" r="1.3" fill="#FFB45E" opacity="0.6"/><circle cx="686.9" cy="741.8" r="1.6" fill="#FFB45E" opacity="0.4"/><circle cx="593.9" cy="918.8" r="0.7" fill="#FFB45E" opacity="0.6"/><circle cx="233.8" cy="870" r="2.4" fill="#FFB45E" opacity="0.2"/><circle cx="95.6" cy="170.3" r="1.1" fill="#FFB45E" opacity="0.6"/><circle cx="27.6" cy="337.7" r="0.9" fill="#FFB45E" opacity="0.4"/><circle cx="608.5" cy="125.2" r="1.2" fill="#FFB45E" opacity="0.7"/></g>
+  <g><circle cx="624" cy="240" r="80" fill="#8BD8E8" opacity=".13"/>
+    <polygon points="0,948 176,408 304,696 448,192 616,744 800,360 800,1200 0,1200" fill="#101829" stroke="#8BD8E8" stroke-opacity=".25" stroke-width="3"/>
+    <polygon points="272,792 448,192 504,576 560,672 416,600" fill="#CBE2E8" opacity=".55"/>
+    <polygon points="368,444 448,192 496,516 440,432" fill="#F6FCFF" opacity=".8"/>
+    <path d="M0 960 C224 816,352 1104,800 876V1200H0z" fill="#070A12"/>
+    <g filter="url(#cairnfall-cover-glow)">
+      <ellipse cx="478.4" cy="888" rx="40" ry="26.4" fill="#FFB45E" opacity=".2"/>
+      <ellipse cx="478.4" cy="840" rx="28.8" ry="21.6" fill="#514B49" stroke="#FFB45E" stroke-opacity=".7"/><ellipse cx="483.2" cy="798" rx="24.8" ry="21.6" fill="#514B49" stroke="#FFB45E" stroke-opacity=".7"/><ellipse cx="478.4" cy="756" rx="20.8" ry="21.6" fill="#514B49" stroke="#FFB45E" stroke-opacity=".7"/><ellipse cx="483.2" cy="714" rx="16.8" ry="21.6" fill="#FFB45E" stroke="#FFB45E" stroke-opacity=".7"/>
+    </g>
+    <path d="M350.4 876q32 -108 64 0" fill="none" stroke="#8BD8E8" stroke-width="5"/>
+    <circle cx="382.4" cy="744" r="9.6" fill="#FFB45E"/>
+    <path d="M382.4 762v90l-20 72m20 -66l28 60" stroke="#EAF5F7" stroke-width="5" fill="none"/></g>
+  <rect y="864" width="800" height="336" fill="url(#cairnfall-cover-bottom)" opacity=".56"/>
+  <path d="M28 96V42H80M720 1158H772V1104" fill="none" stroke="#FFB45E" stroke-width="2.4" opacity=".46"/>
+</svg>

@@ -1,0 +1,137 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta name="theme-color" content="#03060a">
+    <meta name="color-scheme" content="dark">
+    <meta name="description" content="Browser-based development validator for the FunISP JSON game catalog.">
+    <meta name="robots" content="noindex, nofollow">
+    <link rel="icon" href="images/brand/favicon.svg" type="image/svg+xml">
+    <link rel="stylesheet" href="css/reset.css">
+    <link rel="stylesheet" href="css/tokens.css">
+    <link rel="stylesheet" href="css/base.css">
+    <link rel="stylesheet" href="css/layout.css">
+    <link rel="stylesheet" href="css/components.css">
+    <link rel="stylesheet" href="css/pages.css">
+    <link rel="stylesheet" href="css/animations.css">
+    <link rel="stylesheet" href="css/responsive.css">
+    <link rel="stylesheet" href="css/accessibility.css">
+    <title>Catalog Signal Validator — FunISP</title>
+    <script type="module" src="js/app.js"></script>
+  </head>
+  <body data-page="validate">
+    <a class="skip-link" href="#main-content">Skip to main content</a>
+
+    <header class="site-header" data-site-header>
+      <nav class="site-nav shell shell--wide" aria-label="Primary">
+        <a class="brand" href="index.html" aria-label="FunISP home">
+          <img class="brand__wordmark" src="images/brand/logo.svg" width="178" height="48" alt="FunISP">
+        </a>
+        <div class="site-menu" id="site-navigation" data-nav-panel>
+          <a href="index.html">Home</a>
+          <a href="games.html">Games</a>
+          <a href="index.html#publishing">Publishing</a>
+          <a href="contact.html">Contact</a>
+        </div>
+        <div class="nav-actions">
+          <button class="icon-button motion-toggle" type="button" data-motion-toggle aria-pressed="true" aria-label="Turn off ambient motion">
+            <span class="motion-toggle__glyph" aria-hidden="true"></span>
+            <span class="motion-toggle__label">Motion on</span>
+          </button>
+          <button class="icon-button nav-toggle" type="button" data-nav-toggle aria-controls="site-navigation" aria-expanded="false">
+            <span class="nav-toggle__lines" aria-hidden="true"></span>
+            <span class="sr-only">Open navigation</span>
+          </button>
+        </div>
+      </nav>
+    </header>
+
+    <main id="main-content">
+      <header class="page-hero page-hero--validator">
+        <div class="shell shell--wide page-hero__layout">
+          <div>
+            <p class="eyebrow">Development instrument / local check</p>
+            <h1>Catalog signal <em>validator.</em></h1>
+          </div>
+          <div class="page-hero__side">
+            <p>Run a browser-only audit against <code>data/games.json</code> before committing catalog changes. Nothing is uploaded.</p>
+          </div>
+        </div>
+      </header>
+
+      <section class="section validator-section" aria-labelledby="validator-title">
+        <div class="shell shell--wide validator-layout" data-validator-root>
+          <aside class="validator-checklist">
+            <p class="eyebrow">Audit profile</p>
+            <h2 id="validator-title">Preflight checks</h2>
+            <ul class="check-list">
+              <li>JSON loads and parses</li>
+              <li>Required fields are present</li>
+              <li>IDs and slugs are unique</li>
+              <li>Status values are controlled</li>
+              <li>Colors and local asset paths are plausible</li>
+              <li>Optional fields use expected types</li>
+            </ul>
+            <button class="button button--primary" type="button" data-run-validation>Run catalog preflight</button>
+            <p class="field-hint">For local use, open the site through an HTTP server rather than <code>file://</code> so the browser can fetch JSON.</p>
+          </aside>
+
+          <div class="validator-console">
+            <div class="validator-console__bar">
+              <span>data/games.json</span>
+              <span>read-only</span>
+            </div>
+            <div class="validator-console__summary" data-validator-summary role="status" aria-live="polite">
+              <span class="signal-loader__core" aria-hidden="true"></span>
+              <div>
+                <strong>Preflight standing by</strong>
+                <p>Start the audit to inspect the current catalog signal.</p>
+              </div>
+            </div>
+            <ol class="validator-results" data-validator-results aria-label="Catalog validation results"></ol>
+            <noscript>
+              <div class="notice notice--warning">
+                <strong>JavaScript is required for catalog validation.</strong>
+                <p>The validator reads and checks the JSON locally in your browser.</p>
+              </div>
+            </noscript>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <footer class="site-footer">
+      <div class="shell shell--wide">
+        <div class="footer-grid">
+          <div class="footer-intro">
+            <a class="brand" href="index.html" aria-label="FunISP home">
+              <img class="brand__wordmark" src="images/brand/logo.svg" width="178" height="48" alt="FunISP">
+            </a>
+            <p>Development utility for the JSON-driven FunISP signal archive.</p>
+          </div>
+          <nav class="footer-nav" aria-label="Developer links">
+            <h2>Archive</h2>
+            <ul class="stack" role="list">
+              <li><a href="games.html">View catalog</a></li>
+              <li><a href="data/games.json">Open raw JSON</a></li>
+              <li><a href="index.html">Return home</a></li>
+            </ul>
+          </nav>
+          <nav class="footer-nav" aria-label="Support">
+            <h2>Support</h2>
+            <ul class="stack" role="list">
+              <li><a href="contact.html">Contact</a></li>
+              <li><a href="mailto:support@funisp.com">support@funisp.com</a></li>
+              <li><a href="privacy.html">Privacy</a></li>
+            </ul>
+          </nav>
+        </div>
+        <div class="footer-base">
+          <p>© <span data-current-year>2026</span> FunISP. All rights reserved.</p>
+          <p>Validator / browser-only</p>
+        </div>
+      </div>
+    </footer>
+  </body>
+</html>

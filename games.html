@@ -1,0 +1,209 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta name="theme-color" content="#03060a">
+    <meta name="color-scheme" content="dark">
+    <meta name="description" content="Explore the FunISP signal archive: imaginative game concepts across strategy, action, puzzles, cozy worlds, racing, and more.">
+    <link rel="canonical" href="https://funisp.com/games.html">
+    <meta property="og:type" content="website">
+    <meta property="og:site_name" content="FunISP">
+    <meta property="og:title" content="Games Archive — FunISP">
+    <meta property="og:description" content="Search, filter, and explore the worlds in the FunISP game archive.">
+    <meta property="og:url" content="https://funisp.com/games.html">
+    <meta property="og:image" content="https://funisp.com/images/open-graph.png">
+    <meta property="og:image:type" content="image/png">
+    <meta property="og:image:width" content="1200">
+    <meta property="og:image:height" content="630">
+    <meta property="og:image:alt" content="FunISP signal archive filled with game worlds">
+    <meta name="twitter:card" content="summary_large_image">
+    <meta name="twitter:title" content="Games Archive — FunISP">
+    <meta name="twitter:description" content="Search, filter, and explore the worlds in the FunISP game archive.">
+    <meta name="twitter:image" content="https://funisp.com/images/open-graph.png">
+    <link rel="icon" href="images/brand/favicon.svg" type="image/svg+xml">
+    <link rel="manifest" href="manifest.webmanifest">
+    <link rel="stylesheet" href="css/reset.css">
+    <link rel="stylesheet" href="css/tokens.css">
+    <link rel="stylesheet" href="css/base.css">
+    <link rel="stylesheet" href="css/layout.css">
+    <link rel="stylesheet" href="css/components.css">
+    <link rel="stylesheet" href="css/pages.css">
+    <link rel="stylesheet" href="css/animations.css">
+    <link rel="stylesheet" href="css/responsive.css">
+    <link rel="stylesheet" href="css/accessibility.css">
+    <title>Games Archive — FunISP</title>
+    <script type="module" src="js/app.js"></script>
+  </head>
+  <body data-page="games">
+    <a class="skip-link" href="#main-content">Skip to main content</a>
+
+    <header class="site-header" data-site-header>
+      <nav class="site-nav shell shell--wide" aria-label="Primary">
+        <a class="brand" href="index.html" aria-label="FunISP home">
+          <img class="brand__wordmark" src="images/brand/logo.svg" width="178" height="48" alt="FunISP">
+        </a>
+        <div class="site-menu" id="site-navigation" data-nav-panel>
+          <a href="index.html">Home</a>
+          <a href="games.html" aria-current="page">Games</a>
+          <a href="index.html#publishing">Publishing</a>
+          <a href="contact.html">Contact</a>
+        </div>
+        <div class="nav-actions">
+          <button class="icon-button motion-toggle" type="button" data-motion-toggle aria-pressed="true" aria-label="Turn off ambient motion">
+            <span class="motion-toggle__glyph" aria-hidden="true"></span>
+            <span class="motion-toggle__label">Motion on</span>
+          </button>
+          <button class="icon-button nav-toggle" type="button" data-nav-toggle aria-controls="site-navigation" aria-expanded="false">
+            <span class="nav-toggle__lines" aria-hidden="true"></span>
+            <span class="sr-only">Open navigation</span>
+          </button>
+        </div>
+      </nav>
+    </header>
+
+    <main id="main-content">
+      <header class="page-hero page-hero--catalog">
+        <div class="shell shell--wide page-hero__layout">
+          <div>
+            <p class="eyebrow">Signal archive / live index</p>
+            <h1>Choose your next <em>world.</em></h1>
+          </div>
+          <div class="page-hero__side">
+            <p>Every entry is read from one catalog signal. Search a title, isolate a genre, or let chance choose your coordinates.</p>
+            <p class="concept-note"><span aria-hidden="true">◇</span> Current entries are original demonstration concepts unless marked otherwise.</p>
+          </div>
+        </div>
+      </header>
+
+      <section class="catalog-section section section--flush-top" aria-labelledby="catalog-heading">
+        <div class="shell shell--wide">
+          <h2 class="sr-only" id="catalog-heading">Filter and browse games</h2>
+
+          <form class="catalog-console" data-catalog-controls role="search">
+            <div class="catalog-console__search">
+              <label for="catalog-search">Search the archive</label>
+              <div class="search-field">
+                <span class="search-field__glyph" aria-hidden="true"></span>
+                <input id="catalog-search" name="q" type="search" inputmode="search" autocomplete="off" placeholder="Title, genre, mechanic, developer…" aria-describedby="search-hint">
+                <kbd aria-hidden="true">/</kbd>
+              </div>
+              <p class="field-hint" id="search-hint">Searches titles, descriptions, genres, platforms, tags, and developers.</p>
+            </div>
+
+            <fieldset class="catalog-console__filters">
+              <legend class="sr-only">Catalog filters</legend>
+              <div class="field">
+                <label for="genre-filter">Genre</label>
+                <select id="genre-filter" name="genre">
+                  <option value="">All genres</option>
+                </select>
+              </div>
+              <div class="field">
+                <label for="platform-filter">Platform</label>
+                <select id="platform-filter" name="platform">
+                  <option value="">All platforms</option>
+                </select>
+              </div>
+              <div class="field">
+                <label for="status-filter">Status</label>
+                <select id="status-filter" name="status">
+                  <option value="">All statuses</option>
+                </select>
+              </div>
+            </fieldset>
+
+            <div class="catalog-console__utility">
+              <div class="field">
+                <label for="catalog-sort">Sort by</label>
+                <select id="catalog-sort" name="sort">
+                  <option value="featured">Featured</option>
+                  <option value="newest">Newest</option>
+                  <option value="oldest">Oldest</option>
+                  <option value="title-asc">Title A–Z</option>
+                  <option value="title-desc">Title Z–A</option>
+                  <option value="coming-soon">Coming soon</option>
+                  <option value="released">Released</option>
+                </select>
+              </div>
+              <div class="field field--short">
+                <label for="page-size">Per page</label>
+                <select id="page-size" name="size">
+                  <option value="8" selected>8</option>
+                  <option value="12">12</option>
+                  <option value="20">20</option>
+                </select>
+              </div>
+            </div>
+          </form>
+
+          <div class="catalog-statusbar">
+            <div>
+              <p class="results-summary" data-results-summary role="status" aria-live="polite">Connecting to the archive…</p>
+              <div class="filter-chips" data-active-filters aria-label="Active filters"></div>
+            </div>
+            <div class="cluster catalog-statusbar__actions">
+              <button class="text-control" type="button" data-clear-filters disabled>Clear filters</button>
+              <button class="button button--compact button--amber" type="button" data-random-game disabled>
+                Surprise me <span aria-hidden="true">✦</span>
+              </button>
+            </div>
+          </div>
+
+          <div data-catalog-state>
+            <div class="game-grid" data-catalog-grid aria-live="polite" aria-busy="true">
+              <div class="signal-loader signal-loader--panel" role="status">
+                <span class="signal-loader__core" aria-hidden="true"></span>
+                <div>
+                  <strong>Archive handshake in progress</strong>
+                  <span>Loading catalog data from the primary signal…</span>
+                </div>
+              </div>
+            </div>
+            <div data-catalog-pagination></div>
+          </div>
+
+          <noscript>
+            <div class="notice notice--warning">
+              <strong>The game index needs JavaScript to read its catalog.</strong>
+              <p>Enable JavaScript to search and filter the archive. The rest of the site and <a href="contact.html">FunISP contact information</a> remain available.</p>
+            </div>
+          </noscript>
+        </div>
+      </section>
+    </main>
+
+    <footer class="site-footer">
+      <div class="shell shell--wide">
+        <div class="footer-grid">
+          <div class="footer-intro">
+            <a class="brand" href="index.html" aria-label="FunISP home">
+              <img class="brand__wordmark" src="images/brand/logo.svg" width="178" height="48" alt="FunISP">
+            </a>
+            <p>An emerging publisher amplifying imaginative games, unusual worlds, and reasons to play beyond the first spark.</p>
+          </div>
+          <nav class="footer-nav" aria-label="Explore">
+            <h2>Explore</h2>
+            <ul class="stack" role="list">
+              <li><a href="index.html">Home</a></li>
+              <li><a href="games.html" aria-current="page">Games archive</a></li>
+              <li><a href="index.html#publishing">Publishing</a></li>
+            </ul>
+          </nav>
+          <nav class="footer-nav" aria-label="Contact and policies">
+            <h2>Signal desk</h2>
+            <ul class="stack" role="list">
+              <li><a href="contact.html">Contact</a></li>
+              <li><a href="mailto:support@funisp.com">support@funisp.com</a></li>
+              <li><a href="privacy.html">Privacy</a></li>
+            </ul>
+          </nav>
+        </div>
+        <div class="footer-base">
+          <p>© <span data-current-year>2026</span> FunISP. All rights reserved.</p>
+          <p><span class="live-dot" aria-hidden="true"></span> Signal active. New worlds incoming.</p>
+        </div>
+      </div>
+    </footer>
+  </body>
+</html>

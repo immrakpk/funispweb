@@ -1,0 +1,33 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="800" height="1200" viewBox="0 0 800 1200" role="img" aria-labelledby="veilshot-cover-title veilshot-cover-desc">
+  <title id="veilshot-cover-title">Veilshot original concept artwork</title>
+  <desc id="veilshot-cover-desc">Veilshot cover art showing a hooded archer threading a luminous arrow-line between towers made of shadow against a masked city beneath a living eclipse, narrow roofs and magenta light seams.</desc>
+  <defs>
+    <linearGradient id="veilshot-cover-bg" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#03050B"/><stop offset=".5" stop-color="#090D1A"/><stop offset="1" stop-color="#7A6CFF" stop-opacity=".16"/></linearGradient>
+    <radialGradient id="veilshot-cover-atmosphere"><stop stop-color="#FF4F9D" stop-opacity=".2"/><stop offset="1" stop-color="#FF4F9D" stop-opacity="0"/></radialGradient>
+    <radialGradient id="veilshot-cover-sun"><stop stop-color="#FFF2B0"/><stop offset=".34" stop-color="#FF4F9D"/><stop offset="1" stop-color="#7A6CFF" stop-opacity=".08"/></radialGradient>
+    <linearGradient id="veilshot-cover-beam"><stop stop-color="#FF4F9D" stop-opacity="0"/><stop offset="1" stop-color="#FF4F9D"/></linearGradient>
+    <linearGradient id="veilshot-cover-glass"><stop stop-color="#FF4F9D" stop-opacity=".1"/><stop offset=".5" stop-color="#F5FBFF" stop-opacity=".65"/><stop offset="1" stop-color="#7A6CFF" stop-opacity=".18"/></linearGradient>
+    <linearGradient id="veilshot-cover-planet" x2="1" y2="1"><stop stop-color="#FF4F9D"/><stop offset=".5" stop-color="#7A6CFF"/><stop offset="1" stop-color="#111633"/></linearGradient>
+    <linearGradient id="veilshot-cover-ghost" y2="1"><stop stop-color="#FF4F9D" stop-opacity=".12"/><stop offset="1" stop-color="#7A6CFF" stop-opacity=".55"/></linearGradient>
+    <linearGradient id="veilshot-cover-trail"><stop stop-color="#7A6CFF" stop-opacity="0"/><stop offset=".55" stop-color="#7A6CFF"/><stop offset="1" stop-color="#FF4F9D"/></linearGradient>
+    <linearGradient id="veilshot-cover-overlay"><stop stop-color="#03050B"/><stop offset="1" stop-color="#03050B" stop-opacity="0"/></linearGradient>
+    <linearGradient id="veilshot-cover-bottom" x1="0" y1="1" x2="0" y2="0"><stop stop-color="#03050B"/><stop offset="1" stop-color="#03050B" stop-opacity="0"/></linearGradient>
+    <pattern id="veilshot-cover-grid" width="72" height="72" patternUnits="userSpaceOnUse"><path d="M72 0H0V72" fill="none" stroke="#FF4F9D" stroke-width="1" opacity=".1"/></pattern>
+    <filter id="veilshot-cover-glow" x="-80%" y="-80%" width="260%" height="260%"><feGaussianBlur stdDeviation="6.4" result="blur"/><feMerge><feMergeNode in="blur"/><feMergeNode in="SourceGraphic"/></feMerge></filter>
+    <filter id="veilshot-cover-hot" x="-100%" y="-100%" width="300%" height="300%"><feGaussianBlur stdDeviation="14.4" result="blur"/><feMerge><feMergeNode in="blur"/><feMergeNode in="SourceGraphic"/></feMerge></filter>
+  </defs>
+  <rect width="800" height="1200" fill="url(#veilshot-cover-bg)"/>
+  <rect width="800" height="1200" fill="url(#veilshot-cover-grid)" transform="skewX(-1.6)"/>
+  <ellipse cx="520" cy="516" rx="416" ry="672" fill="url(#veilshot-cover-atmosphere)"/>
+  <g opacity=".75"><circle cx="399.2" cy="136.1" r="2.4" fill="#FF4F9D" opacity="0.4"/><circle cx="656.9" cy="965.1" r="0.8" fill="#FF4F9D" opacity="0.2"/><circle cx="24.5" cy="327" r="0.9" fill="#FF4F9D" opacity="0.5"/><circle cx="145.2" cy="371.6" r="1.1" fill="#FF4F9D" opacity="0.4"/><circle cx="686" cy="606.5" r="1.8" fill="#FF4F9D" opacity="0.3"/><circle cx="203.4" cy="582.2" r="1.8" fill="#FF4F9D" opacity="0.3"/><circle cx="663.2" cy="595.7" r="1.3" fill="#FF4F9D" opacity="0.3"/><circle cx="291.5" cy="76.6" r="1.5" fill="#FF4F9D" opacity="0.7"/><circle cx="331.4" cy="536.1" r="1.9" fill="#FF4F9D" opacity="0.3"/><circle cx="100.5" cy="208.9" r="2.4" fill="#FF4F9D" opacity="0.3"/><circle cx="144.8" cy="4.1" r="1.9" fill="#FF4F9D" opacity="0.4"/><circle cx="436.9" cy="877.3" r="1.4" fill="#FF4F9D" opacity="0.4"/><circle cx="566.8" cy="167" r="1.4" fill="#FF4F9D" opacity="0.3"/><circle cx="376.4" cy="108.3" r="1.8" fill="#FF4F9D" opacity="0.5"/><circle cx="608.2" cy="420.4" r="0.9" fill="#FF4F9D" opacity="0.7"/><circle cx="52.2" cy="446.9" r="1.1" fill="#FF4F9D" opacity="0.2"/><circle cx="306.8" cy="837.8" r="1.7" fill="#FF4F9D" opacity="0.7"/><circle cx="371.2" cy="846.2" r="0.9" fill="#FF4F9D" opacity="0.4"/><circle cx="487.8" cy="614.4" r="2.4" fill="#FF4F9D" opacity="0.3"/><circle cx="662.3" cy="974" r="1.8" fill="#FF4F9D" opacity="0.2"/><circle cx="210" cy="887.8" r="1.2" fill="#FF4F9D" opacity="0.5"/><circle cx="363.1" cy="367.5" r="1.3" fill="#FF4F9D" opacity="0.5"/></g>
+  <g><circle cx="534.4" cy="300" r="144" fill="#7A6CFF" opacity=".28" filter="url(#veilshot-cover-glow)"/>
+    <circle cx="514.4" cy="264" r="136" fill="#03040B"/>
+    <path d="M0 900L112 504l80 144 104 -324 104 372 96 -192 112 240 112 -348L800 696V1200H0z" fill="#080A15" stroke="#7A6CFF" stroke-opacity=".32" stroke-width="3"/>
+    <path d="M216 792q32 -156 72 0l32 216h-136z" fill="#03040B" stroke="#FF4F9D" stroke-width="3"/>
+    <circle cx="272" cy="648" r="13.6" fill="#080A15"/>
+    <path d="M296 732Q424 588 632 444" fill="none" stroke="#FF4F9D" stroke-width="5" opacity="0.95" filter="url(#veilshot-cover-glow)"/>
+    <path d="M312 732l-52 -33.6 24 72" fill="none" stroke="#FF4F9D" stroke-width="4"/>
+    <path d="M632 444l-28 -42m28 42l-3.2 66" stroke="#FF4F9D" stroke-width="4"/></g>
+  <rect y="864" width="800" height="336" fill="url(#veilshot-cover-bottom)" opacity=".56"/>
+  <path d="M28 96V42H80M720 1158H772V1104" fill="none" stroke="#FF4F9D" stroke-width="2.4" opacity=".46"/>
+</svg>

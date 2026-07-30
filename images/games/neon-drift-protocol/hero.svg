@@ -1,0 +1,45 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1600" height="900" viewBox="0 0 1600 900" role="img" aria-labelledby="neon-drift-protocol-hero-title neon-drift-protocol-hero-desc">
+  <title id="neon-drift-protocol-hero-title">Neon Drift Protocol original concept artwork</title>
+  <desc id="neon-drift-protocol-hero-desc">Wide Neon Drift Protocol artwork showing a razor-low electric racing machine carving through a self-reconfiguring elevated highway in a dense midnight megacity of folding road segments, cyan lane energy, and violet tower haze.</desc>
+  <defs>
+    <linearGradient id="neon-drift-protocol-hero-bg" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#03050B"/><stop offset=".5" stop-color="#090D1A"/><stop offset="1" stop-color="#9B5CFF" stop-opacity=".16"/></linearGradient>
+    <radialGradient id="neon-drift-protocol-hero-atmosphere"><stop stop-color="#35F2FF" stop-opacity=".2"/><stop offset="1" stop-color="#35F2FF" stop-opacity="0"/></radialGradient>
+    <radialGradient id="neon-drift-protocol-hero-sun"><stop stop-color="#FFF2B0"/><stop offset=".34" stop-color="#35F2FF"/><stop offset="1" stop-color="#9B5CFF" stop-opacity=".08"/></radialGradient>
+    <linearGradient id="neon-drift-protocol-hero-beam"><stop stop-color="#35F2FF" stop-opacity="0"/><stop offset="1" stop-color="#35F2FF"/></linearGradient>
+    <linearGradient id="neon-drift-protocol-hero-glass"><stop stop-color="#35F2FF" stop-opacity=".1"/><stop offset=".5" stop-color="#F5FBFF" stop-opacity=".65"/><stop offset="1" stop-color="#9B5CFF" stop-opacity=".18"/></linearGradient>
+    <linearGradient id="neon-drift-protocol-hero-planet" x2="1" y2="1"><stop stop-color="#35F2FF"/><stop offset=".5" stop-color="#9B5CFF"/><stop offset="1" stop-color="#111633"/></linearGradient>
+    <linearGradient id="neon-drift-protocol-hero-ghost" y2="1"><stop stop-color="#35F2FF" stop-opacity=".12"/><stop offset="1" stop-color="#9B5CFF" stop-opacity=".55"/></linearGradient>
+    <linearGradient id="neon-drift-protocol-hero-trail"><stop stop-color="#9B5CFF" stop-opacity="0"/><stop offset=".55" stop-color="#9B5CFF"/><stop offset="1" stop-color="#35F2FF"/></linearGradient>
+    <linearGradient id="neon-drift-protocol-hero-overlay"><stop stop-color="#03050B"/><stop offset="1" stop-color="#03050B" stop-opacity="0"/></linearGradient>
+    <linearGradient id="neon-drift-protocol-hero-bottom" x1="0" y1="1" x2="0" y2="0"><stop stop-color="#03050B"/><stop offset="1" stop-color="#03050B" stop-opacity="0"/></linearGradient>
+    <pattern id="neon-drift-protocol-hero-grid" width="81" height="81" patternUnits="userSpaceOnUse"><path d="M81 0H0V81" fill="none" stroke="#9B5CFF" stroke-width="1" opacity=".1"/></pattern>
+    <filter id="neon-drift-protocol-hero-glow" x="-80%" y="-80%" width="260%" height="260%"><feGaussianBlur stdDeviation="7.2" result="blur"/><feMerge><feMergeNode in="blur"/><feMergeNode in="SourceGraphic"/></feMerge></filter>
+    <filter id="neon-drift-protocol-hero-hot" x="-100%" y="-100%" width="300%" height="300%"><feGaussianBlur stdDeviation="16.2" result="blur"/><feMerge><feMergeNode in="blur"/><feMergeNode in="SourceGraphic"/></feMerge></filter>
+  </defs>
+  <rect width="1600" height="900" fill="url(#neon-drift-protocol-hero-bg)"/>
+  <rect width="1600" height="900" fill="url(#neon-drift-protocol-hero-grid)" transform="skewX(-0.20000000000000018)"/>
+  <ellipse cx="1088" cy="387" rx="832" ry="504" fill="url(#neon-drift-protocol-hero-atmosphere)"/>
+  <g opacity=".75"><circle cx="1421.3" cy="63.2" r="2.4" fill="#9B5CFF" opacity="0.7"/><circle cx="311.7" cy="673.5" r="1.3" fill="#9B5CFF" opacity="0.4"/><circle cx="433.2" cy="509.6" r="1.9" fill="#9B5CFF" opacity="0.6"/><circle cx="806.7" cy="25.3" r="0.8" fill="#9B5CFF" opacity="0.4"/><circle cx="1234.9" cy="274.5" r="1.3" fill="#9B5CFF" opacity="0.7"/><circle cx="480.3" cy="47.4" r="1" fill="#9B5CFF" opacity="0.3"/><circle cx="1069.7" cy="319" r="1.4" fill="#9B5CFF" opacity="0.5"/><circle cx="228.2" cy="343.4" r="1.8" fill="#9B5CFF" opacity="0.5"/><circle cx="1477.4" cy="134.9" r="1.4" fill="#9B5CFF" opacity="0.6"/><circle cx="1477.3" cy="695.1" r="2.4" fill="#9B5CFF" opacity="0.6"/><circle cx="266" cy="587.3" r="1.3" fill="#9B5CFF" opacity="0.5"/><circle cx="1196.3" cy="105.7" r="1.5" fill="#9B5CFF" opacity="0.5"/><circle cx="69.5" cy="131" r="1.2" fill="#9B5CFF" opacity="0.2"/><circle cx="50.2" cy="263.2" r="0.9" fill="#9B5CFF" opacity="0.6"/><circle cx="537.6" cy="392.6" r="1.9" fill="#9B5CFF" opacity="0.3"/><circle cx="45.9" cy="608.7" r="1.7" fill="#9B5CFF" opacity="0.4"/><circle cx="1027.5" cy="553.8" r="1.6" fill="#9B5CFF" opacity="0.5"/><circle cx="1228" cy="680.5" r="1.5" fill="#9B5CFF" opacity="0.4"/><circle cx="761.5" cy="313" r="2.4" fill="#9B5CFF" opacity="0.6"/><circle cx="663.2" cy="706.8" r="1.4" fill="#9B5CFF" opacity="0.6"/><circle cx="1358.1" cy="133.7" r="1.9" fill="#9B5CFF" opacity="0.6"/><circle cx="1.9" cy="169.7" r="1.6" fill="#9B5CFF" opacity="0.6"/><circle cx="342" cy="490.2" r="1.4" fill="#9B5CFF" opacity="0.4"/><circle cx="530.5" cy="322.4" r="1" fill="#9B5CFF" opacity="0.4"/><circle cx="123.1" cy="193.9" r="0.9" fill="#9B5CFF" opacity="0.7"/><circle cx="1436.6" cy="497.7" r="0.7" fill="#9B5CFF" opacity="0.3"/><circle cx="1135.7" cy="618.7" r="1.3" fill="#9B5CFF" opacity="0.6"/><circle cx="1393.5" cy="466" r="2.4" fill="#9B5CFF" opacity="0.7"/><circle cx="1150.8" cy="606.6" r="0.9" fill="#9B5CFF" opacity="0.3"/><circle cx="1093.2" cy="484" r="1.4" fill="#9B5CFF" opacity="0.6"/><circle cx="106.2" cy="209.2" r="1.4" fill="#9B5CFF" opacity="0.6"/><circle cx="1416.5" cy="499.8" r="1.3" fill="#9B5CFF" opacity="0.2"/><circle cx="1442.4" cy="279.9" r="1.9" fill="#9B5CFF" opacity="0.5"/><circle cx="1277.5" cy="323.4" r="1" fill="#9B5CFF" opacity="0.7"/></g>
+  <g><path d="M80 396V288h67.2v108" fill="#090C1B" stroke="#35F2FF" stroke-opacity=".34" stroke-width="2"/>
+      <path d="M92.8 307.4h35.2" stroke="#35F2FF" opacity=".35"/><path d="M209.6 396V130.5h67.2v265.5" fill="#090C1B" stroke="#9B5CFF" stroke-opacity=".34" stroke-width="2"/>
+      <path d="M222.4 178.3h35.2" stroke="#35F2FF" opacity=".35"/><path d="M339.2 396V175.5h67.2v220.5" fill="#090C1B" stroke="#9B5CFF" stroke-opacity=".34" stroke-width="2"/>
+      <path d="M352 215.2h35.2" stroke="#35F2FF" opacity=".35"/><path d="M468.8 396V220.5h67.2v175.5" fill="#090C1B" stroke="#35F2FF" stroke-opacity=".34" stroke-width="2"/>
+      <path d="M481.6 252.1h35.2" stroke="#35F2FF" opacity=".35"/><path d="M598.4 396V265.5h67.2v130.5" fill="#090C1B" stroke="#9B5CFF" stroke-opacity=".34" stroke-width="2"/>
+      <path d="M611.2 289h35.2" stroke="#35F2FF" opacity=".35"/><path d="M728 396V108h67.2v288" fill="#090C1B" stroke="#9B5CFF" stroke-opacity=".34" stroke-width="2"/>
+      <path d="M740.8 159.8h35.2" stroke="#35F2FF" opacity=".35"/><path d="M857.6 396V153h67.2v243" fill="#090C1B" stroke="#35F2FF" stroke-opacity=".34" stroke-width="2"/>
+      <path d="M870.4 196.7h35.2" stroke="#35F2FF" opacity=".35"/><path d="M987.2 396V198h67.2v198" fill="#090C1B" stroke="#9B5CFF" stroke-opacity=".34" stroke-width="2"/>
+      <path d="M1000 233.6h35.2" stroke="#35F2FF" opacity=".35"/><path d="M1116.8 396V243h67.2v153" fill="#090C1B" stroke="#9B5CFF" stroke-opacity=".34" stroke-width="2"/>
+      <path d="M1129.6 270.5h35.2" stroke="#35F2FF" opacity=".35"/><path d="M1246.4 396V288h67.2v108" fill="#090C1B" stroke="#35F2FF" stroke-opacity=".34" stroke-width="2"/>
+      <path d="M1259.2 307.4h35.2" stroke="#35F2FF" opacity=".35"/><path d="M1376 396V130.5h67.2v265.5" fill="#090C1B" stroke="#9B5CFF" stroke-opacity=".34" stroke-width="2"/>
+      <path d="M1388.8 178.3h35.2" stroke="#35F2FF" opacity=".35"/><path d="M1505.6 396V175.5h67.2v220.5" fill="#090C1B" stroke="#9B5CFF" stroke-opacity=".34" stroke-width="2"/>
+      <path d="M1518.4 215.2h35.2" stroke="#35F2FF" opacity=".35"/>
+    <path d="M128 900 C480 576,832 603,1120 396
+      C1248 306,1472 288,1568 198" fill="none" stroke="#121933" stroke-width="272"/>
+    <path d="M128 900 C480 576,832 603,1120 396
+      C1248 306,1472 288,1568 198" fill="none" stroke="#35F2FF" stroke-width="5" opacity="0.95" filter="url(#neon-drift-protocol-hero-glow)"/>
+    <path d="M944 558 l320 0 88 54 -512 0z" fill="#070910" stroke="#9B5CFF" stroke-width="4" filter="url(#neon-drift-protocol-hero-glow)"/>
+    <path d="M1040 562.5h144l41.6 25.2h-224z" fill="#35F2FF" opacity=".8"/>
+    <path d="M896 589.5h-288M1376 589.5h192" stroke="#9B5CFF" stroke-width="5" opacity=".7"/></g>
+  <rect width="832" height="900" fill="url(#neon-drift-protocol-hero-overlay)" opacity=".5"/>
+  <path d="M56 72V31.5H160M1440 868.5H1544V828" fill="none" stroke="#35F2FF" stroke-width="4.8" opacity=".46"/>
+</svg>

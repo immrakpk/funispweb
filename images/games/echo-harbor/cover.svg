@@ -1,0 +1,32 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="800" height="1200" viewBox="0 0 800 1200" role="img" aria-labelledby="echo-harbor-cover-title echo-harbor-cover-desc">
+  <title id="echo-harbor-cover-title">Echo Harbor original concept artwork</title>
+  <desc id="echo-harbor-cover-desc">Echo Harbor cover art showing a lone lighthouse projecting overlapping memories of a half-submerged village against a blue-green harbor at fog tide with warm windows, tide pools, and ghost shorelines.</desc>
+  <defs>
+    <linearGradient id="echo-harbor-cover-bg" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#03050B"/><stop offset=".5" stop-color="#090D1A"/><stop offset="1" stop-color="#FFB27A" stop-opacity=".16"/></linearGradient>
+    <radialGradient id="echo-harbor-cover-atmosphere"><stop stop-color="#75D9E8" stop-opacity=".2"/><stop offset="1" stop-color="#75D9E8" stop-opacity="0"/></radialGradient>
+    <radialGradient id="echo-harbor-cover-sun"><stop stop-color="#FFF2B0"/><stop offset=".34" stop-color="#75D9E8"/><stop offset="1" stop-color="#FFB27A" stop-opacity=".08"/></radialGradient>
+    <linearGradient id="echo-harbor-cover-beam"><stop stop-color="#75D9E8" stop-opacity="0"/><stop offset="1" stop-color="#75D9E8"/></linearGradient>
+    <linearGradient id="echo-harbor-cover-glass"><stop stop-color="#75D9E8" stop-opacity=".1"/><stop offset=".5" stop-color="#F5FBFF" stop-opacity=".65"/><stop offset="1" stop-color="#FFB27A" stop-opacity=".18"/></linearGradient>
+    <linearGradient id="echo-harbor-cover-planet" x2="1" y2="1"><stop stop-color="#75D9E8"/><stop offset=".5" stop-color="#FFB27A"/><stop offset="1" stop-color="#111633"/></linearGradient>
+    <linearGradient id="echo-harbor-cover-ghost" y2="1"><stop stop-color="#75D9E8" stop-opacity=".12"/><stop offset="1" stop-color="#FFB27A" stop-opacity=".55"/></linearGradient>
+    <linearGradient id="echo-harbor-cover-trail"><stop stop-color="#FFB27A" stop-opacity="0"/><stop offset=".55" stop-color="#FFB27A"/><stop offset="1" stop-color="#75D9E8"/></linearGradient>
+    <linearGradient id="echo-harbor-cover-overlay"><stop stop-color="#03050B"/><stop offset="1" stop-color="#03050B" stop-opacity="0"/></linearGradient>
+    <linearGradient id="echo-harbor-cover-bottom" x1="0" y1="1" x2="0" y2="0"><stop stop-color="#03050B"/><stop offset="1" stop-color="#03050B" stop-opacity="0"/></linearGradient>
+    <pattern id="echo-harbor-cover-grid" width="72" height="72" patternUnits="userSpaceOnUse"><path d="M72 0H0V72" fill="none" stroke="#75D9E8" stroke-width="1" opacity=".1"/></pattern>
+    <filter id="echo-harbor-cover-glow" x="-80%" y="-80%" width="260%" height="260%"><feGaussianBlur stdDeviation="6.4" result="blur"/><feMerge><feMergeNode in="blur"/><feMergeNode in="SourceGraphic"/></feMerge></filter>
+    <filter id="echo-harbor-cover-hot" x="-100%" y="-100%" width="300%" height="300%"><feGaussianBlur stdDeviation="14.4" result="blur"/><feMerge><feMergeNode in="blur"/><feMergeNode in="SourceGraphic"/></feMerge></filter>
+  </defs>
+  <rect width="800" height="1200" fill="url(#echo-harbor-cover-bg)"/>
+  <rect width="800" height="1200" fill="url(#echo-harbor-cover-grid)" transform="skewX(-1.6)"/>
+  <ellipse cx="520" cy="516" rx="416" ry="672" fill="url(#echo-harbor-cover-atmosphere)"/>
+  <g opacity=".75"><circle cx="338.7" cy="175.9" r="2.4" fill="#75D9E8" opacity="0.4"/><circle cx="611.9" cy="296" r="1.3" fill="#75D9E8" opacity="0.3"/><circle cx="309.7" cy="210.4" r="1.4" fill="#75D9E8" opacity="0.3"/><circle cx="751.6" cy="241.1" r="0.9" fill="#75D9E8" opacity="0.5"/><circle cx="489.2" cy="160.1" r="1.2" fill="#75D9E8" opacity="0.2"/><circle cx="48.8" cy="931.4" r="0.9" fill="#75D9E8" opacity="0.6"/><circle cx="528.6" cy="470.7" r="1.8" fill="#75D9E8" opacity="0.6"/><circle cx="432.7" cy="457.8" r="1" fill="#75D9E8" opacity="0.6"/><circle cx="758.2" cy="588.3" r="1.7" fill="#75D9E8" opacity="0.5"/><circle cx="169.3" cy="145.8" r="2.4" fill="#75D9E8" opacity="0.6"/><circle cx="270.4" cy="335.4" r="1.5" fill="#75D9E8" opacity="0.3"/><circle cx="602.7" cy="685.5" r="1.5" fill="#75D9E8" opacity="0.5"/><circle cx="365.4" cy="429.1" r="1.1" fill="#75D9E8" opacity="0.3"/><circle cx="290.9" cy="256.9" r="1.5" fill="#75D9E8" opacity="0.7"/><circle cx="781.7" cy="364.4" r="1.5" fill="#75D9E8" opacity="0.5"/><circle cx="700.6" cy="679.4" r="0.8" fill="#75D9E8" opacity="0.6"/><circle cx="88.7" cy="778" r="1.5" fill="#75D9E8" opacity="0.4"/><circle cx="707.1" cy="83.5" r="1.3" fill="#75D9E8" opacity="0.6"/><circle cx="81.1" cy="817.2" r="2.4" fill="#75D9E8" opacity="0.4"/><circle cx="651.6" cy="615.5" r="1.1" fill="#75D9E8" opacity="0.4"/><circle cx="264.4" cy="717.8" r="1.6" fill="#75D9E8" opacity="0.3"/><circle cx="418.8" cy="908" r="1.4" fill="#75D9E8" opacity="0.6"/></g>
+  <g><circle cx="656" cy="240" r="88" fill="#FFB27A" opacity=".14"/>
+    <path d="M0 792L112 600l80 72 96 -228 96 240 128 -120 144 156 144 -96 128 96V1200H0z" fill="#09151A"/>
+    <path d="M532 780l16 -408h40l16 408z" fill="#D9E8E5" opacity=".75" stroke="#75D9E8" stroke-width="3"/>
+    <path d="M516 372h88l-14.4 -66h-59.2z" fill="#FFB27A"/>
+    <path d="M560 402L120 270L120 558z" fill="url(#echo-harbor-cover-beam)" opacity=".3"/>
+    <path d="M0 804Q96 744 192 804T384 804T576 804T800 804" fill="none" stroke="#FFB27A" stroke-width="2" opacity="0.17"/><path d="M0 876Q96 816 192 876T384 876T576 876T800 876" fill="none" stroke="#75D9E8" stroke-width="3" opacity="0.24000000000000002"/><path d="M0 960Q96 900 192 960T384 960T576 960T800 960" fill="none" stroke="#FFB27A" stroke-width="4" opacity="0.31000000000000005"/><path d="M0 1044Q96 984 192 1044T384 1044T576 1044T800 1044" fill="none" stroke="#75D9E8" stroke-width="5" opacity="0.38"/>
+    <rect x="144" y="660" width="64" height="84" fill="#101A20" stroke="#FFB27A" stroke-opacity=".6"/><rect x="158.4" y="684" width="12" height="21.6" fill="#FFB27A" opacity=".75"/><rect x="248" y="726" width="64" height="84" fill="#101A20" stroke="#FFB27A" stroke-opacity=".6"/><rect x="262.4" y="750" width="12" height="21.6" fill="#FFB27A" opacity=".75"/><rect x="360" y="660" width="64" height="84" fill="#101A20" stroke="#FFB27A" stroke-opacity=".6"/><rect x="374.4" y="684" width="12" height="21.6" fill="#FFB27A" opacity=".75"/></g>
+  <rect y="864" width="800" height="336" fill="url(#echo-harbor-cover-bottom)" opacity=".56"/>
+  <path d="M28 96V42H80M720 1158H772V1104" fill="none" stroke="#75D9E8" stroke-width="2.4" opacity=".46"/>
+</svg>

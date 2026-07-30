@@ -1,0 +1,36 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="800" height="1000" viewBox="0 0 800 1000" role="img" aria-labelledby="null-garden-card-title null-garden-card-desc">
+  <title id="null-garden-card-title">Null Garden original concept artwork</title>
+  <desc id="null-garden-card-desc">Null Garden card art showing lush impossible plants bending around a perfectly empty black sphere in a geometric research greenhouse where roots, water, and light curve around placed voids.</desc>
+  <defs>
+    <linearGradient id="null-garden-card-bg" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#03050B"/><stop offset=".5" stop-color="#090D1A"/><stop offset="1" stop-color="#6A5BFF" stop-opacity=".16"/></linearGradient>
+    <radialGradient id="null-garden-card-atmosphere"><stop stop-color="#9CFFB0" stop-opacity=".2"/><stop offset="1" stop-color="#9CFFB0" stop-opacity="0"/></radialGradient>
+    <radialGradient id="null-garden-card-sun"><stop stop-color="#FFF2B0"/><stop offset=".34" stop-color="#9CFFB0"/><stop offset="1" stop-color="#6A5BFF" stop-opacity=".08"/></radialGradient>
+    <linearGradient id="null-garden-card-beam"><stop stop-color="#9CFFB0" stop-opacity="0"/><stop offset="1" stop-color="#9CFFB0"/></linearGradient>
+    <linearGradient id="null-garden-card-glass"><stop stop-color="#9CFFB0" stop-opacity=".1"/><stop offset=".5" stop-color="#F5FBFF" stop-opacity=".65"/><stop offset="1" stop-color="#6A5BFF" stop-opacity=".18"/></linearGradient>
+    <linearGradient id="null-garden-card-planet" x2="1" y2="1"><stop stop-color="#9CFFB0"/><stop offset=".5" stop-color="#6A5BFF"/><stop offset="1" stop-color="#111633"/></linearGradient>
+    <linearGradient id="null-garden-card-ghost" y2="1"><stop stop-color="#9CFFB0" stop-opacity=".12"/><stop offset="1" stop-color="#6A5BFF" stop-opacity=".55"/></linearGradient>
+    <linearGradient id="null-garden-card-trail"><stop stop-color="#6A5BFF" stop-opacity="0"/><stop offset=".55" stop-color="#6A5BFF"/><stop offset="1" stop-color="#9CFFB0"/></linearGradient>
+    <linearGradient id="null-garden-card-overlay"><stop stop-color="#03050B"/><stop offset="1" stop-color="#03050B" stop-opacity="0"/></linearGradient>
+    <linearGradient id="null-garden-card-bottom" x1="0" y1="1" x2="0" y2="0"><stop stop-color="#03050B"/><stop offset="1" stop-color="#03050B" stop-opacity="0"/></linearGradient>
+    <pattern id="null-garden-card-grid" width="72" height="72" patternUnits="userSpaceOnUse"><path d="M72 0H0V72" fill="none" stroke="#6A5BFF" stroke-width="1" opacity=".1"/></pattern>
+    <filter id="null-garden-card-glow" x="-80%" y="-80%" width="260%" height="260%"><feGaussianBlur stdDeviation="6.4" result="blur"/><feMerge><feMergeNode in="blur"/><feMergeNode in="SourceGraphic"/></feMerge></filter>
+    <filter id="null-garden-card-hot" x="-100%" y="-100%" width="300%" height="300%"><feGaussianBlur stdDeviation="14.4" result="blur"/><feMerge><feMergeNode in="blur"/><feMergeNode in="SourceGraphic"/></feMerge></filter>
+  </defs>
+  <rect width="800" height="1000" fill="url(#null-garden-card-bg)"/>
+  <rect width="800" height="1000" fill="url(#null-garden-card-grid)" transform="skewX(-3)"/>
+  <ellipse cx="496" cy="430" rx="416" ry="560" fill="url(#null-garden-card-atmosphere)"/>
+  <g opacity=".75"><circle cx="8.1" cy="470" r="2.4" fill="#6A5BFF" opacity="0.3"/><circle cx="318.5" cy="447.4" r="1.4" fill="#6A5BFF" opacity="0.2"/><circle cx="43.5" cy="181" r="0.9" fill="#6A5BFF" opacity="0.6"/><circle cx="682.4" cy="463.1" r="1.6" fill="#6A5BFF" opacity="0.5"/><circle cx="785.6" cy="751.9" r="1.5" fill="#6A5BFF" opacity="0.2"/><circle cx="240.6" cy="777.8" r="1.2" fill="#6A5BFF" opacity="0.4"/><circle cx="701.8" cy="213" r="1" fill="#6A5BFF" opacity="0.5"/><circle cx="513.8" cy="816.9" r="1.5" fill="#6A5BFF" opacity="0.3"/><circle cx="618.2" cy="19.3" r="0.9" fill="#6A5BFF" opacity="0.6"/><circle cx="574.2" cy="486.3" r="2.4" fill="#6A5BFF" opacity="0.2"/><circle cx="659.2" cy="29.3" r="1.8" fill="#6A5BFF" opacity="0.7"/><circle cx="296" cy="764.8" r="1.4" fill="#6A5BFF" opacity="0.7"/><circle cx="111.8" cy="384.2" r="0.8" fill="#6A5BFF" opacity="0.2"/><circle cx="106.9" cy="102.6" r="1.7" fill="#6A5BFF" opacity="0.3"/><circle cx="423" cy="807.6" r="1" fill="#6A5BFF" opacity="0.5"/><circle cx="110.4" cy="757.9" r="1.9" fill="#6A5BFF" opacity="0.5"/><circle cx="647.2" cy="110.8" r="1.3" fill="#6A5BFF" opacity="0.7"/><circle cx="152.7" cy="683.1" r="0.7" fill="#6A5BFF" opacity="0.6"/><circle cx="184.3" cy="816.7" r="2.4" fill="#6A5BFF" opacity="0.6"/><circle cx="71.8" cy="418.9" r="1.1" fill="#6A5BFF" opacity="0.3"/><circle cx="653" cy="782" r="1.5" fill="#6A5BFF" opacity="0.2"/><circle cx="89.9" cy="160.6" r="1.2" fill="#6A5BFF" opacity="0.5"/></g>
+  <g><path d="M64 830H736V200H64z" fill="none" stroke="#6A5BFF" stroke-width="3" opacity=".26"/>
+    <path d="M300.8 850C252.8 670,600 564.8,608.6 500" fill="none" stroke="#6A5BFF" stroke-width="3" opacity=".8"/>
+      <ellipse cx="280.8" cy="690" rx="28" ry="18" transform="rotate(30 280.8 690)" fill="#9CFFB0" opacity=".48"/><path d="M372.8 850C324.8 670,369.6 564.8,361 500" fill="none" stroke="#9CFFB0" stroke-width="4" opacity=".8"/>
+      <ellipse cx="352.8" cy="640" rx="28" ry="18" transform="rotate(-30 352.8 640)" fill="#9CFFB0" opacity=".48"/><path d="M444.8 850C396.8 670,600 564.8,608.6 500" fill="none" stroke="#6A5BFF" stroke-width="5" opacity=".8"/>
+      <ellipse cx="424.8" cy="590" rx="28" ry="18" transform="rotate(30 424.8 590)" fill="#9CFFB0" opacity=".48"/><path d="M556.8 850C508.8 670,369.6 564.8,361 500" fill="none" stroke="#9CFFB0" stroke-width="3" opacity=".8"/>
+      <ellipse cx="536.8" cy="690" rx="28" ry="18" transform="rotate(-30 536.8 690)" fill="#9CFFB0" opacity=".48"/><path d="M628.8 850C580.8 670,600 564.8,608.6 500" fill="none" stroke="#6A5BFF" stroke-width="4" opacity=".8"/>
+      <ellipse cx="608.8" cy="640" rx="28" ry="18" transform="rotate(30 608.8 640)" fill="#9CFFB0" opacity=".48"/><path d="M700.8 850C652.8 670,369.6 564.8,361 500" fill="none" stroke="#9CFFB0" stroke-width="5" opacity=".8"/>
+      <ellipse cx="680.8" cy="590" rx="28" ry="18" transform="rotate(-30 680.8 590)" fill="#9CFFB0" opacity=".48"/>
+    <ellipse cx="484.8" cy="500" rx="194.4" ry="126.4" fill="none" stroke="#6A5BFF" stroke-width="3" opacity="0.25"/><ellipse cx="484.8" cy="500" rx="244.8" ry="159.1" fill="none" stroke="#9CFFB0" stroke-width="3" opacity="0.25"/><ellipse cx="484.8" cy="500" rx="295.2" ry="191.9" fill="none" stroke="#6A5BFF" stroke-width="3" opacity="0.25"/>
+    <circle cx="484.8" cy="500" r="144" fill="#000106" stroke="#6A5BFF" stroke-width="5" filter="url(#null-garden-card-glow)"/>
+    <path d="M268.8 500Q484.8 396.3 700.8 500Q484.8 603.7 268.8 500" fill="none" stroke="#9CFFB0" stroke-dasharray="8 12" opacity=".72"/></g>
+  <rect y="720" width="800" height="280" fill="url(#null-garden-card-bottom)" opacity=".56"/>
+  <path d="M28 80V35H80M720 965H772V920" fill="none" stroke="#9CFFB0" stroke-width="2.4" opacity=".46"/>
+</svg>

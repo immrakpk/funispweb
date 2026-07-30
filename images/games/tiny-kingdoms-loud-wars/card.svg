@@ -1,0 +1,32 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="800" height="1000" viewBox="0 0 800 1000" role="img" aria-labelledby="tiny-kingdoms-loud-wars-card-title tiny-kingdoms-loud-wars-card-desc">
+  <title id="tiny-kingdoms-loud-wars-card-title">Tiny Kingdoms, Loud Wars original concept artwork</title>
+  <desc id="tiny-kingdoms-loud-wars-card-desc">Tiny Kingdoms, Loud Wars card art showing three miniature toy kingdoms charging across a kitchen table fortress made from cups and cutlery in an oversized domestic battlefield with cardboard castles, bright banners, and tumbling dice.</desc>
+  <defs>
+    <linearGradient id="tiny-kingdoms-loud-wars-card-bg" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#03050B"/><stop offset=".5" stop-color="#090D1A"/><stop offset="1" stop-color="#FF5B6E" stop-opacity=".16"/></linearGradient>
+    <radialGradient id="tiny-kingdoms-loud-wars-card-atmosphere"><stop stop-color="#FFD84C" stop-opacity=".2"/><stop offset="1" stop-color="#FFD84C" stop-opacity="0"/></radialGradient>
+    <radialGradient id="tiny-kingdoms-loud-wars-card-sun"><stop stop-color="#FFF2B0"/><stop offset=".34" stop-color="#FFD84C"/><stop offset="1" stop-color="#FF5B6E" stop-opacity=".08"/></radialGradient>
+    <linearGradient id="tiny-kingdoms-loud-wars-card-beam"><stop stop-color="#FFD84C" stop-opacity="0"/><stop offset="1" stop-color="#FFD84C"/></linearGradient>
+    <linearGradient id="tiny-kingdoms-loud-wars-card-glass"><stop stop-color="#FFD84C" stop-opacity=".1"/><stop offset=".5" stop-color="#F5FBFF" stop-opacity=".65"/><stop offset="1" stop-color="#FF5B6E" stop-opacity=".18"/></linearGradient>
+    <linearGradient id="tiny-kingdoms-loud-wars-card-planet" x2="1" y2="1"><stop stop-color="#FFD84C"/><stop offset=".5" stop-color="#FF5B6E"/><stop offset="1" stop-color="#111633"/></linearGradient>
+    <linearGradient id="tiny-kingdoms-loud-wars-card-ghost" y2="1"><stop stop-color="#FFD84C" stop-opacity=".12"/><stop offset="1" stop-color="#FF5B6E" stop-opacity=".55"/></linearGradient>
+    <linearGradient id="tiny-kingdoms-loud-wars-card-trail"><stop stop-color="#FF5B6E" stop-opacity="0"/><stop offset=".55" stop-color="#FF5B6E"/><stop offset="1" stop-color="#FFD84C"/></linearGradient>
+    <linearGradient id="tiny-kingdoms-loud-wars-card-overlay"><stop stop-color="#03050B"/><stop offset="1" stop-color="#03050B" stop-opacity="0"/></linearGradient>
+    <linearGradient id="tiny-kingdoms-loud-wars-card-bottom" x1="0" y1="1" x2="0" y2="0"><stop stop-color="#03050B"/><stop offset="1" stop-color="#03050B" stop-opacity="0"/></linearGradient>
+    <pattern id="tiny-kingdoms-loud-wars-card-grid" width="72" height="72" patternUnits="userSpaceOnUse"><path d="M72 0H0V72" fill="none" stroke="#FF5B6E" stroke-width="1" opacity=".1"/></pattern>
+    <filter id="tiny-kingdoms-loud-wars-card-glow" x="-80%" y="-80%" width="260%" height="260%"><feGaussianBlur stdDeviation="6.4" result="blur"/><feMerge><feMergeNode in="blur"/><feMergeNode in="SourceGraphic"/></feMerge></filter>
+    <filter id="tiny-kingdoms-loud-wars-card-hot" x="-100%" y="-100%" width="300%" height="300%"><feGaussianBlur stdDeviation="14.4" result="blur"/><feMerge><feMergeNode in="blur"/><feMergeNode in="SourceGraphic"/></feMerge></filter>
+  </defs>
+  <rect width="800" height="1000" fill="url(#tiny-kingdoms-loud-wars-card-bg)"/>
+  <rect width="800" height="1000" fill="url(#tiny-kingdoms-loud-wars-card-grid)" transform="skewX(-3)"/>
+  <ellipse cx="496" cy="430" rx="416" ry="560" fill="url(#tiny-kingdoms-loud-wars-card-atmosphere)"/>
+  <g opacity=".75"><circle cx="630.7" cy="695.2" r="2.4" fill="#FF5B6E" opacity="0.5"/><circle cx="442.1" cy="377.1" r="0.7" fill="#FF5B6E" opacity="0.4"/><circle cx="217.5" cy="772" r="1.7" fill="#FF5B6E" opacity="0.5"/><circle cx="118" cy="34.3" r="1" fill="#FF5B6E" opacity="0.2"/><circle cx="297.7" cy="562.5" r="1.1" fill="#FF5B6E" opacity="0.6"/><circle cx="491" cy="177" r="1.6" fill="#FF5B6E" opacity="0.6"/><circle cx="292.2" cy="445.9" r="1.4" fill="#FF5B6E" opacity="0.4"/><circle cx="25.1" cy="578.3" r="1.8" fill="#FF5B6E" opacity="0.6"/><circle cx="221.5" cy="662.7" r="1.5" fill="#FF5B6E" opacity="0.3"/><circle cx="750.5" cy="784.8" r="2.4" fill="#FF5B6E" opacity="0.6"/><circle cx="4.1" cy="47.9" r="1.4" fill="#FF5B6E" opacity="0.3"/><circle cx="184.4" cy="687" r="1.7" fill="#FF5B6E" opacity="0.3"/><circle cx="203.4" cy="746.2" r="1.5" fill="#FF5B6E" opacity="0.7"/><circle cx="577" cy="16.6" r="1.9" fill="#FF5B6E" opacity="0.4"/><circle cx="523.5" cy="345.8" r="0.7" fill="#FF5B6E" opacity="0.6"/><circle cx="506.2" cy="288.1" r="1.1" fill="#FF5B6E" opacity="0.5"/><circle cx="198" cy="785.6" r="1.4" fill="#FF5B6E" opacity="0.5"/><circle cx="746.8" cy="54.2" r="1.3" fill="#FF5B6E" opacity="0.7"/><circle cx="586.5" cy="33.1" r="2.4" fill="#FF5B6E" opacity="0.6"/><circle cx="697.2" cy="752.8" r="0.8" fill="#FF5B6E" opacity="0.4"/><circle cx="799.1" cy="370.9" r="0.7" fill="#FF5B6E" opacity="0.6"/><circle cx="138.5" cy="204.4" r="1.8" fill="#FF5B6E" opacity="0.7"/></g>
+  <g><path d="M24 420L744 260 800 780 96 1000z" fill="#251816" stroke="#FFD84C" stroke-opacity=".35" stroke-width="5"/>
+    <path d="M176 650v-250h48v60h56v-90h56v280z" fill="#FFD572" stroke="#FFD84C" stroke-width="4"/>
+    <path d="M496 580v-220h48v-60h48v60h48v220z" fill="#E24C66" stroke="#FF5B6E" stroke-width="4"/>
+    <path d="M288 820q80 -210 160 0l-32 50h-96z" fill="#CED6E8" stroke="#FF5B6E" stroke-width="4"/>
+    <path d="M336 580L384 400l28 180z" fill="#FFD84C" opacity=".7"/>
+    <circle cx="136" cy="730" r="11.2" fill="#FF5B6E"/><path d="M136 745v50" stroke="#FF5B6E" stroke-width="4"/><circle cx="240" cy="680" r="11.2" fill="#FFD84C"/><path d="M240 695v50" stroke="#FFD84C" stroke-width="4"/><circle cx="408" cy="630" r="11.2" fill="#FF5B6E"/><path d="M408 645v50" stroke="#FF5B6E" stroke-width="4"/><circle cx="544" cy="730" r="11.2" fill="#FFD84C"/><path d="M544 745v50" stroke="#FFD84C" stroke-width="4"/><circle cx="648" cy="680" r="11.2" fill="#FF5B6E"/><path d="M648 695v50" stroke="#FF5B6E" stroke-width="4"/>
+    <g transform="translate(560 200) rotate(18)"><rect width="96" height="96" rx="12" fill="#F0E6D0" stroke="#FFD84C" stroke-width="4"/><circle cx="28" cy="28" r="7.2" fill="#1A1820"/><circle cx="68" cy="68" r="7.2" fill="#1A1820"/></g></g>
+  <rect y="720" width="800" height="280" fill="url(#tiny-kingdoms-loud-wars-card-bottom)" opacity=".56"/>
+  <path d="M28 80V35H80M720 965H772V920" fill="none" stroke="#FFD84C" stroke-width="2.4" opacity=".46"/>
+</svg>

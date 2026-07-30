@@ -1,0 +1,154 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta name="theme-color" content="#03060a">
+    <meta name="color-scheme" content="dark">
+    <meta name="description" content="The requested coordinates are outside the FunISP published map.">
+    <meta name="robots" content="noindex">
+    <meta property="og:type" content="website">
+    <meta property="og:site_name" content="FunISP">
+    <meta property="og:title" content="World Not Found — FunISP">
+    <meta property="og:description" content="The requested coordinates are outside the FunISP published map.">
+    <meta property="og:image" content="https://funisp.com/images/open-graph.png">
+    <meta property="og:image:type" content="image/png">
+    <meta property="og:image:width" content="1200">
+    <meta property="og:image:height" content="630">
+    <meta property="og:image:alt" content="FunISP signal beacon opening onto a field of new game worlds">
+    <meta name="twitter:card" content="summary_large_image">
+    <meta name="twitter:title" content="World Not Found — FunISP">
+    <meta name="twitter:description" content="The requested coordinates are outside the FunISP published map.">
+    <meta name="twitter:image" content="https://funisp.com/images/open-graph.png">
+    <script>
+      const repository = location.pathname.split("/").filter(Boolean)[0];
+      const basePath =
+        location.hostname.endsWith(".github.io") && repository
+          ? `/${encodeURIComponent(repository)}/`
+          : "/";
+      const base = document.createElement("base");
+      base.href = basePath;
+      document.head.append(base);
+
+      const headLinks = [
+        { rel: "icon", href: "images/brand/favicon.svg", type: "image/svg+xml" },
+        { rel: "manifest", href: "manifest.webmanifest" },
+        {
+          rel: "preload",
+          href: "images/backgrounds/404-world.svg",
+          as: "image",
+          type: "image/svg+xml",
+        },
+        ...[
+          "reset",
+          "tokens",
+          "base",
+          "layout",
+          "components",
+          "pages",
+          "animations",
+          "responsive",
+          "accessibility",
+        ].map((name) => ({ rel: "stylesheet", href: `css/${name}.css` })),
+      ];
+      for (const attributes of headLinks) {
+        const link = document.createElement("link");
+        for (const [name, value] of Object.entries(attributes)) {
+          link.setAttribute(name, value);
+        }
+        document.head.append(link);
+      }
+
+      const appScript = document.createElement("script");
+      appScript.type = "module";
+      appScript.src = "js/app.js";
+      document.head.append(appScript);
+
+      document.addEventListener(
+        "DOMContentLoaded",
+        () => {
+          document.querySelectorAll("[data-base-src]").forEach((image) => {
+            image.src = image.dataset.baseSrc;
+            image.hidden = false;
+          });
+          document.querySelectorAll("[data-base-href]").forEach((link) => {
+            link.href = link.dataset.baseHref;
+          });
+        },
+        { once: true },
+      );
+    </script>
+    <noscript>
+      <link rel="icon" href="/images/brand/favicon.svg" type="image/svg+xml">
+      <link rel="stylesheet" href="/css/reset.css">
+      <link rel="stylesheet" href="/css/tokens.css">
+      <link rel="stylesheet" href="/css/base.css">
+      <link rel="stylesheet" href="/css/layout.css">
+      <link rel="stylesheet" href="/css/components.css">
+      <link rel="stylesheet" href="/css/pages.css">
+      <link rel="stylesheet" href="/css/animations.css">
+      <link rel="stylesheet" href="/css/responsive.css">
+      <link rel="stylesheet" href="/css/accessibility.css">
+    </noscript>
+    <title>World Not Found — FunISP</title>
+  </head>
+  <body data-page="404">
+    <a class="skip-link" href="#main-content">Skip to main content</a>
+
+    <header class="site-header site-header--minimal" data-site-header>
+      <nav class="site-nav shell shell--wide" aria-label="Primary">
+        <a class="brand" href="/index.html" data-base-href="index.html" aria-label="FunISP home">
+          <img class="brand__wordmark" data-base-src="images/brand/logo.svg" width="178" height="48" alt="FunISP">
+        </a>
+        <div class="site-menu" id="site-navigation" data-nav-panel>
+          <a href="/index.html" data-base-href="index.html">Home</a>
+          <a href="/games.html" data-base-href="games.html">Games</a>
+          <a href="/index.html#publishing" data-base-href="index.html#publishing">Publishing</a>
+          <a href="/contact.html" data-base-href="contact.html">Contact</a>
+        </div>
+        <div class="nav-actions">
+          <button class="icon-button motion-toggle" type="button" data-motion-toggle aria-pressed="true" aria-label="Turn off ambient motion">
+            <span class="motion-toggle__glyph" aria-hidden="true"></span>
+            <span class="motion-toggle__label">Motion on</span>
+          </button>
+          <button class="icon-button nav-toggle" type="button" data-nav-toggle aria-controls="site-navigation" aria-expanded="false">
+            <span class="nav-toggle__lines" aria-hidden="true"></span>
+            <span class="sr-only">Open navigation</span>
+          </button>
+        </div>
+      </nav>
+    </header>
+
+    <main class="not-found" id="main-content">
+      <canvas class="particle-field" data-particle-canvas aria-hidden="true"></canvas>
+      <div class="shell shell--wide not-found__layout">
+        <div class="not-found__copy">
+          <p class="eyebrow eyebrow--amber">Navigation fault / error 404</p>
+          <p class="not-found__code" aria-hidden="true">404</p>
+          <h1>World not found.</h1>
+          <p>The coordinates point beyond the published map. The world may have moved, changed its call sign, or never joined this timeline.</p>
+          <div class="cluster not-found__actions">
+            <a class="button button--primary" href="/index.html" data-base-href="index.html">Return home</a>
+            <a class="button button--ghost" href="/games.html" data-base-href="games.html">Explore games</a>
+            <a class="arrow-link" href="/contact.html" data-base-href="contact.html">Report broken coordinates <span aria-hidden="true">↗</span></a>
+          </div>
+          <div class="not-found__telemetry" aria-label="Navigation error details">
+            <span>Signal / lost</span>
+            <span>Route / unknown</span>
+            <span>Recovery / available</span>
+          </div>
+        </div>
+        <figure class="not-found__art">
+          <img data-base-src="images/backgrounds/404-world.svg" width="1200" height="900" alt="" hidden>
+          <noscript>
+            <img src="/images/backgrounds/404-world.svg" width="1200" height="900" alt="">
+          </noscript>
+          <figcaption>Unmapped sector visualization</figcaption>
+        </figure>
+      </div>
+      <noscript>
+        <p>The recovery display is running in basic mode. The navigation links above remain available.</p>
+      </noscript>
+    </main>
+  </body>
+</html>

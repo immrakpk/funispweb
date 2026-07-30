@@ -1,0 +1,5 @@
+User-agent: *
+Allow: /
+Disallow: /validate.html
+
+Sitemap: https://funisp.com/sitemap.xml

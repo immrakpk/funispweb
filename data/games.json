@@ -1,0 +1,1699 @@
+{
+  "siteVersion": "1.0.0",
+  "updatedAt": "2026-07-29",
+  "catalogMode": "concept-showcase",
+  "catalogNotice": "This launch catalog contains original fictional concepts created to demonstrate the FunISP publishing showcase.",
+  "games": [
+    {
+      "id": "neon-drift-protocol",
+      "slug": "neon-drift-protocol",
+      "title": "Neon Drift Protocol",
+      "tagline": "Outrun the city before it rewrites the road.",
+      "shortDescription": "A precision arcade racer through streets that reconstruct themselves during every lap.",
+      "description": "Thread a reactive machine through an outlaw metropolis whose elevated roads split, fold, and reconnect at full speed. Read the city’s warning language, bank impossible corners, and chain vehicle abilities to turn each shifting circuit into a personal racing line.",
+      "developer": "Vector Loom",
+      "publisher": "FunISP",
+      "genres": [
+        "Racing",
+        "Arcade"
+      ],
+      "platforms": [
+        "Windows",
+        "PlayStation 5",
+        "Xbox Series X|S"
+      ],
+      "playerModes": [
+        "Single Player",
+        "Online Multiplayer"
+      ],
+      "status": "Coming Soon",
+      "releaseDate": null,
+      "announcementDate": "2026-02-12",
+      "featured": true,
+      "priority": 100,
+      "coverImage": "images/games/neon-drift-protocol/cover.svg",
+      "heroImage": "images/games/neon-drift-protocol/hero.svg",
+      "thumbnailImage": "images/games/neon-drift-protocol/card.svg",
+      "gallery": [
+        {
+          "src": "images/games/neon-drift-protocol/gallery-01.svg",
+          "alt": "Neon Drift Protocol concept scene: The track splitting into three luminous paths around the vehicle.",
+          "caption": "The track splitting into three luminous paths around the vehicle."
+        },
+        {
+          "src": "images/games/neon-drift-protocol/gallery-02.svg",
+          "alt": "Neon Drift Protocol concept scene: A close chase through a tunnel assembled from airborne road panels.",
+          "caption": "A close chase through a tunnel assembled from airborne road panels."
+        }
+      ],
+      "accentColor": "#35F2FF",
+      "secondaryColor": "#9B5CFF",
+      "tags": [
+        "High Speed",
+        "Procedural Tracks",
+        "Synthwave"
+      ],
+      "features": [
+        "Roads reconstruct while you race",
+        "Ability-driven vehicle builds",
+        "Solo trials and eight-player circuits"
+      ],
+      "ageRating": "Rating Pending",
+      "accessibility": [
+        "Fully remappable controls",
+        "Reduced-flash and camera-shake settings",
+        "Color-independent racing indicators"
+      ],
+      "systemRequirements": {
+        "summary": "Controller or keyboard; scalable visuals for a broad range of PCs."
+      },
+      "dna": {
+        "strategy": 2,
+        "speed": 5,
+        "exploration": 2,
+        "cooperation": 3,
+        "intensity": 5
+      },
+      "thumbnailImageAlt": "Neon Drift Protocol card art showing a razor-low electric racing machine carving through a self-reconfiguring elevated highway in a dense midnight megacity of folding road segments, cyan lane energy, and violet tower haze.",
+      "coverImageAlt": "Neon Drift Protocol cover art showing a razor-low electric racing machine carving through a self-reconfiguring elevated highway against a dense midnight megacity of folding road segments, cyan lane energy, and violet tower haze.",
+      "heroImageAlt": "Wide Neon Drift Protocol artwork showing a razor-low electric racing machine carving through a self-reconfiguring elevated highway in a dense midnight megacity of folding road segments, cyan lane energy, and violet tower haze."
+    },
+    {
+      "id": "cairnfall",
+      "slug": "cairnfall",
+      "title": "Cairnfall",
+      "tagline": "Stack what remains. Climb before winter.",
+      "shortDescription": "A mountain survival adventure where every stone cairn changes the route home.",
+      "description": "After an impossible avalanche scatters an ancient mountain into floating shelves, guide a small expedition toward its summit. Build cairns to anchor paths, shelter travelers through whiteouts, and decide which keepsakes must become tools when the cold closes in.",
+      "developer": "Hearthline Works",
+      "publisher": "FunISP",
+      "genres": [
+        "Survival",
+        "Adventure"
+      ],
+      "platforms": [
+        "Windows",
+        "macOS",
+        "Nintendo Switch"
+      ],
+      "playerModes": [
+        "Single Player"
+      ],
+      "status": "In Development",
+      "releaseDate": null,
+      "announcementDate": "2026-05-03",
+      "featured": true,
+      "priority": 94,
+      "coverImage": "images/games/cairnfall/cover.svg",
+      "heroImage": "images/games/cairnfall/hero.svg",
+      "thumbnailImage": "images/games/cairnfall/card.svg",
+      "gallery": [
+        {
+          "src": "images/games/cairnfall/gallery-01.svg",
+          "alt": "Cairnfall concept scene: An expedition crossing a rope line between separated mountain shelves.",
+          "caption": "An expedition crossing a rope line between separated mountain shelves."
+        },
+        {
+          "src": "images/games/cairnfall/gallery-02.svg",
+          "alt": "Cairnfall concept scene: A whiteout shelter ringed by carefully stacked glowing cairns.",
+          "caption": "A whiteout shelter ringed by carefully stacked glowing cairns."
+        }
+      ],
+      "accentColor": "#FFB45E",
+      "secondaryColor": "#8BD8E8",
+      "tags": [
+        "Alpine Mystery",
+        "Route Building",
+        "Expedition"
+      ],
+      "features": [
+        "Stackable cairns alter traversal",
+        "Dynamic weather and shelter craft",
+        "A branching expedition journal"
+      ],
+      "ageRating": "Rating Pending",
+      "accessibility": [
+        "Hold or toggle traversal inputs",
+        "High-visibility route markers",
+        "Adjustable survival pressure"
+      ],
+      "dna": {
+        "strategy": 4,
+        "speed": 1,
+        "exploration": 5,
+        "cooperation": 1,
+        "intensity": 3
+      },
+      "thumbnailImageAlt": "Cairnfall card art showing a tiny mountaineer beside a warm stone cairn on a fragmented floating peak in a vast alpine shelf above blue cloud seas, windblown snow and distant suspended mountains.",
+      "coverImageAlt": "Cairnfall cover art showing a tiny mountaineer beside a warm stone cairn on a fragmented floating peak against a vast alpine shelf above blue cloud seas, windblown snow and distant suspended mountains.",
+      "heroImageAlt": "Wide Cairnfall artwork showing a tiny mountaineer beside a warm stone cairn on a fragmented floating peak in a vast alpine shelf above blue cloud seas, windblown snow and distant suspended mountains."
+    },
+    {
+      "id": "rippleshot",
+      "slug": "rippleshot",
+      "title": "RippleShot",
+      "tagline": "Bank the wave. Break the impossible angle.",
+      "shortDescription": "A sports-inspired trick-shot game played across pools of reactive liquid light.",
+      "description": "Strike a pulse across elastic arenas where every rebound leaves a temporary current. Curve later shots through the wakes you created, sabotage rival angles, and master arenas that behave like instruments as much as playing fields.",
+      "developer": "Skipstone Assembly",
+      "publisher": "FunISP",
+      "genres": [
+        "Sports-inspired",
+        "Arcade"
+      ],
+      "platforms": [
+        "Windows",
+        "Linux",
+        "Nintendo Switch"
+      ],
+      "playerModes": [
+        "Single Player",
+        "Local Multiplayer",
+        "Online Multiplayer"
+      ],
+      "status": "Released",
+      "releaseDate": "2025-09-18",
+      "announcementDate": "2025-01-22",
+      "featured": false,
+      "priority": 72,
+      "coverImage": "images/games/rippleshot/cover.svg",
+      "heroImage": "images/games/rippleshot/hero.svg",
+      "thumbnailImage": "images/games/rippleshot/card.svg",
+      "gallery": [
+        {
+          "src": "images/games/rippleshot/gallery-01.svg",
+          "alt": "RippleShot concept scene: Two players curving intersecting wake trails around geometric goals.",
+          "caption": "Two players curving intersecting wake trails around geometric goals."
+        },
+        {
+          "src": "images/games/rippleshot/gallery-02.svg",
+          "alt": "RippleShot concept scene: An overhead view of a precision bank shot multiplying through rippling gates.",
+          "caption": "An overhead view of a precision bank shot multiplying through rippling gates."
+        }
+      ],
+      "accentColor": "#49F8C7",
+      "secondaryColor": "#4F7DFF",
+      "tags": [
+        "Trick Shots",
+        "Liquid Physics",
+        "Versus"
+      ],
+      "features": [
+        "Persistent wake-based shot bending",
+        "Two-minute competitive rounds",
+        "Arena and ruleset editor"
+      ],
+      "ageRating": "Everyone 10+ Placeholder",
+      "accessibility": [
+        "Trajectory preview options",
+        "One-stick assist mode",
+        "No timing-only menu interactions"
+      ],
+      "dna": {
+        "strategy": 3,
+        "speed": 4,
+        "exploration": 1,
+        "cooperation": 2,
+        "intensity": 3
+      },
+      "thumbnailImageAlt": "RippleShot card art showing a luminous game disc banking across a liquid-light arena and leaving curved wakes in an abstract competitive pool suspended in a dark stadium with concentric wave architecture.",
+      "coverImageAlt": "RippleShot cover art showing a luminous game disc banking across a liquid-light arena and leaving curved wakes against an abstract competitive pool suspended in a dark stadium with concentric wave architecture.",
+      "heroImageAlt": "Wide RippleShot artwork showing a luminous game disc banking across a liquid-light arena and leaving curved wakes in an abstract competitive pool suspended in a dark stadium with concentric wave architecture."
+    },
+    {
+      "id": "veilshot",
+      "slug": "veilshot",
+      "title": "Veilshot",
+      "tagline": "Every shadow remembers where you aimed.",
+      "shortDescription": "A stealth-action hunt where arrows stitch temporary passages through solid darkness.",
+      "description": "In a city hidden behind a living eclipse, a lone courier fires luminous threads into the dark. Pin shadows to walls, weave bridges across forbidden courtyards, and choose whether to expose the masked wardens or slip through their stories unseen.",
+      "developer": "Pale Relay",
+      "publisher": "FunISP",
+      "genres": [
+        "Action",
+        "Stealth"
+      ],
+      "platforms": [
+        "Windows",
+        "PlayStation 5"
+      ],
+      "playerModes": [
+        "Single Player"
+      ],
+      "status": "Announced",
+      "releaseDate": null,
+      "announcementDate": "2026-06-14",
+      "featured": false,
+      "priority": 81,
+      "coverImage": "images/games/veilshot/cover.svg",
+      "heroImage": "images/games/veilshot/hero.svg",
+      "thumbnailImage": "images/games/veilshot/card.svg",
+      "gallery": [
+        {
+          "src": "images/games/veilshot/gallery-01.svg",
+          "alt": "Veilshot concept scene: A glowing thread bridge suspended over a forbidden courtyard.",
+          "caption": "A glowing thread bridge suspended over a forbidden courtyard."
+        },
+        {
+          "src": "images/games/veilshot/gallery-02.svg",
+          "alt": "Veilshot concept scene: The archer pinning a giant moving shadow to a bell tower.",
+          "caption": "The archer pinning a giant moving shadow to a bell tower."
+        }
+      ],
+      "accentColor": "#FF4F9D",
+      "secondaryColor": "#7A6CFF",
+      "tags": [
+        "Shadow Weaving",
+        "Archery",
+        "Immersive Stealth"
+      ],
+      "features": [
+        "Arrows create traversable light threads",
+        "Systemic sound and shadow simulation",
+        "Nonlethal routes through every mission"
+      ],
+      "ageRating": "Rating Pending",
+      "accessibility": [
+        "Aim assist with adjustable strength",
+        "Stealth state audio cues and captions",
+        "Optional silhouette outlines"
+      ],
+      "dna": {
+        "strategy": 4,
+        "speed": 3,
+        "exploration": 4,
+        "cooperation": 1,
+        "intensity": 4
+      },
+      "thumbnailImageAlt": "Veilshot card art showing a hooded archer threading a luminous arrow-line between towers made of shadow in a masked city beneath a living eclipse, narrow roofs and magenta light seams.",
+      "coverImageAlt": "Veilshot cover art showing a hooded archer threading a luminous arrow-line between towers made of shadow against a masked city beneath a living eclipse, narrow roofs and magenta light seams.",
+      "heroImageAlt": "Wide Veilshot artwork showing a hooded archer threading a luminous arrow-line between towers made of shadow in a masked city beneath a living eclipse, narrow roofs and magenta light seams."
+    },
+    {
+      "id": "signal-orchard",
+      "slug": "signal-orchard",
+      "title": "Signal Orchard",
+      "tagline": "Grow a garden the stars can hear.",
+      "shortDescription": "A cozy radio-gardening simulation about cultivating plants from distant transmissions.",
+      "description": "Tune a weathered observatory toward soft signals from uncharted worlds, then plant their frequencies as seeds. Cross-pollinate songs, arrange a garden that broadcasts its own reply, and welcome gentle visitors drawn by what you grow.",
+      "developer": "Soft Antenna",
+      "publisher": "FunISP",
+      "genres": [
+        "Cozy",
+        "Simulation"
+      ],
+      "platforms": [
+        "Windows",
+        "macOS",
+        "Nintendo Switch"
+      ],
+      "playerModes": [
+        "Single Player"
+      ],
+      "status": "Early Access",
+      "releaseDate": "2026-03-05",
+      "announcementDate": "2025-10-10",
+      "featured": true,
+      "priority": 92,
+      "coverImage": "images/games/signal-orchard/cover.svg",
+      "heroImage": "images/games/signal-orchard/hero.svg",
+      "thumbnailImage": "images/games/signal-orchard/card.svg",
+      "gallery": [
+        {
+          "src": "images/games/signal-orchard/gallery-01.svg",
+          "alt": "Signal Orchard concept scene: A new signal seed opening into a constellation-shaped flower.",
+          "caption": "A new signal seed opening into a constellation-shaped flower."
+        },
+        {
+          "src": "images/games/signal-orchard/gallery-02.svg",
+          "alt": "Signal Orchard concept scene: Visitors sharing tea while the orchard broadcasts rings into the stars.",
+          "caption": "Visitors sharing tea while the orchard broadcasts rings into the stars."
+        }
+      ],
+      "accentColor": "#A8FF78",
+      "secondaryColor": "#42D8FF",
+      "tags": [
+        "Radio Astronomy",
+        "Gardening",
+        "Generative Music"
+      ],
+      "features": [
+        "Signals become collectible plant species",
+        "Gardens compose evolving broadcasts",
+        "No fail states or daily penalties"
+      ],
+      "ageRating": "Everyone Placeholder",
+      "accessibility": [
+        "All audio information has visual notation",
+        "Time controls from pause to fast-forward",
+        "Low-detail foliage mode"
+      ],
+      "dna": {
+        "strategy": 2,
+        "speed": 1,
+        "exploration": 4,
+        "cooperation": 1,
+        "intensity": 1
+      },
+      "thumbnailImageAlt": "Signal Orchard card art showing an observatory gardener tending plants whose leaves are radio waveforms and tiny constellations in a gentle hilltop orchard around an old signal dish under an emerald-blue night.",
+      "coverImageAlt": "Signal Orchard cover art showing an observatory gardener tending plants whose leaves are radio waveforms and tiny constellations against a gentle hilltop orchard around an old signal dish under an emerald-blue night.",
+      "heroImageAlt": "Wide Signal Orchard artwork showing an observatory gardener tending plants whose leaves are radio waveforms and tiny constellations in a gentle hilltop orchard around an old signal dish under an emerald-blue night."
+    },
+    {
+      "id": "last-train-to-helix",
+      "slug": "last-train-to-helix",
+      "title": "Last Train to Helix",
+      "tagline": "One rail. Twelve passengers. A sun going out.",
+      "shortDescription": "A narrative railway odyssey across a world coiling toward its final station.",
+      "description": "Conduct the final night train around a spiral planet while dawn disappears behind you. Keep its impossible engine alive, listen to twelve passengers trade contradictory histories, and choose who receives the last tickets to Helix.",
+      "developer": "Night Gauge",
+      "publisher": "FunISP",
+      "genres": [
+        "Narrative",
+        "Adventure"
+      ],
+      "platforms": [
+        "Windows",
+        "macOS",
+        "PlayStation 5",
+        "Xbox Series X|S"
+      ],
+      "playerModes": [
+        "Single Player"
+      ],
+      "status": "Coming Soon",
+      "releaseDate": "2027-02-11",
+      "announcementDate": "2026-01-19",
+      "featured": true,
+      "priority": 98,
+      "coverImage": "images/games/last-train-to-helix/cover.svg",
+      "heroImage": "images/games/last-train-to-helix/hero.svg",
+      "thumbnailImage": "images/games/last-train-to-helix/card.svg",
+      "gallery": [
+        {
+          "src": "images/games/last-train-to-helix/gallery-01.svg",
+          "alt": "Last Train to Helix concept scene: Passenger silhouettes lit in twelve windows as the train crosses open space.",
+          "caption": "Passenger silhouettes lit in twelve windows as the train crosses open space."
+        },
+        {
+          "src": "images/games/last-train-to-helix/gallery-02.svg",
+          "alt": "Last Train to Helix concept scene: The locomotive entering a helix station while the final sunrise collapses.",
+          "caption": "The locomotive entering a helix station while the final sunrise collapses."
+        }
+      ],
+      "accentColor": "#FFCF5A",
+      "secondaryColor": "#FF625F",
+      "tags": [
+        "Night Train",
+        "Branching Stories",
+        "Solar Mystery"
+      ],
+      "features": [
+        "A train that physically loops the world",
+        "Passenger stories change with seat placement",
+        "Consequential conductor decisions"
+      ],
+      "ageRating": "Rating Pending",
+      "accessibility": [
+        "Adjustable text size and reading speed",
+        "Conversation history and speaker labels",
+        "Narrative choice time limits can be disabled"
+      ],
+      "dna": {
+        "strategy": 3,
+        "speed": 2,
+        "exploration": 4,
+        "cooperation": 1,
+        "intensity": 3
+      },
+      "thumbnailImageAlt": "Last Train to Helix card art showing a brass-black night train racing along a spiral rail wrapped around a dying world in a curved planetary horizon with a red-gold final sun and impossible elevated track.",
+      "coverImageAlt": "Last Train to Helix cover art showing a brass-black night train racing along a spiral rail wrapped around a dying world against a curved planetary horizon with a red-gold final sun and impossible elevated track.",
+      "heroImageAlt": "Wide Last Train to Helix artwork showing a brass-black night train racing along a spiral rail wrapped around a dying world in a curved planetary horizon with a red-gold final sun and impossible elevated track."
+    },
+    {
+      "id": "moonvault-keepers",
+      "slug": "moonvault-keepers",
+      "title": "Moonvault Keepers",
+      "tagline": "Defend the library when gravity changes sides.",
+      "shortDescription": "A cooperative tower-defense game inside a lunar archive with rotating gravity.",
+      "description": "Reposition ancient defenses across the six faces of a moon-sized vault while waves of paper-eating voidlings invert gravity. Rescue wandering books, combine keeper disciplines, and rotate entire rooms to turn ceilings into fortifications.",
+      "developer": "Low Orbit Guild",
+      "publisher": "FunISP",
+      "genres": [
+        "Tower Defense",
+        "Strategy"
+      ],
+      "platforms": [
+        "Windows",
+        "Linux",
+        "Xbox Series X|S"
+      ],
+      "playerModes": [
+        "Single Player",
+        "Online Co-op"
+      ],
+      "status": "Released",
+      "releaseDate": "2025-04-24",
+      "announcementDate": "2024-08-15",
+      "featured": false,
+      "priority": 76,
+      "coverImage": "images/games/moonvault-keepers/cover.svg",
+      "heroImage": "images/games/moonvault-keepers/hero.svg",
+      "thumbnailImage": "images/games/moonvault-keepers/card.svg",
+      "gallery": [
+        {
+          "src": "images/games/moonvault-keepers/gallery-01.svg",
+          "alt": "Moonvault Keepers concept scene: Keepers rotating a whole book chamber to redirect a wave of voidlings.",
+          "caption": "Keepers rotating a whole book chamber to redirect a wave of voidlings."
+        },
+        {
+          "src": "images/games/moonvault-keepers/gallery-02.svg",
+          "alt": "Moonvault Keepers concept scene: A defense line assembled from floating shelves on the moon vault ceiling.",
+          "caption": "A defense line assembled from floating shelves on the moon vault ceiling."
+        }
+      ],
+      "accentColor": "#E5E8FF",
+      "secondaryColor": "#9A7CFF",
+      "tags": [
+        "Rotating Rooms",
+        "Co-op",
+        "Living Library"
+      ],
+      "features": [
+        "Six-directional defense layouts",
+        "Drop-in two-player cooperation",
+        "Books unlock unusual tower synergies"
+      ],
+      "ageRating": "Everyone 10+ Placeholder",
+      "accessibility": [
+        "Game-speed controls",
+        "Pause-and-plan in solo play",
+        "Shape-coded enemy categories"
+      ],
+      "dna": {
+        "strategy": 5,
+        "speed": 3,
+        "exploration": 2,
+        "cooperation": 5,
+        "intensity": 4
+      },
+      "thumbnailImageAlt": "Moonvault Keepers card art showing tiny librarians defending a spherical moon archive as shelves rotate through six gravity directions in a cutaway lunar vault packed with luminous books, ladders, and drifting paper creatures.",
+      "coverImageAlt": "Moonvault Keepers cover art showing tiny librarians defending a spherical moon archive as shelves rotate through six gravity directions against a cutaway lunar vault packed with luminous books, ladders, and drifting paper creatures.",
+      "heroImageAlt": "Wide Moonvault Keepers artwork showing tiny librarians defending a spherical moon archive as shelves rotate through six gravity directions in a cutaway lunar vault packed with luminous books, ladders, and drifting paper creatures."
+    },
+    {
+      "id": "static-bloom",
+      "slug": "static-bloom",
+      "title": "Static Bloom",
+      "tagline": "Find the melody hiding between stations.",
+      "shortDescription": "A meditative puzzle-rhythm game that grows architecture from tuned radio noise.",
+      "description": "Sweep across abandoned frequencies and isolate tiny rhythmic patterns from the hiss. Layer what you hear into loops, then watch crystalline structures bloom from each solved phrase until a silent city begins transmitting again.",
+      "developer": "Noise Garden",
+      "publisher": "FunISP",
+      "genres": [
+        "Puzzle",
+        "Rhythm"
+      ],
+      "platforms": [
+        "Windows",
+        "macOS",
+        "Web"
+      ],
+      "playerModes": [
+        "Single Player"
+      ],
+      "status": "Concept",
+      "releaseDate": null,
+      "announcementDate": "2026-07-08",
+      "featured": false,
+      "priority": 54,
+      "coverImage": "images/games/static-bloom/cover.svg",
+      "heroImage": "images/games/static-bloom/hero.svg",
+      "thumbnailImage": "images/games/static-bloom/card.svg",
+      "gallery": [
+        {
+          "src": "images/games/static-bloom/gallery-01.svg",
+          "alt": "Static Bloom concept scene: A frequency dial isolating one bright rhythm from dense visual noise.",
+          "caption": "A frequency dial isolating one bright rhythm from dense visual noise."
+        },
+        {
+          "src": "images/games/static-bloom/gallery-02.svg",
+          "alt": "Static Bloom concept scene: Tower-like petals unfolding in synchronized rings around a solved phrase.",
+          "caption": "Tower-like petals unfolding in synchronized rings around a solved phrase."
+        }
+      ],
+      "accentColor": "#FF79E6",
+      "secondaryColor": "#61F3FF",
+      "tags": [
+        "Frequency Puzzles",
+        "Ambient",
+        "Architecture"
+      ],
+      "features": [
+        "Tune static into playable rhythms",
+        "Structures visualize every solution",
+        "Freeform composition mode"
+      ],
+      "ageRating": "Rating Pending",
+      "accessibility": [
+        "Visual beat lane mirrors all sound",
+        "Wide timing windows",
+        "Contrast and waveform thickness controls"
+      ],
+      "dna": {
+        "strategy": 3,
+        "speed": 2,
+        "exploration": 3,
+        "cooperation": 1,
+        "intensity": 2
+      },
+      "thumbnailImageAlt": "Static Bloom card art showing a crystalline flower-city growing outward from a tuned radio waveform in an abstract field of charcoal static, cyan frequency lines, and pink faceted architecture.",
+      "coverImageAlt": "Static Bloom cover art showing a crystalline flower-city growing outward from a tuned radio waveform against an abstract field of charcoal static, cyan frequency lines, and pink faceted architecture.",
+      "heroImageAlt": "Wide Static Bloom artwork showing a crystalline flower-city growing outward from a tuned radio waveform in an abstract field of charcoal static, cyan frequency lines, and pink faceted architecture."
+    },
+    {
+      "id": "ember-circuit",
+      "slug": "ember-circuit",
+      "title": "Ember Circuit",
+      "tagline": "Build the machine that survives its own fire.",
+      "shortDescription": "A heat-driven action roguelite where overheating unlocks your strongest moves.",
+      "description": "Descend through a foundry-city in a body powered by stolen furnace hearts. Redirect heat between weapons, armor, and movement, pushing every system toward meltdown without crossing the line that destroys the run.",
+      "developer": "Redline Ritual",
+      "publisher": "FunISP",
+      "genres": [
+        "Roguelite",
+        "Action"
+      ],
+      "platforms": [
+        "Windows",
+        "PlayStation 5",
+        "Xbox Series X|S"
+      ],
+      "playerModes": [
+        "Single Player"
+      ],
+      "status": "Released",
+      "releaseDate": "2026-01-29",
+      "announcementDate": "2025-02-06",
+      "featured": false,
+      "priority": 79,
+      "coverImage": "images/games/ember-circuit/cover.svg",
+      "heroImage": "images/games/ember-circuit/hero.svg",
+      "thumbnailImage": "images/games/ember-circuit/card.svg",
+      "gallery": [
+        {
+          "src": "images/games/ember-circuit/gallery-01.svg",
+          "alt": "Ember Circuit concept scene: The warrior redirecting reactor heat into a blazing dash through machinery.",
+          "caption": "The warrior redirecting reactor heat into a blazing dash through machinery."
+        },
+        {
+          "src": "images/games/ember-circuit/gallery-02.svg",
+          "alt": "Ember Circuit concept scene: A near-meltdown duel on gears above a molten crucible.",
+          "caption": "A near-meltdown duel on gears above a molten crucible."
+        }
+      ],
+      "accentColor": "#FF784A",
+      "secondaryColor": "#FFD35A",
+      "tags": [
+        "Heat Management",
+        "Buildcraft",
+        "Foundry"
+      ],
+      "features": [
+        "Heat is both resource and danger",
+        "Interlocking furnace-heart builds",
+        "Short replayable descent routes"
+      ],
+      "ageRating": "Teen Placeholder",
+      "accessibility": [
+        "Damage and speed assists",
+        "Strong attack telegraphs",
+        "Screen-shake and hit-flash sliders"
+      ],
+      "dna": {
+        "strategy": 4,
+        "speed": 5,
+        "exploration": 3,
+        "cooperation": 1,
+        "intensity": 5
+      },
+      "thumbnailImageAlt": "Ember Circuit card art showing a compact furnace warrior with a dangerously bright reactor heart and vented limbs in a colossal descending foundry of chains, crucibles, molten channels, and black iron.",
+      "coverImageAlt": "Ember Circuit cover art showing a compact furnace warrior with a dangerously bright reactor heart and vented limbs against a colossal descending foundry of chains, crucibles, molten channels, and black iron.",
+      "heroImageAlt": "Wide Ember Circuit artwork showing a compact furnace warrior with a dangerously bright reactor heart and vented limbs in a colossal descending foundry of chains, crucibles, molten channels, and black iron."
+    },
+    {
+      "id": "echo-harbor",
+      "slug": "echo-harbor",
+      "title": "Echo Harbor",
+      "tagline": "The tide returns voices, not ships.",
+      "shortDescription": "A coastal mystery about rebuilding a harbor from the memories carried in its foghorns.",
+      "description": "Walk a half-submerged village where each foghorn opens a different version of the shoreline. Match echoes to vanished homes, chart conversations trapped in tide pools, and decide which memory the rebuilt harbor should keep.",
+      "developer": "Brine Letter",
+      "publisher": "FunISP",
+      "genres": [
+        "Narrative",
+        "Exploration"
+      ],
+      "platforms": [
+        "Windows",
+        "macOS",
+        "Nintendo Switch"
+      ],
+      "playerModes": [
+        "Single Player"
+      ],
+      "status": "Announced",
+      "releaseDate": null,
+      "announcementDate": "2026-04-17",
+      "featured": false,
+      "priority": 68,
+      "coverImage": "images/games/echo-harbor/cover.svg",
+      "heroImage": "images/games/echo-harbor/hero.svg",
+      "thumbnailImage": "images/games/echo-harbor/card.svg",
+      "gallery": [
+        {
+          "src": "images/games/echo-harbor/gallery-01.svg",
+          "alt": "Echo Harbor concept scene: A foghorn revealing a vanished street above the water for a few seconds.",
+          "caption": "A foghorn revealing a vanished street above the water for a few seconds."
+        },
+        {
+          "src": "images/games/echo-harbor/gallery-02.svg",
+          "alt": "Echo Harbor concept scene: The explorer mapping voices reflected in luminous tide pools.",
+          "caption": "The explorer mapping voices reflected in luminous tide pools."
+        }
+      ],
+      "accentColor": "#75D9E8",
+      "secondaryColor": "#FFB27A",
+      "tags": [
+        "Coastal Mystery",
+        "Memory",
+        "Fog"
+      ],
+      "features": [
+        "Foghorns reveal overlapping timelines",
+        "Hand-drawn nautical journal",
+        "No combat and no fail states"
+      ],
+      "ageRating": "Rating Pending",
+      "accessibility": [
+        "Directional audio has visual indicators",
+        "Full transcripts and conversation replay",
+        "Optional navigation compass"
+      ],
+      "dna": {
+        "strategy": 2,
+        "speed": 1,
+        "exploration": 5,
+        "cooperation": 1,
+        "intensity": 2
+      },
+      "thumbnailImageAlt": "Echo Harbor card art showing a lone lighthouse projecting overlapping memories of a half-submerged village in a blue-green harbor at fog tide with warm windows, tide pools, and ghost shorelines.",
+      "coverImageAlt": "Echo Harbor cover art showing a lone lighthouse projecting overlapping memories of a half-submerged village against a blue-green harbor at fog tide with warm windows, tide pools, and ghost shorelines.",
+      "heroImageAlt": "Wide Echo Harbor artwork showing a lone lighthouse projecting overlapping memories of a half-submerged village in a blue-green harbor at fog tide with warm windows, tide pools, and ghost shorelines."
+    },
+    {
+      "id": "null-garden",
+      "slug": "null-garden",
+      "title": "Null Garden",
+      "tagline": "Plant absence. Shape what grows around it.",
+      "shortDescription": "A spatial builder-puzzle where carefully placed voids sculpt impossible ecosystems.",
+      "description": "Cultivate a research garden at the edge of mathematics by placing pockets of nothingness into each habitat. Water bends around them, roots bridge their boundaries, and strange pollinators reveal new rules for shaping life with empty space.",
+      "developer": "Minus Field",
+      "publisher": "FunISP",
+      "genres": [
+        "Builder",
+        "Puzzle"
+      ],
+      "platforms": [
+        "Windows",
+        "Linux",
+        "Web"
+      ],
+      "playerModes": [
+        "Single Player"
+      ],
+      "status": "In Development",
+      "releaseDate": null,
+      "announcementDate": "2026-03-30",
+      "featured": false,
+      "priority": 64,
+      "coverImage": "images/games/null-garden/cover.svg",
+      "heroImage": "images/games/null-garden/hero.svg",
+      "thumbnailImage": "images/games/null-garden/card.svg",
+      "gallery": [
+        {
+          "src": "images/games/null-garden/gallery-01.svg",
+          "alt": "Null Garden concept scene: Roots bridging across three carefully aligned pockets of nothingness.",
+          "caption": "Roots bridging across three carefully aligned pockets of nothingness."
+        },
+        {
+          "src": "images/games/null-garden/gallery-02.svg",
+          "alt": "Null Garden concept scene: A pollinator tracing a warped orbit through a newly solved habitat.",
+          "caption": "A pollinator tracing a warped orbit through a newly solved habitat."
+        }
+      ],
+      "accentColor": "#9CFFB0",
+      "secondaryColor": "#6A5BFF",
+      "tags": [
+        "Impossible Botany",
+        "Spatial Logic",
+        "Sandbox"
+      ],
+      "features": [
+        "Void placement redirects natural systems",
+        "Open-ended and goal-based habitats",
+        "Shareable garden blueprints"
+      ],
+      "ageRating": "Rating Pending",
+      "accessibility": [
+        "Undo history with visual previews",
+        "Pattern overlays for habitat health",
+        "Puzzle hints offered in graduated steps"
+      ],
+      "dna": {
+        "strategy": 5,
+        "speed": 1,
+        "exploration": 4,
+        "cooperation": 1,
+        "intensity": 1
+      },
+      "thumbnailImageAlt": "Null Garden card art showing lush impossible plants bending around a perfectly empty black sphere in a geometric research greenhouse where roots, water, and light curve around placed voids.",
+      "coverImageAlt": "Null Garden cover art showing lush impossible plants bending around a perfectly empty black sphere against a geometric research greenhouse where roots, water, and light curve around placed voids.",
+      "heroImageAlt": "Wide Null Garden artwork showing lush impossible plants bending around a perfectly empty black sphere in a geometric research greenhouse where roots, water, and light curve around placed voids."
+    },
+    {
+      "id": "glass-titan",
+      "slug": "glass-titan",
+      "title": "Glass Titan",
+      "tagline": "Climb a giant that can hear every fracture.",
+      "shortDescription": "A traversal-action adventure across the translucent body of a sleeping colossus.",
+      "description": "Scale a crystalline giant half-buried beneath a desert of mirrors. Each foothold sends vibrations through its body, so every route is a negotiation between speed, silence, and the risk of waking the world beneath your hands.",
+      "developer": "Prism Howl",
+      "publisher": "FunISP",
+      "genres": [
+        "Action",
+        "Adventure"
+      ],
+      "platforms": [
+        "Windows",
+        "PlayStation 5"
+      ],
+      "playerModes": [
+        "Single Player"
+      ],
+      "status": "On Hold",
+      "releaseDate": null,
+      "announcementDate": "2025-06-21",
+      "featured": false,
+      "priority": 38,
+      "coverImage": "images/games/glass-titan/cover.svg",
+      "heroImage": "images/games/glass-titan/hero.svg",
+      "thumbnailImage": "images/games/glass-titan/card.svg",
+      "gallery": [
+        {
+          "src": "images/games/glass-titan/gallery-01.svg",
+          "alt": "Glass Titan concept scene: A fracture racing ahead of the climber across the titan's forearm.",
+          "caption": "A fracture racing ahead of the climber across the titan's forearm."
+        },
+        {
+          "src": "images/games/glass-titan/gallery-02.svg",
+          "alt": "Glass Titan concept scene: The giant's faceted eye opening beneath a web of climbing lines.",
+          "caption": "The giant's faceted eye opening beneath a web of climbing lines."
+        }
+      ],
+      "accentColor": "#8DF5FF",
+      "secondaryColor": "#FF8CD8",
+      "tags": [
+        "Colossal Climb",
+        "Vibration",
+        "Crystal Desert"
+      ],
+      "features": [
+        "Climbing noise travels through the titan",
+        "Fractures create and erase routes",
+        "Scale conveyed without scripted camera rails"
+      ],
+      "ageRating": "Rating Pending",
+      "accessibility": [
+        "Traversal timing assists",
+        "Climb route contrast mode",
+        "Camera motion intensity controls"
+      ],
+      "dna": {
+        "strategy": 3,
+        "speed": 3,
+        "exploration": 5,
+        "cooperation": 1,
+        "intensity": 4
+      },
+      "thumbnailImageAlt": "Glass Titan card art showing a minute climber ascending the translucent shoulder of a sleeping crystal colossus in a mirror desert filled with prismatic fragments, enormous glass anatomy, and pink-blue refractions.",
+      "coverImageAlt": "Glass Titan cover art showing a minute climber ascending the translucent shoulder of a sleeping crystal colossus against a mirror desert filled with prismatic fragments, enormous glass anatomy, and pink-blue refractions.",
+      "heroImageAlt": "Wide Glass Titan artwork showing a minute climber ascending the translucent shoulder of a sleeping crystal colossus in a mirror desert filled with prismatic fragments, enormous glass anatomy, and pink-blue refractions."
+    },
+    {
+      "id": "tiny-kingdoms-loud-wars",
+      "slug": "tiny-kingdoms-loud-wars",
+      "title": "Tiny Kingdoms, Loud Wars",
+      "tagline": "A whole empire fits on the kitchen table.",
+      "shortDescription": "A fast party strategy game where miniature realms battle across everyday rooms.",
+      "description": "Draft a pocket-sized kingdom, build castles from household clutter, and launch ridiculous campaigns across the kitchen table. Every match layers negotiation, bluffing, and toy-box physics into a noisy twenty-minute rise and fall.",
+      "developer": "Thimble Crown",
+      "publisher": "FunISP",
+      "genres": [
+        "Multiplayer Party",
+        "Strategy"
+      ],
+      "platforms": [
+        "Windows",
+        "Nintendo Switch",
+        "Xbox Series X|S"
+      ],
+      "playerModes": [
+        "Local Multiplayer",
+        "Online Multiplayer"
+      ],
+      "status": "Released",
+      "releaseDate": "2025-11-07",
+      "announcementDate": "2025-03-01",
+      "featured": true,
+      "priority": 90,
+      "coverImage": "images/games/tiny-kingdoms-loud-wars/cover.svg",
+      "heroImage": "images/games/tiny-kingdoms-loud-wars/hero.svg",
+      "thumbnailImage": "images/games/tiny-kingdoms-loud-wars/card.svg",
+      "gallery": [
+        {
+          "src": "images/games/tiny-kingdoms-loud-wars/gallery-01.svg",
+          "alt": "Tiny Kingdoms, Loud Wars concept scene: A spoon catapult launching a tiny army over a cereal-box castle.",
+          "caption": "A spoon catapult launching a tiny army over a cereal-box castle."
+        },
+        {
+          "src": "images/games/tiny-kingdoms-loud-wars/gallery-02.svg",
+          "alt": "Tiny Kingdoms, Loud Wars concept scene: Four rulers negotiating around a map moments before the tabletop erupts.",
+          "caption": "Four rulers negotiating around a map moments before the tabletop erupts."
+        }
+      ],
+      "accentColor": "#FFD84C",
+      "secondaryColor": "#FF5B6E",
+      "tags": [
+        "Tabletop Chaos",
+        "Bluffing",
+        "Miniatures"
+      ],
+      "features": [
+        "Four-player twenty-minute campaigns",
+        "Household objects reshape the map",
+        "Alliance and betrayal prompt cards"
+      ],
+      "ageRating": "Everyone 10+ Placeholder",
+      "accessibility": [
+        "Turn timers can be extended or disabled",
+        "Readable icon-and-text card system",
+        "Simplified physics input mode"
+      ],
+      "dna": {
+        "strategy": 5,
+        "speed": 4,
+        "exploration": 2,
+        "cooperation": 4,
+        "intensity": 3
+      },
+      "thumbnailImageAlt": "Tiny Kingdoms, Loud Wars card art showing three miniature toy kingdoms charging across a kitchen table fortress made from cups and cutlery in an oversized domestic battlefield with cardboard castles, bright banners, and tumbling dice.",
+      "coverImageAlt": "Tiny Kingdoms, Loud Wars cover art showing three miniature toy kingdoms charging across a kitchen table fortress made from cups and cutlery against an oversized domestic battlefield with cardboard castles, bright banners, and tumbling dice.",
+      "heroImageAlt": "Wide Tiny Kingdoms, Loud Wars artwork showing three miniature toy kingdoms charging across a kitchen table fortress made from cups and cutlery in an oversized domestic battlefield with cardboard castles, bright banners, and tumbling dice."
+    },
+    {
+      "id": "orbit-chef",
+      "slug": "orbit-chef",
+      "title": "Orbit Chef",
+      "tagline": "Dinner is weightless. The reviews are not.",
+      "shortDescription": "A cozy orbital kitchen sim where ingredients, pans, and guests drift in zero gravity.",
+      "description": "Run a tiny restaurant circling a spectacular gas giant. Nudge floating ingredients through heat rings, design recipes for alien palates, and expand a dining room whose tables orbit the kitchen during every service.",
+      "developer": "Apron Module",
+      "publisher": "FunISP",
+      "genres": [
+        "Cozy",
+        "Simulation"
+      ],
+      "platforms": [
+        "Windows",
+        "macOS",
+        "Nintendo Switch"
+      ],
+      "playerModes": [
+        "Single Player",
+        "Local Co-op"
+      ],
+      "status": "Early Access",
+      "releaseDate": "2026-06-09",
+      "announcementDate": "2025-12-04",
+      "featured": true,
+      "priority": 88,
+      "coverImage": "images/games/orbit-chef/cover.svg",
+      "heroImage": "images/games/orbit-chef/hero.svg",
+      "thumbnailImage": "images/games/orbit-chef/card.svg",
+      "gallery": [
+        {
+          "src": "images/games/orbit-chef/gallery-01.svg",
+          "alt": "Orbit Chef concept scene: Ingredients spiraling between two co-op cooks around a central stove.",
+          "caption": "Ingredients spiraling between two co-op cooks around a central stove."
+        },
+        {
+          "src": "images/games/orbit-chef/gallery-02.svg",
+          "alt": "Orbit Chef concept scene: Alien dinner guests orbiting a tiny kitchen while a dish assembles midair.",
+          "caption": "Alien dinner guests orbiting a tiny kitchen while a dish assembles midair."
+        }
+      ],
+      "accentColor": "#FF9E5E",
+      "secondaryColor": "#63E8D5",
+      "tags": [
+        "Zero Gravity",
+        "Cooking",
+        "Alien Guests"
+      ],
+      "features": [
+        "Momentum-based ingredient preparation",
+        "Recipe discovery through guest preferences",
+        "Relaxed service and challenge modes"
+      ],
+      "ageRating": "Everyone Placeholder",
+      "accessibility": [
+        "No-penalty relaxed service mode",
+        "Ingredient shapes never rely on color alone",
+        "Co-op actions support one-handed layouts"
+      ],
+      "dna": {
+        "strategy": 3,
+        "speed": 2,
+        "exploration": 3,
+        "cooperation": 4,
+        "intensity": 1
+      },
+      "thumbnailImageAlt": "Orbit Chef card art showing a cheerful cook guiding a pan and colorful ingredients through zero-gravity heat rings in a cozy orbital restaurant windowed against a striped gas giant.",
+      "coverImageAlt": "Orbit Chef cover art showing a cheerful cook guiding a pan and colorful ingredients through zero-gravity heat rings against a cozy orbital restaurant windowed against a striped gas giant.",
+      "heroImageAlt": "Wide Orbit Chef artwork showing a cheerful cook guiding a pan and colorful ingredients through zero-gravity heat rings in a cozy orbital restaurant windowed against a striped gas giant."
+    },
+    {
+      "id": "threadbound-tactics",
+      "slug": "threadbound-tactics",
+      "title": "Threadbound Tactics",
+      "tagline": "Pull one fate and the whole battlefield moves.",
+      "shortDescription": "A tactical card battler where units are physically linked by threads of cause and effect.",
+      "description": "Deploy storybook champions onto a woven battlefield, then bind their fates with tactical threads. Damage, movement, and status effects travel along each connection, turning every card into a decision about who shares the consequence.",
+      "developer": "Knot & Quill",
+      "publisher": "FunISP",
+      "genres": [
+        "Tactical",
+        "Card Battler"
+      ],
+      "platforms": [
+        "Windows",
+        "Linux",
+        "Nintendo Switch"
+      ],
+      "playerModes": [
+        "Single Player",
+        "Online Multiplayer"
+      ],
+      "status": "Coming Soon",
+      "releaseDate": "2026-11-19",
+      "announcementDate": "2026-02-26",
+      "featured": false,
+      "priority": 84,
+      "coverImage": "images/games/threadbound-tactics/cover.svg",
+      "heroImage": "images/games/threadbound-tactics/hero.svg",
+      "thumbnailImage": "images/games/threadbound-tactics/card.svg",
+      "gallery": [
+        {
+          "src": "images/games/threadbound-tactics/gallery-01.svg",
+          "alt": "Threadbound Tactics concept scene: A single red thread carrying an attack effect through three linked units.",
+          "caption": "A single red thread carrying an attack effect through three linked units."
+        },
+        {
+          "src": "images/games/threadbound-tactics/gallery-02.svg",
+          "alt": "Threadbound Tactics concept scene: An overhead plan of patterned unit connections across a fabric grid.",
+          "caption": "An overhead plan of patterned unit connections across a fabric grid."
+        }
+      ],
+      "accentColor": "#F5C1FF",
+      "secondaryColor": "#5EE5C8",
+      "tags": [
+        "Linked Units",
+        "Deckbuilding",
+        "Storybook"
+      ],
+      "features": [
+        "Effects propagate across player-made links",
+        "Campaign deck evolves with narrative choices",
+        "Transparent intent previews"
+      ],
+      "ageRating": "Rating Pending",
+      "accessibility": [
+        "Full keyboard and controller navigation",
+        "Connection paths use distinct patterns",
+        "Screen-reader labels for card state"
+      ],
+      "dna": {
+        "strategy": 5,
+        "speed": 1,
+        "exploration": 3,
+        "cooperation": 2,
+        "intensity": 3
+      },
+      "thumbnailImageAlt": "Threadbound Tactics card art showing storybook champions on a woven tactical grid connected by luminous fate threads in a dark embroidery battlefield surrounded by upright cards and spools of enchanted thread.",
+      "coverImageAlt": "Threadbound Tactics cover art showing storybook champions on a woven tactical grid connected by luminous fate threads against a dark embroidery battlefield surrounded by upright cards and spools of enchanted thread.",
+      "heroImageAlt": "Wide Threadbound Tactics artwork showing storybook champions on a woven tactical grid connected by luminous fate threads in a dark embroidery battlefield surrounded by upright cards and spools of enchanted thread."
+    },
+    {
+      "id": "ghost-frequency",
+      "slug": "ghost-frequency",
+      "title": "Ghost Frequency",
+      "tagline": "Remix the messages the dead left on air.",
+      "shortDescription": "A narrative rhythm mystery conducted through a pirate radio console.",
+      "description": "Host the midnight slot at an abandoned radio station and discover voices encoded inside forgotten records. Mix loops to answer their broadcasts, reconstruct a town’s final night, and choose which transmission reaches the living.",
+      "developer": "Dead Air Club",
+      "publisher": "FunISP",
+      "genres": [
+        "Rhythm",
+        "Narrative"
+      ],
+      "platforms": [
+        "Windows",
+        "macOS",
+        "PlayStation 5"
+      ],
+      "playerModes": [
+        "Single Player"
+      ],
+      "status": "Released",
+      "releaseDate": "2024-10-31",
+      "announcementDate": "2024-02-13",
+      "featured": false,
+      "priority": 70,
+      "coverImage": "images/games/ghost-frequency/cover.svg",
+      "heroImage": "images/games/ghost-frequency/hero.svg",
+      "thumbnailImage": "images/games/ghost-frequency/card.svg",
+      "gallery": [
+        {
+          "src": "images/games/ghost-frequency/gallery-01.svg",
+          "alt": "Ghost Frequency concept scene: A ghost voice resolving from layered record loops over the mixing desk.",
+          "caption": "A ghost voice resolving from layered record loops over the mixing desk."
+        },
+        {
+          "src": "images/games/ghost-frequency/gallery-02.svg",
+          "alt": "Ghost Frequency concept scene: The station tower broadcasting a final cyan-violet signal across a sleeping town.",
+          "caption": "The station tower broadcasting a final cyan-violet signal across a sleeping town."
+        }
+      ],
+      "accentColor": "#85FFF2",
+      "secondaryColor": "#C56BFF",
+      "tags": [
+        "Pirate Radio",
+        "Remixing",
+        "Ghost Story"
+      ],
+      "features": [
+        "Dialogue through live music mixing",
+        "Branching broadcast archive",
+        "Original reactive score"
+      ],
+      "ageRating": "Teen Placeholder",
+      "accessibility": [
+        "Captioned lyrics and audio events",
+        "Beat assist and auto-tempo options",
+        "No mandatory rapid button presses"
+      ],
+      "dna": {
+        "strategy": 2,
+        "speed": 3,
+        "exploration": 4,
+        "cooperation": 1,
+        "intensity": 3
+      },
+      "thumbnailImageAlt": "Ghost Frequency card art showing a midnight radio host mixing spectral waveforms as a translucent caller forms above the console in an abandoned analog studio of glowing dials, vinyl loops, rain-dark windows, and violet air.",
+      "coverImageAlt": "Ghost Frequency cover art showing a midnight radio host mixing spectral waveforms as a translucent caller forms above the console against an abandoned analog studio of glowing dials, vinyl loops, rain-dark windows, and violet air.",
+      "heroImageAlt": "Wide Ghost Frequency artwork showing a midnight radio host mixing spectral waveforms as a translucent caller forms above the console in an abandoned analog studio of glowing dials, vinyl loops, rain-dark windows, and violet air."
+    },
+    {
+      "id": "chrome-caravan",
+      "slug": "chrome-caravan",
+      "title": "Chrome Caravan",
+      "tagline": "Keep moving. The desert learns your shape.",
+      "shortDescription": "A convoy survival game across a metallic desert that assembles predators from your debris.",
+      "description": "Lead a modular caravan across dunes of magnetic dust. Scavenge wrecks, rearrange vehicles while rolling, and leave as little behind as possible—the desert studies every discarded part and builds hunters designed for your convoy.",
+      "developer": "Dust Magnet",
+      "publisher": "FunISP",
+      "genres": [
+        "Survival",
+        "Exploration"
+      ],
+      "platforms": [
+        "Windows",
+        "Linux",
+        "Xbox Series X|S"
+      ],
+      "playerModes": [
+        "Single Player",
+        "Online Co-op"
+      ],
+      "status": "In Development",
+      "releaseDate": null,
+      "announcementDate": "2026-05-26",
+      "featured": false,
+      "priority": 74,
+      "coverImage": "images/games/chrome-caravan/cover.svg",
+      "heroImage": "images/games/chrome-caravan/hero.svg",
+      "thumbnailImage": "images/games/chrome-caravan/card.svg",
+      "gallery": [
+        {
+          "src": "images/games/chrome-caravan/gallery-01.svg",
+          "alt": "Chrome Caravan concept scene: Engineers transferring a module between vehicles without stopping.",
+          "caption": "Engineers transferring a module between vehicles without stopping."
+        },
+        {
+          "src": "images/games/chrome-caravan/gallery-02.svg",
+          "alt": "Chrome Caravan concept scene: Discarded parts levitating behind the convoy to form a many-legged hunter.",
+          "caption": "Discarded parts levitating behind the convoy to form a many-legged hunter."
+        }
+      ],
+      "accentColor": "#FFB36A",
+      "secondaryColor": "#73D8FF",
+      "tags": [
+        "Modular Convoy",
+        "Magnetic Desert",
+        "Adaptive Threats"
+      ],
+      "features": [
+        "Reconfigure the convoy without stopping",
+        "Enemies evolve from abandoned components",
+        "Cooperative navigation and engineering roles"
+      ],
+      "ageRating": "Rating Pending",
+      "accessibility": [
+        "Driving and repair assists",
+        "Threat direction shown visually and sonically",
+        "Adjustable resource scarcity"
+      ],
+      "dna": {
+        "strategy": 4,
+        "speed": 3,
+        "exploration": 5,
+        "cooperation": 5,
+        "intensity": 4
+      },
+      "thumbnailImageAlt": "Chrome Caravan card art showing a linked convoy of modular chrome vehicles crossing magnetic orange dunes in a metallic desert storm where scrap rises into the outline of a pursuing machine predator.",
+      "coverImageAlt": "Chrome Caravan cover art showing a linked convoy of modular chrome vehicles crossing magnetic orange dunes against a metallic desert storm where scrap rises into the outline of a pursuing machine predator.",
+      "heroImageAlt": "Wide Chrome Caravan artwork showing a linked convoy of modular chrome vehicles crossing magnetic orange dunes in a metallic desert storm where scrap rises into the outline of a pursuing machine predator."
+    },
+    {
+      "id": "mosslight-station",
+      "slug": "mosslight-station",
+      "title": "Mosslight Station",
+      "tagline": "Bring the abandoned station gently back to life.",
+      "shortDescription": "A cozy builder about restoring a railway stop with bioluminescent plants.",
+      "description": "Reopen a forest station where trains stopped coming years ago. Guide luminous moss through old signal boxes, furnish platforms for nocturnal travelers, and let each arriving creature reshape the timetable and the garden around it.",
+      "developer": "Fern Signal",
+      "publisher": "FunISP",
+      "genres": [
+        "Cozy",
+        "Builder"
+      ],
+      "platforms": [
+        "Windows",
+        "macOS",
+        "Nintendo Switch"
+      ],
+      "playerModes": [
+        "Single Player"
+      ],
+      "status": "Announced",
+      "releaseDate": null,
+      "announcementDate": "2026-07-01",
+      "featured": false,
+      "priority": 66,
+      "coverImage": "images/games/mosslight-station/cover.svg",
+      "heroImage": "images/games/mosslight-station/hero.svg",
+      "thumbnailImage": "images/games/mosslight-station/card.svg",
+      "gallery": [
+        {
+          "src": "images/games/mosslight-station/gallery-01.svg",
+          "alt": "Mosslight Station concept scene: The first small train arriving beneath a canopy of luminous leaves.",
+          "caption": "The first small train arriving beneath a canopy of luminous leaves."
+        },
+        {
+          "src": "images/games/mosslight-station/gallery-02.svg",
+          "alt": "Mosslight Station concept scene: Creature passengers planting new moss around a restored signal lever.",
+          "caption": "Creature passengers planting new moss around a restored signal lever."
+        }
+      ],
+      "accentColor": "#8FFF8A",
+      "secondaryColor": "#FFD56A",
+      "tags": [
+        "Bioluminescence",
+        "Railway",
+        "Restoration"
+      ],
+      "features": [
+        "Plants power restored station systems",
+        "Traveler stories alter the timetable",
+        "Freeform decorating with no fail state"
+      ],
+      "ageRating": "Rating Pending",
+      "accessibility": [
+        "Pause time while decorating",
+        "Plant health uses shape and texture cues",
+        "Optional task guidance"
+      ],
+      "dna": {
+        "strategy": 2,
+        "speed": 1,
+        "exploration": 3,
+        "cooperation": 1,
+        "intensity": 1
+      },
+      "thumbnailImageAlt": "Mosslight Station card art showing a tiny forest railway station relit by bioluminescent moss and lantern plants in rain-soft tracks under giant ferns, an old signal box, and a warm wooden platform.",
+      "coverImageAlt": "Mosslight Station cover art showing a tiny forest railway station relit by bioluminescent moss and lantern plants against rain-soft tracks under giant ferns, an old signal box, and a warm wooden platform.",
+      "heroImageAlt": "Wide Mosslight Station artwork showing a tiny forest railway station relit by bioluminescent moss and lantern plants in rain-soft tracks under giant ferns, an old signal box, and a warm wooden platform."
+    },
+    {
+      "id": "hexwake",
+      "slug": "hexwake",
+      "title": "Hexwake",
+      "tagline": "Your deck is the sea. Every spell leaves a wake.",
+      "shortDescription": "A nautical card roguelite fought across a shifting hexagonal ocean.",
+      "description": "Sail a paper fleet through a hex-grid archipelago where played cards become permanent currents. Draft weather, monsters, and maneuvers into the same deck, then navigate the consequences you left behind on earlier voyages.",
+      "developer": "Sixth Tide",
+      "publisher": "FunISP",
+      "genres": [
+        "Card Battler",
+        "Roguelite"
+      ],
+      "platforms": [
+        "Windows",
+        "Linux",
+        "Nintendo Switch"
+      ],
+      "playerModes": [
+        "Single Player"
+      ],
+      "status": "Released",
+      "releaseDate": "2025-07-16",
+      "announcementDate": "2024-11-08",
+      "featured": false,
+      "priority": 77,
+      "coverImage": "images/games/hexwake/cover.svg",
+      "heroImage": "images/games/hexwake/hero.svg",
+      "thumbnailImage": "images/games/hexwake/card.svg",
+      "gallery": [
+        {
+          "src": "images/games/hexwake/gallery-01.svg",
+          "alt": "Hexwake concept scene: A storm card permanently carving a new current through the hex map.",
+          "caption": "A storm card permanently carving a new current through the hex map."
+        },
+        {
+          "src": "images/games/hexwake/gallery-02.svg",
+          "alt": "Hexwake concept scene: Three paper vessels surrounding a many-tentacled ink creature.",
+          "caption": "Three paper vessels surrounding a many-tentacled ink creature."
+        }
+      ],
+      "accentColor": "#50E3D2",
+      "secondaryColor": "#FFCE62",
+      "tags": [
+        "Hex Ocean",
+        "Deckbuilding",
+        "Paper Fleet"
+      ],
+      "features": [
+        "Cards permanently alter ocean currents",
+        "Compact forty-minute voyages",
+        "Ships, weather, and enemies share one deck"
+      ],
+      "ageRating": "Everyone 10+ Placeholder",
+      "accessibility": [
+        "Card text scaling",
+        "Patterned hex and current indicators",
+        "Unlimited planning time"
+      ],
+      "dna": {
+        "strategy": 5,
+        "speed": 1,
+        "exploration": 4,
+        "cooperation": 1,
+        "intensity": 3
+      },
+      "thumbnailImageAlt": "Hexwake card art showing a folded-paper fleet sailing a turquoise hexagonal sea shaped by spell cards in a graphic archipelago of inked waves, gold currents, weather sigils, and sea monsters.",
+      "coverImageAlt": "Hexwake cover art showing a folded-paper fleet sailing a turquoise hexagonal sea shaped by spell cards against a graphic archipelago of inked waves, gold currents, weather sigils, and sea monsters.",
+      "heroImageAlt": "Wide Hexwake artwork showing a folded-paper fleet sailing a turquoise hexagonal sea shaped by spell cards in a graphic archipelago of inked waves, gold currents, weather sigils, and sea monsters."
+    },
+    {
+      "id": "lanterns-of-the-deep",
+      "slug": "lanterns-of-the-deep",
+      "title": "Lanterns of the Deep",
+      "tagline": "Light the ruins before the ocean remembers them.",
+      "shortDescription": "A quiet underwater expedition through ruins that exist only inside pools of light.",
+      "description": "Pilot a hand-built submersible below the sunlit world and carry living lanterns into a drowned civilization. Architecture appears only while illuminated, forcing you to place a trail of light through trenches shared with vast, curious creatures.",
+      "developer": "Blue Below",
+      "publisher": "FunISP",
+      "genres": [
+        "Exploration",
+        "Adventure"
+      ],
+      "platforms": [
+        "Windows",
+        "PlayStation 5",
+        "Xbox Series X|S"
+      ],
+      "playerModes": [
+        "Single Player"
+      ],
+      "status": "Coming Soon",
+      "releaseDate": "2027-04-08",
+      "announcementDate": "2026-03-12",
+      "featured": true,
+      "priority": 96,
+      "coverImage": "images/games/lanterns-of-the-deep/cover.svg",
+      "heroImage": "images/games/lanterns-of-the-deep/hero.svg",
+      "thumbnailImage": "images/games/lanterns-of-the-deep/card.svg",
+      "gallery": [
+        {
+          "src": "images/games/lanterns-of-the-deep/gallery-01.svg",
+          "alt": "Lanterns of the Deep concept scene: Lanterns revealing a complete temple only within overlapping pools of light.",
+          "caption": "Lanterns revealing a complete temple only within overlapping pools of light."
+        },
+        {
+          "src": "images/games/lanterns-of-the-deep/gallery-02.svg",
+          "alt": "Lanterns of the Deep concept scene: The submersible passing beneath an immense translucent sea creature.",
+          "caption": "The submersible passing beneath an immense translucent sea creature."
+        }
+      ],
+      "accentColor": "#70F6E2",
+      "secondaryColor": "#FFC85C",
+      "tags": [
+        "Deep Sea",
+        "Living Light",
+        "Ancient Ruins"
+      ],
+      "features": [
+        "Light reveals navigable architecture",
+        "Nonviolent encounters with abyssal life",
+        "Lantern ecosystem and route planning"
+      ],
+      "ageRating": "Rating Pending",
+      "accessibility": [
+        "Thalassophobia comfort settings",
+        "Navigation and depth assists",
+        "Brightness range calibrated for readable darkness"
+      ],
+      "dna": {
+        "strategy": 3,
+        "speed": 1,
+        "exploration": 5,
+        "cooperation": 1,
+        "intensity": 3
+      },
+      "thumbnailImageAlt": "Lanterns of the Deep card art showing a tiny submersible following living gold lanterns through monumental drowned ruins in a near-black abyss with teal columns, drifting silt, and the silhouette of a vast gentle creature.",
+      "coverImageAlt": "Lanterns of the Deep cover art showing a tiny submersible following living gold lanterns through monumental drowned ruins against a near-black abyss with teal columns, drifting silt, and the silhouette of a vast gentle creature.",
+      "heroImageAlt": "Wide Lanterns of the Deep artwork showing a tiny submersible following living gold lanterns through monumental drowned ruins in a near-black abyss with teal columns, drifting silt, and the silhouette of a vast gentle creature."
+    },
+    {
+      "id": "pocket-planet-foundry",
+      "slug": "pocket-planet-foundry",
+      "title": "Pocket Planet Foundry",
+      "tagline": "Build a world. Wind it up. See who arrives.",
+      "shortDescription": "A miniature planet builder where tiny worlds run as clockwork ecosystems.",
+      "description": "Assemble palm-sized planets from terrain wedges, weather gears, and improbable moons. Wind each world into motion, study the creatures that emerge, then tune the machinery without breaking the delicate stories happening on its surface.",
+      "developer": "Little Gravity",
+      "publisher": "FunISP",
+      "genres": [
+        "Builder",
+        "Simulation"
+      ],
+      "platforms": [
+        "Windows",
+        "macOS",
+        "Web"
+      ],
+      "playerModes": [
+        "Single Player"
+      ],
+      "status": "Early Access",
+      "releaseDate": "2026-02-19",
+      "announcementDate": "2025-08-28",
+      "featured": false,
+      "priority": 80,
+      "coverImage": "images/games/pocket-planet-foundry/cover.svg",
+      "heroImage": "images/games/pocket-planet-foundry/hero.svg",
+      "thumbnailImage": "images/games/pocket-planet-foundry/card.svg",
+      "gallery": [
+        {
+          "src": "images/games/pocket-planet-foundry/gallery-01.svg",
+          "alt": "Pocket Planet Foundry concept scene: A newly wound planet unfolding forests and weather around its equator.",
+          "caption": "A newly wound planet unfolding forests and weather around its equator."
+        },
+        {
+          "src": "images/games/pocket-planet-foundry/gallery-02.svg",
+          "alt": "Pocket Planet Foundry concept scene: Tiny inhabitants building a town beside visible climate gears.",
+          "caption": "Tiny inhabitants building a town beside visible climate gears."
+        }
+      ],
+      "accentColor": "#70E7FF",
+      "secondaryColor": "#FF8C72",
+      "tags": [
+        "Tiny Worlds",
+        "Clockwork",
+        "Ecosystems"
+      ],
+      "features": [
+        "Snap-together spherical terrain",
+        "Clockwork climate simulation",
+        "Observe emergent miniature cultures"
+      ],
+      "ageRating": "Everyone Placeholder",
+      "accessibility": [
+        "Time can pause at any moment",
+        "Zoom and interface scaling",
+        "Colorblind-safe biome overlays"
+      ],
+      "dna": {
+        "strategy": 4,
+        "speed": 1,
+        "exploration": 4,
+        "cooperation": 1,
+        "intensity": 1
+      },
+      "thumbnailImageAlt": "Pocket Planet Foundry card art showing hands assembling a tiny clockwork planet from biome wedges, gears, and miniature moons in a bright cosmic workbench scattered with brass tools and orbiting ecosystem parts.",
+      "coverImageAlt": "Pocket Planet Foundry cover art showing hands assembling a tiny clockwork planet from biome wedges, gears, and miniature moons against a bright cosmic workbench scattered with brass tools and orbiting ecosystem parts.",
+      "heroImageAlt": "Wide Pocket Planet Foundry artwork showing hands assembling a tiny clockwork planet from biome wedges, gears, and miniature moons in a bright cosmic workbench scattered with brass tools and orbiting ecosystem parts."
+    },
+    {
+      "id": "skyrail-syndicate",
+      "slug": "skyrail-syndicate",
+      "title": "Skyrail Syndicate",
+      "tagline": "Steal the route while the train is still drawing it.",
+      "shortDescription": "A kinetic platformer about rail thieves constructing their escape path in midair.",
+      "description": "Leap between suspended locomotives above a bottomless city and fire rail segments into open sky. Redirect rival trains, detach stolen carriages, and improvise an escape line before the route collapses behind your crew.",
+      "developer": "Switchyard Zero",
+      "publisher": "FunISP",
+      "genres": [
+        "Platformer",
+        "Action"
+      ],
+      "platforms": [
+        "Windows",
+        "PlayStation 5",
+        "Xbox Series X|S"
+      ],
+      "playerModes": [
+        "Single Player",
+        "Online Co-op"
+      ],
+      "status": "Concept",
+      "releaseDate": null,
+      "announcementDate": "2026-07-20",
+      "featured": false,
+      "priority": 58,
+      "coverImage": "images/games/skyrail-syndicate/cover.svg",
+      "heroImage": "images/games/skyrail-syndicate/hero.svg",
+      "thumbnailImage": "images/games/skyrail-syndicate/card.svg",
+      "gallery": [
+        {
+          "src": "images/games/skyrail-syndicate/gallery-01.svg",
+          "alt": "Skyrail Syndicate concept scene: A thief curving a fresh rail path around a tower during a jump.",
+          "caption": "A thief curving a fresh rail path around a tower during a jump."
+        },
+        {
+          "src": "images/games/skyrail-syndicate/gallery-02.svg",
+          "alt": "Skyrail Syndicate concept scene: Two co-op crews uncoupling a stolen carriage above the city void.",
+          "caption": "Two co-op crews uncoupling a stolen carriage above the city void."
+        }
+      ],
+      "accentColor": "#4EEBFF",
+      "secondaryColor": "#FF536F",
+      "tags": [
+        "Airborne Trains",
+        "Route Building",
+        "Heist"
+      ],
+      "features": [
+        "Place rails during traversal",
+        "Moving-train cooperative set pieces",
+        "Routes reward improvisation over memorization"
+      ],
+      "ageRating": "Rating Pending",
+      "accessibility": [
+        "Coyote time and jump assists",
+        "Optional route prediction line",
+        "Camera shake can be disabled"
+      ],
+      "dna": {
+        "strategy": 3,
+        "speed": 5,
+        "exploration": 3,
+        "cooperation": 4,
+        "intensity": 5
+      },
+      "thumbnailImageAlt": "Skyrail Syndicate card art showing masked rail thieves leaping between airborne trains while firing new track into open sky in a vertical neon city beneath suspended rails, clouds, cables, and falling carriages.",
+      "coverImageAlt": "Skyrail Syndicate cover art showing masked rail thieves leaping between airborne trains while firing new track into open sky against a vertical neon city beneath suspended rails, clouds, cables, and falling carriages.",
+      "heroImageAlt": "Wide Skyrail Syndicate artwork showing masked rail thieves leaping between airborne trains while firing new track into open sky in a vertical neon city beneath suspended rails, clouds, cables, and falling carriages."
+    },
+    {
+      "id": "starless-courier",
+      "slug": "starless-courier",
+      "title": "Starless Courier",
+      "tagline": "Deliver one last light across a dead constellation.",
+      "shortDescription": "A minimalist arcade journey navigating entirely by the wake of your own signal.",
+      "description": "Cross a constellation after every star has gone dark, carrying a fragile beacon between silent outposts. Your courier sees only the luminous trail left behind, turning each delivery into a dance of memory, momentum, and dwindling light.",
+      "developer": "Afterglow Unit",
+      "publisher": "FunISP",
+      "genres": [
+        "Arcade",
+        "Adventure"
+      ],
+      "platforms": [
+        "Windows",
+        "Linux",
+        "Web"
+      ],
+      "playerModes": [
+        "Single Player"
+      ],
+      "status": "Legacy",
+      "releaseDate": "2022-08-04",
+      "announcementDate": "2022-02-02",
+      "featured": false,
+      "priority": 42,
+      "coverImage": "images/games/starless-courier/cover.svg",
+      "heroImage": "images/games/starless-courier/hero.svg",
+      "thumbnailImage": "images/games/starless-courier/card.svg",
+      "gallery": [
+        {
+          "src": "images/games/starless-courier/gallery-01.svg",
+          "alt": "Starless Courier concept scene: The courier looping its own fading path to locate a silent outpost.",
+          "caption": "The courier looping its own fading path to locate a silent outpost."
+        },
+        {
+          "src": "images/games/starless-courier/gallery-02.svg",
+          "alt": "Starless Courier concept scene: Multiple completed delivery trails briefly forming a new constellation.",
+          "caption": "Multiple completed delivery trails briefly forming a new constellation."
+        }
+      ],
+      "accentColor": "#F4F6FF",
+      "secondaryColor": "#697CFF",
+      "tags": [
+        "Minimalist",
+        "Momentum",
+        "Light Trail"
+      ],
+      "features": [
+        "Navigate by your fading path",
+        "Compact score-attack deliveries",
+        "A constellation rebuilt by completed routes"
+      ],
+      "ageRating": "Everyone Placeholder",
+      "accessibility": [
+        "High-contrast trail modes",
+        "Game speed presets",
+        "Steering and collision assists"
+      ],
+      "dna": {
+        "strategy": 2,
+        "speed": 4,
+        "exploration": 4,
+        "cooperation": 1,
+        "intensity": 3
+      },
+      "thumbnailImageAlt": "Starless Courier card art showing a tiny courier craft carrying the only white beacon through a constellation with no stars in near-total blue-black space visible only through one fading ribbon of traveled light.",
+      "coverImageAlt": "Starless Courier cover art showing a tiny courier craft carrying the only white beacon through a constellation with no stars against near-total blue-black space visible only through one fading ribbon of traveled light.",
+      "heroImageAlt": "Wide Starless Courier artwork showing a tiny courier craft carrying the only white beacon through a constellation with no stars in near-total blue-black space visible only through one fading ribbon of traveled light."
+    },
+    {
+      "id": "circuit-familiar",
+      "slug": "circuit-familiar",
+      "title": "Circuit Familiar",
+      "tagline": "Teach a tiny machine to break very large rules.",
+      "shortDescription": "A programmable puzzle-tactics game starring a curious robot companion.",
+      "description": "Build a command deck for a palm-sized familiar that learns from every failed experiment. Route it through oversized electronic ruins, combine simple behaviors into clever plans, and discover why the machines are dreaming of magic.",
+      "developer": "Copper Moth",
+      "publisher": "FunISP",
+      "genres": [
+        "Puzzle",
+        "Tactical"
+      ],
+      "platforms": [
+        "Windows",
+        "macOS",
+        "Nintendo Switch"
+      ],
+      "playerModes": [
+        "Single Player"
+      ],
+      "status": "In Development",
+      "releaseDate": null,
+      "announcementDate": "2026-06-02",
+      "featured": false,
+      "priority": 73,
+      "coverImage": "images/games/circuit-familiar/cover.svg",
+      "heroImage": "images/games/circuit-familiar/hero.svg",
+      "thumbnailImage": "images/games/circuit-familiar/card.svg",
+      "gallery": [
+        {
+          "src": "images/games/circuit-familiar/gallery-01.svg",
+          "alt": "Circuit Familiar concept scene: The familiar executing a chain of movement, mirror, and pulse commands.",
+          "caption": "The familiar executing a chain of movement, mirror, and pulse commands."
+        },
+        {
+          "src": "images/games/circuit-familiar/gallery-02.svg",
+          "alt": "Circuit Familiar concept scene: A failed command sequence becoming a playful new learned behavior.",
+          "caption": "A failed command sequence becoming a playful new learned behavior."
+        }
+      ],
+      "accentColor": "#70FFD4",
+      "secondaryColor": "#FFB65C",
+      "tags": [
+        "Visual Programming",
+        "Robot Companion",
+        "Automation"
+      ],
+      "features": [
+        "Compose behaviors from readable command cards",
+        "The familiar learns expressive idle routines",
+        "Solutions scale from direct control to automation"
+      ],
+      "ageRating": "Rating Pending",
+      "accessibility": [
+        "Step-through simulation and unlimited undo",
+        "Commands use icons, text, and distinct shapes",
+        "Hints explain logic without completing puzzles"
+      ],
+      "dna": {
+        "strategy": 5,
+        "speed": 1,
+        "exploration": 3,
+        "cooperation": 1,
+        "intensity": 2
+      },
+      "thumbnailImageAlt": "Circuit Familiar card art showing a palm-sized round robot arranging glowing command cards across a giant circuit ruin in an oversized electronic temple of copper paths, switches, and warm magical sparks.",
+      "coverImageAlt": "Circuit Familiar cover art showing a palm-sized round robot arranging glowing command cards across a giant circuit ruin against an oversized electronic temple of copper paths, switches, and warm magical sparks.",
+      "heroImageAlt": "Wide Circuit Familiar artwork showing a palm-sized round robot arranging glowing command cards across a giant circuit ruin in an oversized electronic temple of copper paths, switches, and warm magical sparks."
+    }
+  ]
+}

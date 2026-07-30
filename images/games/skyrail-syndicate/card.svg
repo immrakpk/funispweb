@@ -1,0 +1,32 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="800" height="1000" viewBox="0 0 800 1000" role="img" aria-labelledby="skyrail-syndicate-card-title skyrail-syndicate-card-desc">
+  <title id="skyrail-syndicate-card-title">Skyrail Syndicate original concept artwork</title>
+  <desc id="skyrail-syndicate-card-desc">Skyrail Syndicate card art showing masked rail thieves leaping between airborne trains while firing new track into open sky in a vertical neon city beneath suspended rails, clouds, cables, and falling carriages.</desc>
+  <defs>
+    <linearGradient id="skyrail-syndicate-card-bg" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#03050B"/><stop offset=".5" stop-color="#090D1A"/><stop offset="1" stop-color="#FF536F" stop-opacity=".16"/></linearGradient>
+    <radialGradient id="skyrail-syndicate-card-atmosphere"><stop stop-color="#4EEBFF" stop-opacity=".2"/><stop offset="1" stop-color="#4EEBFF" stop-opacity="0"/></radialGradient>
+    <radialGradient id="skyrail-syndicate-card-sun"><stop stop-color="#FFF2B0"/><stop offset=".34" stop-color="#4EEBFF"/><stop offset="1" stop-color="#FF536F" stop-opacity=".08"/></radialGradient>
+    <linearGradient id="skyrail-syndicate-card-beam"><stop stop-color="#4EEBFF" stop-opacity="0"/><stop offset="1" stop-color="#4EEBFF"/></linearGradient>
+    <linearGradient id="skyrail-syndicate-card-glass"><stop stop-color="#4EEBFF" stop-opacity=".1"/><stop offset=".5" stop-color="#F5FBFF" stop-opacity=".65"/><stop offset="1" stop-color="#FF536F" stop-opacity=".18"/></linearGradient>
+    <linearGradient id="skyrail-syndicate-card-planet" x2="1" y2="1"><stop stop-color="#4EEBFF"/><stop offset=".5" stop-color="#FF536F"/><stop offset="1" stop-color="#111633"/></linearGradient>
+    <linearGradient id="skyrail-syndicate-card-ghost" y2="1"><stop stop-color="#4EEBFF" stop-opacity=".12"/><stop offset="1" stop-color="#FF536F" stop-opacity=".55"/></linearGradient>
+    <linearGradient id="skyrail-syndicate-card-trail"><stop stop-color="#FF536F" stop-opacity="0"/><stop offset=".55" stop-color="#FF536F"/><stop offset="1" stop-color="#4EEBFF"/></linearGradient>
+    <linearGradient id="skyrail-syndicate-card-overlay"><stop stop-color="#03050B"/><stop offset="1" stop-color="#03050B" stop-opacity="0"/></linearGradient>
+    <linearGradient id="skyrail-syndicate-card-bottom" x1="0" y1="1" x2="0" y2="0"><stop stop-color="#03050B"/><stop offset="1" stop-color="#03050B" stop-opacity="0"/></linearGradient>
+    <pattern id="skyrail-syndicate-card-grid" width="72" height="72" patternUnits="userSpaceOnUse"><path d="M72 0H0V72" fill="none" stroke="#FF536F" stroke-width="1" opacity=".1"/></pattern>
+    <filter id="skyrail-syndicate-card-glow" x="-80%" y="-80%" width="260%" height="260%"><feGaussianBlur stdDeviation="6.4" result="blur"/><feMerge><feMergeNode in="blur"/><feMergeNode in="SourceGraphic"/></feMerge></filter>
+    <filter id="skyrail-syndicate-card-hot" x="-100%" y="-100%" width="300%" height="300%"><feGaussianBlur stdDeviation="14.4" result="blur"/><feMerge><feMergeNode in="blur"/><feMergeNode in="SourceGraphic"/></feMerge></filter>
+  </defs>
+  <rect width="800" height="1000" fill="url(#skyrail-syndicate-card-bg)"/>
+  <rect width="800" height="1000" fill="url(#skyrail-syndicate-card-grid)" transform="skewX(-3)"/>
+  <ellipse cx="496" cy="430" rx="416" ry="560" fill="url(#skyrail-syndicate-card-atmosphere)"/>
+  <g opacity=".75"><circle cx="119.9" cy="248.1" r="2.4" fill="#FF536F" opacity="0.6"/><circle cx="396.6" cy="188" r="1.7" fill="#FF536F" opacity="0.3"/><circle cx="610.8" cy="105" r="1.5" fill="#FF536F" opacity="0.5"/><circle cx="442.5" cy="138.4" r="1.7" fill="#FF536F" opacity="0.5"/><circle cx="136.4" cy="346.1" r="0.8" fill="#FF536F" opacity="0.5"/><circle cx="229.7" cy="383.2" r="1.7" fill="#FF536F" opacity="0.3"/><circle cx="159.9" cy="140" r="1.4" fill="#FF536F" opacity="0.4"/><circle cx="350.8" cy="601.2" r="1.4" fill="#FF536F" opacity="0.4"/><circle cx="528.2" cy="105.1" r="1.6" fill="#FF536F" opacity="0.4"/><circle cx="335.6" cy="762.5" r="2.4" fill="#FF536F" opacity="0.3"/><circle cx="274.4" cy="456" r="1.2" fill="#FF536F" opacity="0.7"/><circle cx="25" cy="291.9" r="1.1" fill="#FF536F" opacity="0.4"/><circle cx="235.4" cy="604" r="1.3" fill="#FF536F" opacity="0.3"/><circle cx="517.7" cy="410.9" r="1.5" fill="#FF536F" opacity="0.2"/><circle cx="716.3" cy="475.5" r="1.8" fill="#FF536F" opacity="0.4"/><circle cx="342.6" cy="154.6" r="1.1" fill="#FF536F" opacity="0.6"/><circle cx="514.5" cy="75.2" r="1.9" fill="#FF536F" opacity="0.3"/><circle cx="568.3" cy="86.7" r="1.5" fill="#FF536F" opacity="0.7"/><circle cx="561.5" cy="141.4" r="2.4" fill="#FF536F" opacity="0.3"/><circle cx="440.7" cy="433.1" r="1.3" fill="#FF536F" opacity="0.3"/><circle cx="133.6" cy="566.2" r="1.2" fill="#FF536F" opacity="0.5"/><circle cx="278.4" cy="729.7" r="1.7" fill="#FF536F" opacity="0.6"/></g>
+  <g><path d="M64 1000V210h104V1000m96 0V370h96V1000m160 0V160h128V1000m64 0V320h80V1000" stroke="#FF536F" stroke-opacity=".2" stroke-width="6"/>
+    <path d="M-40 750C200 240,440 960,848 300" fill="none" stroke="#20263A" stroke-width="26"/>
+    <path d="M-40 750C200 240,440 960,848 300" fill="none" stroke="#4EEBFF" stroke-width="5" stroke-dasharray="20 11" filter="url(#skyrail-syndicate-card-glow)"/>
+    <g transform="translate(396.8 610) rotate(-7)"><path d="M0 0h200l36 60v90h-248v-100z" fill="#111421" stroke="#FF536F" stroke-width="5"/><rect x="32" y="25" width="25.6" height="45" fill="#4EEBFF" opacity=".8"/><rect x="80" y="25" width="25.6" height="45" fill="#4EEBFF" opacity=".8"/><rect x="128" y="25" width="25.6" height="45" fill="#4EEBFF" opacity=".8"/><rect x="176" y="25" width="25.6" height="45" fill="#4EEBFF" opacity=".8"/></g>
+    <path d="M280 450q40 -120 80 0l24 90" fill="none" stroke="#F5FAFF" stroke-width="6"/>
+    <circle cx="320" cy="310" r="12.8" fill="#FF536F"/>
+    <path d="M344 400Q464 270 600 330" fill="none" stroke="#FF536F" stroke-width="4" stroke-dasharray="8 9"/></g>
+  <rect y="720" width="800" height="280" fill="url(#skyrail-syndicate-card-bottom)" opacity=".56"/>
+  <path d="M28 80V35H80M720 965H772V920" fill="none" stroke="#4EEBFF" stroke-width="2.4" opacity=".46"/>
+</svg>

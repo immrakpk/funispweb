@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="630" viewBox="0 0 1200 630" role="img" aria-labelledby="og-title">
+  <title id="og-title">FunISP — Publishing Worlds Worth Entering</title>
+  <defs><linearGradient id="og-bg" x2="1" y2="1"><stop stop-color="#05070D"/><stop offset=".65" stop-color="#0B1020"/><stop offset="1" stop-color="#25154C"/></linearGradient><linearGradient id="og-g"><stop stop-color="#34F5FF"/><stop offset=".5" stop-color="#8E5CFF"/><stop offset="1" stop-color="#FF3EA5"/></linearGradient><filter id="og-glow"><feGaussianBlur stdDeviation="7" result="b"/><feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge></filter></defs>
+  <rect width="1200" height="630" fill="url(#og-bg)"/><g transform="translate(820 315)" fill="none" filter="url(#og-glow)"><circle r="236" stroke="#34F5FF" stroke-width="3" stroke-dasharray="36 18"/><circle r="168" stroke="#8E5CFF" stroke-width="8" stroke-dasharray="7 22" transform="rotate(20)"/><path d="M-65-90h125l45 45v42H8v38h75v42H8v72h-73z" stroke="url(#og-g)" stroke-width="18" stroke-linejoin="round"/></g>
+  <text x="84" y="238" fill="#F5F7FF" font-family="Arial, Helvetica, sans-serif" font-size="88" font-weight="800" letter-spacing="8">FUNISP</text>
+  <text x="88" y="308" fill="#34F5FF" font-family="Arial, Helvetica, sans-serif" font-size="22" font-weight="700" letter-spacing="5">INDEPENDENT GAME PUBLISHING</text>
+  <text x="88" y="394" fill="#F5F7FF" font-family="Arial, Helvetica, sans-serif" font-size="37" font-weight="600">Publishing Worlds</text><text x="88" y="444" fill="#F5F7FF" font-family="Arial, Helvetica, sans-serif" font-size="37" font-weight="600">Worth Entering.</text>
+  <path d="M88 494h360" stroke="url(#og-g)" stroke-width="5"/>
+</svg>

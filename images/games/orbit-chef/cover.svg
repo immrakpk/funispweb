@@ -1,0 +1,33 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="800" height="1200" viewBox="0 0 800 1200" role="img" aria-labelledby="orbit-chef-cover-title orbit-chef-cover-desc">
+  <title id="orbit-chef-cover-title">Orbit Chef original concept artwork</title>
+  <desc id="orbit-chef-cover-desc">Orbit Chef cover art showing a cheerful cook guiding a pan and colorful ingredients through zero-gravity heat rings against a cozy orbital restaurant windowed against a striped gas giant.</desc>
+  <defs>
+    <linearGradient id="orbit-chef-cover-bg" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#03050B"/><stop offset=".5" stop-color="#090D1A"/><stop offset="1" stop-color="#63E8D5" stop-opacity=".16"/></linearGradient>
+    <radialGradient id="orbit-chef-cover-atmosphere"><stop stop-color="#FF9E5E" stop-opacity=".2"/><stop offset="1" stop-color="#FF9E5E" stop-opacity="0"/></radialGradient>
+    <radialGradient id="orbit-chef-cover-sun"><stop stop-color="#FFF2B0"/><stop offset=".34" stop-color="#FF9E5E"/><stop offset="1" stop-color="#63E8D5" stop-opacity=".08"/></radialGradient>
+    <linearGradient id="orbit-chef-cover-beam"><stop stop-color="#FF9E5E" stop-opacity="0"/><stop offset="1" stop-color="#FF9E5E"/></linearGradient>
+    <linearGradient id="orbit-chef-cover-glass"><stop stop-color="#FF9E5E" stop-opacity=".1"/><stop offset=".5" stop-color="#F5FBFF" stop-opacity=".65"/><stop offset="1" stop-color="#63E8D5" stop-opacity=".18"/></linearGradient>
+    <linearGradient id="orbit-chef-cover-planet" x2="1" y2="1"><stop stop-color="#FF9E5E"/><stop offset=".5" stop-color="#63E8D5"/><stop offset="1" stop-color="#111633"/></linearGradient>
+    <linearGradient id="orbit-chef-cover-ghost" y2="1"><stop stop-color="#FF9E5E" stop-opacity=".12"/><stop offset="1" stop-color="#63E8D5" stop-opacity=".55"/></linearGradient>
+    <linearGradient id="orbit-chef-cover-trail"><stop stop-color="#63E8D5" stop-opacity="0"/><stop offset=".55" stop-color="#63E8D5"/><stop offset="1" stop-color="#FF9E5E"/></linearGradient>
+    <linearGradient id="orbit-chef-cover-overlay"><stop stop-color="#03050B"/><stop offset="1" stop-color="#03050B" stop-opacity="0"/></linearGradient>
+    <linearGradient id="orbit-chef-cover-bottom" x1="0" y1="1" x2="0" y2="0"><stop stop-color="#03050B"/><stop offset="1" stop-color="#03050B" stop-opacity="0"/></linearGradient>
+    <pattern id="orbit-chef-cover-grid" width="72" height="72" patternUnits="userSpaceOnUse"><path d="M72 0H0V72" fill="none" stroke="#FF9E5E" stroke-width="1" opacity=".1"/></pattern>
+    <filter id="orbit-chef-cover-glow" x="-80%" y="-80%" width="260%" height="260%"><feGaussianBlur stdDeviation="6.4" result="blur"/><feMerge><feMergeNode in="blur"/><feMergeNode in="SourceGraphic"/></feMerge></filter>
+    <filter id="orbit-chef-cover-hot" x="-100%" y="-100%" width="300%" height="300%"><feGaussianBlur stdDeviation="14.4" result="blur"/><feMerge><feMergeNode in="blur"/><feMergeNode in="SourceGraphic"/></feMerge></filter>
+  </defs>
+  <rect width="800" height="1200" fill="url(#orbit-chef-cover-bg)"/>
+  <rect width="800" height="1200" fill="url(#orbit-chef-cover-grid)" transform="skewX(-1.6)"/>
+  <ellipse cx="520" cy="516" rx="416" ry="672" fill="url(#orbit-chef-cover-atmosphere)"/>
+  <g opacity=".75"><circle cx="503.4" cy="557.5" r="2.4" fill="#FF9E5E" opacity="0.3"/><circle cx="19.2" cy="291.4" r="1.8" fill="#FF9E5E" opacity="0.6"/><circle cx="307.5" cy="792.8" r="1" fill="#FF9E5E" opacity="0.4"/><circle cx="566.6" cy="153.2" r="0.9" fill="#FF9E5E" opacity="0.2"/><circle cx="161.4" cy="760.7" r="1.4" fill="#FF9E5E" opacity="0.6"/><circle cx="792.5" cy="623.2" r="1" fill="#FF9E5E" opacity="0.5"/><circle cx="787.9" cy="200.7" r="1.2" fill="#FF9E5E" opacity="0.5"/><circle cx="117.6" cy="419" r="1.3" fill="#FF9E5E" opacity="0.2"/><circle cx="676.7" cy="557" r="1.9" fill="#FF9E5E" opacity="0.2"/><circle cx="298.9" cy="147.7" r="2.4" fill="#FF9E5E" opacity="0.6"/><circle cx="417.1" cy="505.6" r="0.7" fill="#FF9E5E" opacity="0.2"/><circle cx="599.4" cy="788.9" r="1.3" fill="#FF9E5E" opacity="0.3"/><circle cx="713.6" cy="517.7" r="1.1" fill="#FF9E5E" opacity="0.4"/><circle cx="413.3" cy="412" r="1.1" fill="#FF9E5E" opacity="0.5"/><circle cx="451" cy="115.4" r="1.1" fill="#FF9E5E" opacity="0.5"/><circle cx="210.7" cy="62" r="1.7" fill="#FF9E5E" opacity="0.5"/><circle cx="63.4" cy="8.3" r="1.6" fill="#FF9E5E" opacity="0.4"/><circle cx="22.6" cy="446.4" r="1.8" fill="#FF9E5E" opacity="0.4"/><circle cx="615.7" cy="746.5" r="2.4" fill="#FF9E5E" opacity="0.7"/><circle cx="76.9" cy="449.5" r="1.1" fill="#FF9E5E" opacity="0.2"/><circle cx="444.1" cy="75.2" r="0.7" fill="#FF9E5E" opacity="0.3"/><circle cx="304.5" cy="136.3" r="1" fill="#FF9E5E" opacity="0.4"/></g>
+  <g><circle cx="672" cy="516" r="232" fill="url(#orbit-chef-cover-planet)" opacity=".7"/>
+    <ellipse cx="504" cy="600" rx="136" ry="112.2" fill="none" stroke="#63E8D5" stroke-width="3" opacity="0.4"/><ellipse cx="504" cy="600" rx="224" ry="184.8" fill="none" stroke="#FF9E5E" stroke-width="4" opacity="0.4"/><ellipse cx="504" cy="600" rx="312" ry="257.4" fill="none" stroke="#63E8D5" stroke-width="5" opacity="0.4"/>
+    <path d="M416 684q88 120 176 0l-24 132h-128z" fill="#17242A" stroke="#FF9E5E" stroke-width="5"/>
+    <path d="M584 720l112 60" stroke="#FF9E5E" stroke-width="10" stroke-linecap="round"/>
+    <g transform="translate(360 372) rotate(-8)"><circle r="14.4" fill="#FF9E5E" filter="url(#orbit-chef-cover-glow)"/></g><g transform="translate(472 252) rotate(15)"><circle r="19.2" fill="#63E8D5" filter="url(#orbit-chef-cover-glow)"/><path d="M-28 0h56M0 -28v56" stroke="#F6FFF5" stroke-width="3"/></g><g transform="translate(608 360) rotate(38)"><circle r="14.4" fill="#FF9E5E" filter="url(#orbit-chef-cover-glow)"/></g><g transform="translate(696 540) rotate(61)"><circle r="19.2" fill="#63E8D5" filter="url(#orbit-chef-cover-glow)"/><path d="M-28 0h56M0 -28v56" stroke="#F6FFF5" stroke-width="3"/></g><g transform="translate(320 624) rotate(84)"><circle r="14.4" fill="#63E8D5" filter="url(#orbit-chef-cover-glow)"/></g>
+    <path d="M176 804q32 -156 72 0l16 156h-104z" fill="#F1E7D2" stroke="#63E8D5" stroke-width="4"/>
+    <circle cx="232" cy="624" r="28" fill="#FF9E5E"/>
+    <path d="M200 732l-72 -96m96 96l88 -72" stroke="#F1E7D2" stroke-width="6"/></g>
+  <rect y="864" width="800" height="336" fill="url(#orbit-chef-cover-bottom)" opacity=".56"/>
+  <path d="M28 96V42H80M720 1158H772V1104" fill="none" stroke="#FF9E5E" stroke-width="2.4" opacity=".46"/>
+</svg>

@@ -1,0 +1,33 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1600" height="900" viewBox="0 0 1600 900" role="img" aria-labelledby="veilshot-gallery01-title veilshot-gallery01-desc">
+  <title id="veilshot-gallery01-title">Veilshot original concept artwork</title>
+  <desc id="veilshot-gallery01-desc">Veilshot concept scene: A glowing thread bridge suspended over a forbidden courtyard.</desc>
+  <defs>
+    <linearGradient id="veilshot-gallery01-bg" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#03050B"/><stop offset=".5" stop-color="#090D1A"/><stop offset="1" stop-color="#7A6CFF" stop-opacity=".16"/></linearGradient>
+    <radialGradient id="veilshot-gallery01-atmosphere"><stop stop-color="#FF4F9D" stop-opacity=".2"/><stop offset="1" stop-color="#FF4F9D" stop-opacity="0"/></radialGradient>
+    <radialGradient id="veilshot-gallery01-sun"><stop stop-color="#FFF2B0"/><stop offset=".34" stop-color="#FF4F9D"/><stop offset="1" stop-color="#7A6CFF" stop-opacity=".08"/></radialGradient>
+    <linearGradient id="veilshot-gallery01-beam"><stop stop-color="#FF4F9D" stop-opacity="0"/><stop offset="1" stop-color="#FF4F9D"/></linearGradient>
+    <linearGradient id="veilshot-gallery01-glass"><stop stop-color="#FF4F9D" stop-opacity=".1"/><stop offset=".5" stop-color="#F5FBFF" stop-opacity=".65"/><stop offset="1" stop-color="#7A6CFF" stop-opacity=".18"/></linearGradient>
+    <linearGradient id="veilshot-gallery01-planet" x2="1" y2="1"><stop stop-color="#FF4F9D"/><stop offset=".5" stop-color="#7A6CFF"/><stop offset="1" stop-color="#111633"/></linearGradient>
+    <linearGradient id="veilshot-gallery01-ghost" y2="1"><stop stop-color="#FF4F9D" stop-opacity=".12"/><stop offset="1" stop-color="#7A6CFF" stop-opacity=".55"/></linearGradient>
+    <linearGradient id="veilshot-gallery01-trail"><stop stop-color="#7A6CFF" stop-opacity="0"/><stop offset=".55" stop-color="#7A6CFF"/><stop offset="1" stop-color="#FF4F9D"/></linearGradient>
+    <linearGradient id="veilshot-gallery01-overlay"><stop stop-color="#03050B"/><stop offset="1" stop-color="#03050B" stop-opacity="0"/></linearGradient>
+    <linearGradient id="veilshot-gallery01-bottom" x1="0" y1="1" x2="0" y2="0"><stop stop-color="#03050B"/><stop offset="1" stop-color="#03050B" stop-opacity="0"/></linearGradient>
+    <pattern id="veilshot-gallery01-grid" width="81" height="81" patternUnits="userSpaceOnUse"><path d="M81 0H0V81" fill="none" stroke="#FF4F9D" stroke-width="1" opacity=".1"/></pattern>
+    <filter id="veilshot-gallery01-glow" x="-80%" y="-80%" width="260%" height="260%"><feGaussianBlur stdDeviation="7.2" result="blur"/><feMerge><feMergeNode in="blur"/><feMergeNode in="SourceGraphic"/></feMerge></filter>
+    <filter id="veilshot-gallery01-hot" x="-100%" y="-100%" width="300%" height="300%"><feGaussianBlur stdDeviation="16.2" result="blur"/><feMerge><feMergeNode in="blur"/><feMergeNode in="SourceGraphic"/></feMerge></filter>
+  </defs>
+  <rect width="1600" height="900" fill="url(#veilshot-gallery01-bg)"/>
+  <rect width="1600" height="900" fill="url(#veilshot-gallery01-grid)" transform="skewX(1.1999999999999993)"/>
+  <ellipse cx="1136" cy="387" rx="832" ry="504" fill="url(#veilshot-gallery01-atmosphere)"/>
+  <g opacity=".75"><circle cx="337.3" cy="647" r="2.4" fill="#FF4F9D" opacity="0.6"/><circle cx="601.2" cy="155.3" r="1.7" fill="#FF4F9D" opacity="0.2"/><circle cx="668.9" cy="484.5" r="1.6" fill="#FF4F9D" opacity="0.3"/><circle cx="59.1" cy="92.4" r="0.9" fill="#FF4F9D" opacity="0.2"/><circle cx="642" cy="92.9" r="1.8" fill="#FF4F9D" opacity="0.4"/><circle cx="684.7" cy="81.6" r="1.3" fill="#FF4F9D" opacity="0.4"/><circle cx="243.5" cy="547.4" r="1" fill="#FF4F9D" opacity="0.2"/><circle cx="462.8" cy="48.9" r="1.2" fill="#FF4F9D" opacity="0.4"/><circle cx="626.8" cy="387.5" r="1.8" fill="#FF4F9D" opacity="0.4"/><circle cx="374.2" cy="232.8" r="2.4" fill="#FF4F9D" opacity="0.5"/><circle cx="308.4" cy="352.2" r="1.8" fill="#FF4F9D" opacity="0.3"/><circle cx="774.5" cy="159.2" r="1" fill="#FF4F9D" opacity="0.4"/><circle cx="596.9" cy="287" r="0.8" fill="#FF4F9D" opacity="0.2"/><circle cx="1322.4" cy="322.2" r="1.5" fill="#FF4F9D" opacity="0.6"/><circle cx="21.5" cy="115.8" r="1.4" fill="#FF4F9D" opacity="0.4"/><circle cx="536.3" cy="597.3" r="1.8" fill="#FF4F9D" opacity="0.6"/><circle cx="840.6" cy="563" r="1" fill="#FF4F9D" opacity="0.5"/><circle cx="782.2" cy="124" r="1" fill="#FF4F9D" opacity="0.6"/><circle cx="1598.5" cy="204.2" r="2.4" fill="#FF4F9D" opacity="0.5"/><circle cx="151.7" cy="567.9" r="1.5" fill="#FF4F9D" opacity="0.6"/><circle cx="1487.8" cy="450.2" r="0.9" fill="#FF4F9D" opacity="0.2"/><circle cx="533.7" cy="100.2" r="1.3" fill="#FF4F9D" opacity="0.7"/><circle cx="593.8" cy="460.8" r="1.1" fill="#FF4F9D" opacity="0.7"/><circle cx="939.5" cy="732.8" r="0.7" fill="#FF4F9D" opacity="0.3"/><circle cx="962.5" cy="210.1" r="1.6" fill="#FF4F9D" opacity="0.3"/><circle cx="1494.5" cy="156" r="1" fill="#FF4F9D" opacity="0.6"/><circle cx="982.7" cy="195.8" r="1.8" fill="#FF4F9D" opacity="0.5"/><circle cx="322.1" cy="129.4" r="2.4" fill="#FF4F9D" opacity="0.6"/><circle cx="217.6" cy="587.1" r="0.7" fill="#FF4F9D" opacity="0.4"/><circle cx="1322.3" cy="666.9" r="0.8" fill="#FF4F9D" opacity="0.5"/><circle cx="149.8" cy="434" r="0.7" fill="#FF4F9D" opacity="0.4"/><circle cx="1537.4" cy="514" r="1.6" fill="#FF4F9D" opacity="0.5"/><circle cx="847.1" cy="349" r="0.9" fill="#FF4F9D" opacity="0.6"/><circle cx="643.8" cy="179.2" r="1.6" fill="#FF4F9D" opacity="0.4"/></g>
+  <g><circle cx="1107.2" cy="225" r="162" fill="#7A6CFF" opacity=".28" filter="url(#veilshot-gallery01-glow)"/>
+    <circle cx="1067.2" cy="198" r="153" fill="#03040B"/>
+    <path d="M0 675L224 378l160 108 208 -243 208 279 192 -144 224 180 224 -261L1600 522V900H0z" fill="#080A15" stroke="#7A6CFF" stroke-opacity=".32" stroke-width="3"/>
+    <path d="M432 594q64 -117 144 0l64 162h-272z" fill="#03040B" stroke="#FF4F9D" stroke-width="3"/>
+    <circle cx="544" cy="486" r="27.2" fill="#080A15"/>
+    <path d="M592 549Q848 441 1264 333" fill="none" stroke="#FF4F9D" stroke-width="5" opacity="0.95" filter="url(#veilshot-gallery01-glow)"/>
+    <path d="M624 549l-104 -25.2 48 54" fill="none" stroke="#FF4F9D" stroke-width="4"/>
+    <path d="M1264 333l-56 -31.5m56 31.5l-6.4 49.5" stroke="#FF4F9D" stroke-width="4"/></g>
+  <rect width="832" height="900" fill="url(#veilshot-gallery01-overlay)" opacity=".5"/>
+  <path d="M56 72V31.5H160M1440 868.5H1544V828" fill="none" stroke="#FF4F9D" stroke-width="4.8" opacity=".46"/>
+</svg>

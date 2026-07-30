@@ -1,0 +1,37 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1600" height="900" viewBox="0 0 1600 900" role="img" aria-labelledby="cairnfall-hero-title cairnfall-hero-desc">
+  <title id="cairnfall-hero-title">Cairnfall original concept artwork</title>
+  <desc id="cairnfall-hero-desc">Wide Cairnfall artwork showing a tiny mountaineer beside a warm stone cairn on a fragmented floating peak in a vast alpine shelf above blue cloud seas, windblown snow and distant suspended mountains.</desc>
+  <defs>
+    <linearGradient id="cairnfall-hero-bg" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#03050B"/><stop offset=".5" stop-color="#090D1A"/><stop offset="1" stop-color="#8BD8E8" stop-opacity=".16"/></linearGradient>
+    <radialGradient id="cairnfall-hero-atmosphere"><stop stop-color="#FFB45E" stop-opacity=".2"/><stop offset="1" stop-color="#FFB45E" stop-opacity="0"/></radialGradient>
+    <radialGradient id="cairnfall-hero-sun"><stop stop-color="#FFF2B0"/><stop offset=".34" stop-color="#FFB45E"/><stop offset="1" stop-color="#8BD8E8" stop-opacity=".08"/></radialGradient>
+    <linearGradient id="cairnfall-hero-beam"><stop stop-color="#FFB45E" stop-opacity="0"/><stop offset="1" stop-color="#FFB45E"/></linearGradient>
+    <linearGradient id="cairnfall-hero-glass"><stop stop-color="#FFB45E" stop-opacity=".1"/><stop offset=".5" stop-color="#F5FBFF" stop-opacity=".65"/><stop offset="1" stop-color="#8BD8E8" stop-opacity=".18"/></linearGradient>
+    <linearGradient id="cairnfall-hero-planet" x2="1" y2="1"><stop stop-color="#FFB45E"/><stop offset=".5" stop-color="#8BD8E8"/><stop offset="1" stop-color="#111633"/></linearGradient>
+    <linearGradient id="cairnfall-hero-ghost" y2="1"><stop stop-color="#FFB45E" stop-opacity=".12"/><stop offset="1" stop-color="#8BD8E8" stop-opacity=".55"/></linearGradient>
+    <linearGradient id="cairnfall-hero-trail"><stop stop-color="#8BD8E8" stop-opacity="0"/><stop offset=".55" stop-color="#8BD8E8"/><stop offset="1" stop-color="#FFB45E"/></linearGradient>
+    <linearGradient id="cairnfall-hero-overlay"><stop stop-color="#03050B"/><stop offset="1" stop-color="#03050B" stop-opacity="0"/></linearGradient>
+    <linearGradient id="cairnfall-hero-bottom" x1="0" y1="1" x2="0" y2="0"><stop stop-color="#03050B"/><stop offset="1" stop-color="#03050B" stop-opacity="0"/></linearGradient>
+    <pattern id="cairnfall-hero-grid" width="81" height="81" patternUnits="userSpaceOnUse"><path d="M81 0H0V81" fill="none" stroke="#8BD8E8" stroke-width="1" opacity=".1"/></pattern>
+    <filter id="cairnfall-hero-glow" x="-80%" y="-80%" width="260%" height="260%"><feGaussianBlur stdDeviation="7.2" result="blur"/><feMerge><feMergeNode in="blur"/><feMergeNode in="SourceGraphic"/></feMerge></filter>
+    <filter id="cairnfall-hero-hot" x="-100%" y="-100%" width="300%" height="300%"><feGaussianBlur stdDeviation="16.2" result="blur"/><feMerge><feMergeNode in="blur"/><feMergeNode in="SourceGraphic"/></feMerge></filter>
+  </defs>
+  <rect width="1600" height="900" fill="url(#cairnfall-hero-bg)"/>
+  <rect width="1600" height="900" fill="url(#cairnfall-hero-grid)" transform="skewX(-0.20000000000000018)"/>
+  <ellipse cx="1088" cy="387" rx="832" ry="504" fill="url(#cairnfall-hero-atmosphere)"/>
+  <g opacity=".75"><circle cx="761.5" cy="253.5" r="2.4" fill="#8BD8E8" opacity="0.5"/><circle cx="1192.6" cy="606.6" r="1.8" fill="#8BD8E8" opacity="0.2"/><circle cx="624.8" cy="484.9" r="1.5" fill="#8BD8E8" opacity="0.3"/><circle cx="545.4" cy="505" r="1.7" fill="#8BD8E8" opacity="0.3"/><circle cx="781" cy="150.9" r="1.6" fill="#8BD8E8" opacity="0.4"/><circle cx="368.4" cy="562.4" r="1.7" fill="#8BD8E8" opacity="0.2"/><circle cx="1293.9" cy="414.6" r="0.7" fill="#8BD8E8" opacity="0.3"/><circle cx="1037.5" cy="480.4" r="0.8" fill="#8BD8E8" opacity="0.5"/><circle cx="1475.2" cy="674.1" r="1.2" fill="#8BD8E8" opacity="0.3"/><circle cx="224.8" cy="661.6" r="2.4" fill="#8BD8E8" opacity="0.4"/><circle cx="1541.9" cy="344.2" r="1.8" fill="#8BD8E8" opacity="0.2"/><circle cx="339.9" cy="191.2" r="1.3" fill="#8BD8E8" opacity="0.5"/><circle cx="319.1" cy="600.3" r="1.9" fill="#8BD8E8" opacity="0.7"/><circle cx="745.2" cy="233.4" r="1" fill="#8BD8E8" opacity="0.3"/><circle cx="77.9" cy="579.5" r="1.3" fill="#8BD8E8" opacity="0.3"/><circle cx="1136.4" cy="485.2" r="1.1" fill="#8BD8E8" opacity="0.2"/><circle cx="505.3" cy="511.2" r="1.7" fill="#8BD8E8" opacity="0.4"/><circle cx="806.8" cy="691.9" r="1.8" fill="#8BD8E8" opacity="0.3"/><circle cx="281.5" cy="344.5" r="2.4" fill="#8BD8E8" opacity="0.3"/><circle cx="427.2" cy="85.6" r="1.2" fill="#8BD8E8" opacity="0.6"/><circle cx="407.8" cy="198.7" r="1.4" fill="#8BD8E8" opacity="0.4"/><circle cx="860.4" cy="23.7" r="1.5" fill="#8BD8E8" opacity="0.3"/><circle cx="162.1" cy="601.8" r="1.3" fill="#8BD8E8" opacity="0.6"/><circle cx="735" cy="85.2" r="1.3" fill="#8BD8E8" opacity="0.6"/><circle cx="222.7" cy="233.5" r="1.8" fill="#8BD8E8" opacity="0.5"/><circle cx="883" cy="121.7" r="1.8" fill="#8BD8E8" opacity="0.2"/><circle cx="33" cy="456.8" r="1.4" fill="#8BD8E8" opacity="0.5"/><circle cx="650.1" cy="212.3" r="2.4" fill="#8BD8E8" opacity="0.3"/><circle cx="81.5" cy="517" r="0.8" fill="#8BD8E8" opacity="0.3"/><circle cx="1287.4" cy="492.5" r="1.3" fill="#8BD8E8" opacity="0.6"/><circle cx="54.9" cy="0.4" r="1.3" fill="#8BD8E8" opacity="0.2"/><circle cx="1445" cy="691" r="1.8" fill="#8BD8E8" opacity="0.3"/><circle cx="212.2" cy="391.1" r="0.8" fill="#8BD8E8" opacity="0.4"/><circle cx="906.2" cy="16.1" r="1.5" fill="#8BD8E8" opacity="0.2"/></g>
+  <g><circle cx="1248" cy="180" r="90" fill="#8BD8E8" opacity=".13"/>
+    <polygon points="0,711 352,306 608,522 896,144 1232,558 1600,270 1600,900 0,900" fill="#101829" stroke="#8BD8E8" stroke-opacity=".25" stroke-width="3"/>
+    <polygon points="544,594 896,144 1008,432 1120,504 832,450" fill="#CBE2E8" opacity=".55"/>
+    <polygon points="736,333 896,144 992,387 880,324" fill="#F6FCFF" opacity=".8"/>
+    <path d="M0 720 C448 612,704 828,1600 657V900H0z" fill="#070A12"/>
+    <g filter="url(#cairnfall-hero-glow)">
+      <ellipse cx="976" cy="666" rx="80" ry="19.8" fill="#FFB45E" opacity=".2"/>
+      <ellipse cx="976" cy="630" rx="57.6" ry="16.2" fill="#514B49" stroke="#FFB45E" stroke-opacity=".7"/><ellipse cx="985.6" cy="598.5" rx="49.6" ry="16.2" fill="#514B49" stroke="#FFB45E" stroke-opacity=".7"/><ellipse cx="976" cy="567" rx="41.6" ry="16.2" fill="#514B49" stroke="#FFB45E" stroke-opacity=".7"/><ellipse cx="985.6" cy="535.5" rx="33.6" ry="16.2" fill="#FFB45E" stroke="#FFB45E" stroke-opacity=".7"/>
+    </g>
+    <path d="M720 657q64 -81 128 0" fill="none" stroke="#8BD8E8" stroke-width="5"/>
+    <circle cx="784" cy="558" r="19.2" fill="#FFB45E"/>
+    <path d="M784 571.5v67.5l-40 54m40 -49.5l56 45" stroke="#EAF5F7" stroke-width="5" fill="none"/></g>
+  <rect width="832" height="900" fill="url(#cairnfall-hero-overlay)" opacity=".5"/>
+  <path d="M56 72V31.5H160M1440 868.5H1544V828" fill="none" stroke="#FFB45E" stroke-width="4.8" opacity=".46"/>
+</svg>

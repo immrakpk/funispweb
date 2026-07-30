@@ -1,0 +1,32 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="800" height="1200" viewBox="0 0 800 1200" role="img" aria-labelledby="glass-titan-cover-title glass-titan-cover-desc">
+  <title id="glass-titan-cover-title">Glass Titan original concept artwork</title>
+  <desc id="glass-titan-cover-desc">Glass Titan cover art showing a minute climber ascending the translucent shoulder of a sleeping crystal colossus against a mirror desert filled with prismatic fragments, enormous glass anatomy, and pink-blue refractions.</desc>
+  <defs>
+    <linearGradient id="glass-titan-cover-bg" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#03050B"/><stop offset=".5" stop-color="#090D1A"/><stop offset="1" stop-color="#FF8CD8" stop-opacity=".16"/></linearGradient>
+    <radialGradient id="glass-titan-cover-atmosphere"><stop stop-color="#8DF5FF" stop-opacity=".2"/><stop offset="1" stop-color="#8DF5FF" stop-opacity="0"/></radialGradient>
+    <radialGradient id="glass-titan-cover-sun"><stop stop-color="#FFF2B0"/><stop offset=".34" stop-color="#8DF5FF"/><stop offset="1" stop-color="#FF8CD8" stop-opacity=".08"/></radialGradient>
+    <linearGradient id="glass-titan-cover-beam"><stop stop-color="#8DF5FF" stop-opacity="0"/><stop offset="1" stop-color="#8DF5FF"/></linearGradient>
+    <linearGradient id="glass-titan-cover-glass"><stop stop-color="#8DF5FF" stop-opacity=".1"/><stop offset=".5" stop-color="#F5FBFF" stop-opacity=".65"/><stop offset="1" stop-color="#FF8CD8" stop-opacity=".18"/></linearGradient>
+    <linearGradient id="glass-titan-cover-planet" x2="1" y2="1"><stop stop-color="#8DF5FF"/><stop offset=".5" stop-color="#FF8CD8"/><stop offset="1" stop-color="#111633"/></linearGradient>
+    <linearGradient id="glass-titan-cover-ghost" y2="1"><stop stop-color="#8DF5FF" stop-opacity=".12"/><stop offset="1" stop-color="#FF8CD8" stop-opacity=".55"/></linearGradient>
+    <linearGradient id="glass-titan-cover-trail"><stop stop-color="#FF8CD8" stop-opacity="0"/><stop offset=".55" stop-color="#FF8CD8"/><stop offset="1" stop-color="#8DF5FF"/></linearGradient>
+    <linearGradient id="glass-titan-cover-overlay"><stop stop-color="#03050B"/><stop offset="1" stop-color="#03050B" stop-opacity="0"/></linearGradient>
+    <linearGradient id="glass-titan-cover-bottom" x1="0" y1="1" x2="0" y2="0"><stop stop-color="#03050B"/><stop offset="1" stop-color="#03050B" stop-opacity="0"/></linearGradient>
+    <pattern id="glass-titan-cover-grid" width="72" height="72" patternUnits="userSpaceOnUse"><path d="M72 0H0V72" fill="none" stroke="#8DF5FF" stroke-width="1" opacity=".1"/></pattern>
+    <filter id="glass-titan-cover-glow" x="-80%" y="-80%" width="260%" height="260%"><feGaussianBlur stdDeviation="6.4" result="blur"/><feMerge><feMergeNode in="blur"/><feMergeNode in="SourceGraphic"/></feMerge></filter>
+    <filter id="glass-titan-cover-hot" x="-100%" y="-100%" width="300%" height="300%"><feGaussianBlur stdDeviation="14.4" result="blur"/><feMerge><feMergeNode in="blur"/><feMergeNode in="SourceGraphic"/></feMerge></filter>
+  </defs>
+  <rect width="800" height="1200" fill="url(#glass-titan-cover-bg)"/>
+  <rect width="800" height="1200" fill="url(#glass-titan-cover-grid)" transform="skewX(-1.6)"/>
+  <ellipse cx="520" cy="516" rx="416" ry="672" fill="url(#glass-titan-cover-atmosphere)"/>
+  <g opacity=".75"><circle cx="414.7" cy="450.2" r="2.4" fill="#8DF5FF" opacity="0.6"/><circle cx="19.3" cy="939.9" r="1.4" fill="#8DF5FF" opacity="0.6"/><circle cx="372.7" cy="288.8" r="1.6" fill="#8DF5FF" opacity="0.2"/><circle cx="534.5" cy="278.6" r="1.5" fill="#8DF5FF" opacity="0.3"/><circle cx="580.3" cy="297.4" r="1" fill="#8DF5FF" opacity="0.4"/><circle cx="0.7" cy="284.5" r="1.3" fill="#8DF5FF" opacity="0.3"/><circle cx="531" cy="417.3" r="1" fill="#8DF5FF" opacity="0.4"/><circle cx="276" cy="637.9" r="1.2" fill="#8DF5FF" opacity="0.3"/><circle cx="226.1" cy="722.5" r="1.9" fill="#8DF5FF" opacity="0.3"/><circle cx="347.4" cy="381.8" r="2.4" fill="#8DF5FF" opacity="0.3"/><circle cx="415.6" cy="931.2" r="1.1" fill="#8DF5FF" opacity="0.4"/><circle cx="163.5" cy="476.1" r="1.5" fill="#8DF5FF" opacity="0.6"/><circle cx="190.8" cy="855.5" r="1.2" fill="#8DF5FF" opacity="0.5"/><circle cx="191.8" cy="758.5" r="1.8" fill="#8DF5FF" opacity="0.6"/><circle cx="201.9" cy="688.6" r="1.2" fill="#8DF5FF" opacity="0.2"/><circle cx="22.8" cy="268.7" r="0.9" fill="#8DF5FF" opacity="0.7"/><circle cx="99.3" cy="313.3" r="1.1" fill="#8DF5FF" opacity="0.2"/><circle cx="284.9" cy="409.9" r="1.2" fill="#8DF5FF" opacity="0.5"/><circle cx="798.6" cy="912.6" r="2.4" fill="#8DF5FF" opacity="0.6"/><circle cx="594.6" cy="804.3" r="1.1" fill="#8DF5FF" opacity="0.7"/><circle cx="233.1" cy="294.6" r="1.7" fill="#8DF5FF" opacity="0.2"/><circle cx="607.8" cy="232.4" r="1.2" fill="#8DF5FF" opacity="0.3"/></g>
+  <g><path d="M80 996L190.4 408 366.4 216 534.4 348 694.4 816 624 1080z" fill="url(#glass-titan-cover-glass)" stroke="#8DF5FF" stroke-width="5" opacity=".72"/>
+    <path d="M190.4 408L462.4 660 366.4 216M462.4 660L694.4 816M462.4 660L294.4 960" stroke="#FF8CD8" stroke-width="4" opacity=".72"/>
+    <path d="M288 864Q384 672 440 456" fill="none" stroke="#8DF5FF" stroke-width="3" stroke-dasharray="8 9"/>
+    <circle cx="360" cy="672" r="9.6" fill="#FF8CD8" filter="url(#glass-titan-cover-glow)"/>
+    <path d="M360 690v62.4m0 -42l-20 36m20 -36l22.4 24" stroke="#F6FCFF" stroke-width="4"/>
+    <path d="M406.4 288l96 84 -80 84z" fill="#050710" stroke="#FF8CD8" stroke-width="3"/>
+    <circle cx="446.4" cy="360" r="12" fill="#FF8CD8" filter="url(#glass-titan-cover-glow)"/></g>
+  <rect y="864" width="800" height="336" fill="url(#glass-titan-cover-bottom)" opacity=".56"/>
+  <path d="M28 96V42H80M720 1158H772V1104" fill="none" stroke="#8DF5FF" stroke-width="2.4" opacity=".46"/>
+</svg>

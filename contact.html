@@ -1,0 +1,234 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta name="theme-color" content="#03060a">
+    <meta name="color-scheme" content="dark">
+    <meta name="description" content="Contact FunISP for player support, press, partnerships, developer submissions, accessibility feedback, and general questions.">
+    <link rel="canonical" href="https://funisp.com/contact.html">
+    <meta property="og:type" content="website">
+    <meta property="og:site_name" content="FunISP">
+    <meta property="og:title" content="Open a Transmission — Contact FunISP">
+    <meta property="og:description" content="Reach the FunISP signal desk for support, publishing, press, partnerships, or general questions.">
+    <meta property="og:url" content="https://funisp.com/contact.html">
+    <meta property="og:image" content="https://funisp.com/images/open-graph.png">
+    <meta property="og:image:type" content="image/png">
+    <meta property="og:image:width" content="1200">
+    <meta property="og:image:height" content="630">
+    <meta property="og:image:alt" content="FunISP transmission terminal">
+    <meta name="twitter:card" content="summary_large_image">
+    <meta name="twitter:title" content="Open a Transmission — Contact FunISP">
+    <meta name="twitter:description" content="Reach the FunISP signal desk for support, publishing, press, partnerships, or general questions.">
+    <meta name="twitter:image" content="https://funisp.com/images/open-graph.png">
+    <link rel="icon" href="images/brand/favicon.svg" type="image/svg+xml">
+    <link rel="manifest" href="manifest.webmanifest">
+    <link rel="preload" href="images/backgrounds/contact-terminal.svg" as="image" type="image/svg+xml">
+    <link rel="stylesheet" href="css/reset.css">
+    <link rel="stylesheet" href="css/tokens.css">
+    <link rel="stylesheet" href="css/base.css">
+    <link rel="stylesheet" href="css/layout.css">
+    <link rel="stylesheet" href="css/components.css">
+    <link rel="stylesheet" href="css/pages.css">
+    <link rel="stylesheet" href="css/animations.css">
+    <link rel="stylesheet" href="css/responsive.css">
+    <link rel="stylesheet" href="css/accessibility.css">
+    <title>Open a Transmission — Contact FunISP</title>
+    <script type="module" src="js/app.js"></script>
+  </head>
+  <body data-page="contact">
+    <a class="skip-link" href="#main-content">Skip to main content</a>
+
+    <header class="site-header" data-site-header>
+      <nav class="site-nav shell shell--wide" aria-label="Primary">
+        <a class="brand" href="index.html" aria-label="FunISP home">
+          <img class="brand__wordmark" src="images/brand/logo.svg" width="178" height="48" alt="FunISP">
+        </a>
+        <div class="site-menu" id="site-navigation" data-nav-panel>
+          <a href="index.html">Home</a>
+          <a href="games.html">Games</a>
+          <a href="index.html#publishing">Publishing</a>
+          <a href="contact.html" aria-current="page">Contact</a>
+        </div>
+        <div class="nav-actions">
+          <button class="icon-button motion-toggle" type="button" data-motion-toggle aria-pressed="true" aria-label="Turn off ambient motion">
+            <span class="motion-toggle__glyph" aria-hidden="true"></span>
+            <span class="motion-toggle__label">Motion on</span>
+          </button>
+          <button class="icon-button nav-toggle" type="button" data-nav-toggle aria-controls="site-navigation" aria-expanded="false">
+            <span class="nav-toggle__lines" aria-hidden="true"></span>
+            <span class="sr-only">Open navigation</span>
+          </button>
+        </div>
+      </nav>
+    </header>
+
+    <main id="main-content">
+      <header class="contact-hero">
+        <div class="contact-hero__art" aria-hidden="true"></div>
+        <div class="shell shell--wide contact-hero__layout">
+          <div>
+            <p class="eyebrow">Transmission terminal / channel open</p>
+            <h1>Send a signal.<br><em>Reach a human.</em></h1>
+          </div>
+          <div class="contact-hero__status">
+            <span class="live-dot" aria-hidden="true"></span>
+            <div>
+              <strong>Signal desk online</strong>
+              <span>support@funisp.com</span>
+            </div>
+          </div>
+        </div>
+      </header>
+
+      <section class="section contact-terminal" aria-labelledby="terminal-title">
+        <div class="shell shell--wide contact-terminal__layout">
+          <div class="terminal-frame">
+            <div class="terminal-frame__bar">
+              <p><span aria-hidden="true">●</span> FunISP relay / outbound</p>
+              <span>Handled by your email provider</span>
+            </div>
+            <div class="terminal-frame__body">
+              <div>
+                <p class="eyebrow">Compose transmission</p>
+                <h2 id="terminal-title">What can we help with?</h2>
+                <p class="terminal-frame__intro">Choose a channel and prepare your message. The terminal opens your own email app; this website does not send or store the contents.</p>
+              </div>
+
+              <form id="contact-composer" class="contact-form" action="mailto:support@funisp.com" method="post" enctype="text/plain">
+                <div class="field">
+                  <label for="contact-topic">Select channel <span aria-hidden="true">*</span></label>
+                  <select id="contact-topic" name="topic" required>
+                    <option value="">Choose a message topic</option>
+                    <option value="player-support">Player support</option>
+                    <option value="bug-report">Game bug report</option>
+                    <option value="business-inquiry">Business inquiry</option>
+                    <option value="press-media">Press and media</option>
+                    <option value="developer-submission">Creator or developer submission</option>
+                    <option value="partnership">Partnership discussion</option>
+                    <option value="accessibility">Accessibility feedback</option>
+                    <option value="website-problem">Website problem</option>
+                    <option value="general">General question</option>
+                  </select>
+                </div>
+
+                <div class="contact-form__row">
+                  <div class="field">
+                    <label for="contact-name">Your name</label>
+                    <input id="contact-name" name="name" type="text" autocomplete="name" maxlength="100" placeholder="How should we address you?">
+                  </div>
+                  <div class="field">
+                    <label for="contact-email">Reply email</label>
+                    <input id="contact-email" name="email" type="email" autocomplete="email" maxlength="254" placeholder="you@example.com">
+                  </div>
+                </div>
+
+                <div class="field">
+                  <label for="contact-message">Message payload <span aria-hidden="true">*</span></label>
+                  <textarea id="contact-message" name="message" required maxlength="5000" placeholder="Include the game title, platform, and a clear description when requesting player support."></textarea>
+                  <div class="field-hint field-hint--split">
+                    <span>Plain text only. Do not include passwords or sensitive information.</span>
+                    <span data-message-count>0 / 5000</span>
+                  </div>
+                </div>
+
+                <div class="mailto-preview" data-mailto-preview aria-live="polite">
+                  <span>Outgoing subject</span>
+                  <strong>Select a channel to generate the email subject.</strong>
+                </div>
+
+                <div class="contact-form__submit">
+                  <button class="button button--primary" type="submit">Launch email client <span aria-hidden="true">↗</span></button>
+                  <p><span aria-hidden="true">ⓘ</span> No message data is transmitted to or stored by this website.</p>
+                </div>
+                <p class="form-status" data-contact-status role="status" aria-live="polite"></p>
+              </form>
+            </div>
+          </div>
+
+          <aside class="channel-guide" aria-labelledby="channel-guide-title">
+            <p class="eyebrow">Direct channels</p>
+            <h2 id="channel-guide-title">No terminal required.</h2>
+            <p>If the composer does not work with your device, email us directly or choose a prefilled subject below.</p>
+
+            <a class="direct-email" href="mailto:support@funisp.com">
+              <span>
+                <small>Primary relay</small>
+                <strong>support@funisp.com</strong>
+              </span>
+              <span aria-hidden="true">↗</span>
+            </a>
+
+            <ul class="channel-list" role="list">
+              <li>
+                <a href="mailto:support@funisp.com?subject=FunISP%20Player%20Support">
+                  <span><b>01</b><strong>Player support</strong></span>
+                  <span aria-hidden="true">→</span>
+                </a>
+              </li>
+              <li>
+                <a href="mailto:support@funisp.com?subject=FunISP%20Press%20and%20Media">
+                  <span><b>02</b><strong>Press &amp; media</strong></span>
+                  <span aria-hidden="true">→</span>
+                </a>
+              </li>
+              <li>
+                <a href="mailto:support@funisp.com?subject=FunISP%20Developer%20Submission">
+                  <span><b>03</b><strong>Developer submission</strong></span>
+                  <span aria-hidden="true">→</span>
+                </a>
+              </li>
+              <li>
+                <a href="mailto:support@funisp.com?subject=FunISP%20Accessibility%20Feedback">
+                  <span><b>04</b><strong>Accessibility feedback</strong></span>
+                  <span aria-hidden="true">→</span>
+                </a>
+              </li>
+            </ul>
+
+            <div class="response-note">
+              <span class="response-note__icon" aria-hidden="true">⌁</span>
+              <div>
+                <h3>What to expect</h3>
+                <p>Messages are reviewed as availability permits. Please include useful context; FunISP does not claim 24/7 support.</p>
+              </div>
+            </div>
+          </aside>
+        </div>
+      </section>
+    </main>
+
+    <footer class="site-footer">
+      <div class="shell shell--wide">
+        <div class="footer-grid">
+          <div class="footer-intro">
+            <a class="brand" href="index.html" aria-label="FunISP home">
+              <img class="brand__wordmark" src="images/brand/logo.svg" width="178" height="48" alt="FunISP">
+            </a>
+            <p>An emerging publisher amplifying imaginative games, unusual worlds, and reasons to play beyond the first spark.</p>
+          </div>
+          <nav class="footer-nav" aria-label="Explore">
+            <h2>Explore</h2>
+            <ul class="stack" role="list">
+              <li><a href="index.html">Home</a></li>
+              <li><a href="games.html">Games archive</a></li>
+              <li><a href="index.html#publishing">Publishing</a></li>
+            </ul>
+          </nav>
+          <nav class="footer-nav" aria-label="Contact and policies">
+            <h2>Signal desk</h2>
+            <ul class="stack" role="list">
+              <li><a href="contact.html" aria-current="page">Contact</a></li>
+              <li><a href="mailto:support@funisp.com">support@funisp.com</a></li>
+              <li><a href="privacy.html">Privacy</a></li>
+            </ul>
+          </nav>
+        </div>
+        <div class="footer-base">
+          <p>© <span data-current-year>2026</span> FunISP. All rights reserved.</p>
+          <p><span class="live-dot" aria-hidden="true"></span> Signal active. New worlds incoming.</p>
+        </div>
+      </div>
+    </footer>
+  </body>
+</html>

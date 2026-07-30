@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="560" height="128" viewBox="0 0 560 128" role="img" aria-labelledby="logo-title logo-desc">
+  <title id="logo-title">FunISP</title><desc id="logo-desc">FunISP signal portal emblem and geometric wordmark.</desc>
+  <defs><linearGradient id="logo-gradient" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#34F5FF"/><stop offset=".52" stop-color="#8E5CFF"/><stop offset="1" stop-color="#FF3EA5"/></linearGradient><filter id="logo-glow" x="-50%" y="-50%" width="200%" height="200%"><feGaussianBlur stdDeviation="2.6" result="b"/><feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge></filter></defs>
+  <g transform="translate(4)"><path d="M26 27h50l16 16v15H52v13h30v15H52v24H26z" fill="none" stroke="url(#logo-gradient)" stroke-width="8" stroke-linejoin="round" filter="url(#logo-glow)"/><path d="M89 22h13v13H89zM96 68h16v16H96zM79 95h11v11H79zM14 54h9v9H14z" fill="url(#logo-gradient)"/></g>
+  <text x="132" y="88" fill="#F5F7FF" font-family="Arial, Helvetica, sans-serif" font-size="68" font-weight="800" letter-spacing="7">FUNISP</text>
+  <path d="M136 103H520" stroke="url(#logo-gradient)" stroke-width="3"/><path d="M522 103h24" stroke="#34F5FF" stroke-width="7"/>
+</svg>

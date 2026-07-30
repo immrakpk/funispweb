@@ -1,0 +1,410 @@
+[
+  {
+    "gameId": "neon-drift-protocol",
+    "cardPrompt": "Original key art for the fictional indie game Neon Drift Protocol; a razor-low electric racing machine carving through a self-reconfiguring elevated highway; a dense midnight megacity of folding road segments, cyan lane energy, and violet tower haze; velocity, precision, controlled danger; premium painterly graphic-novel finish with crisp silhouette design, controlled palette of #35F2FF and #9B5CFF, deep black-blue negative space, sophisticated game-publishing art direction; vertical 4:5 card composition, one unmistakable focal subject in the upper two thirds, readable at thumbnail size, leave calm lower-edge space for an HTML metadata overlay, no typography in the artwork",
+    "coverPrompt": "Original key art for the fictional indie game Neon Drift Protocol; a razor-low electric racing machine carving through a self-reconfiguring elevated highway; a dense midnight megacity of folding road segments, cyan lane energy, and violet tower haze; velocity, precision, controlled danger; premium painterly graphic-novel finish with crisp silhouette design, controlled palette of #35F2FF and #9B5CFF, deep black-blue negative space, sophisticated game-publishing art direction; vertical 2:3 retail-cover composition, strong depth and iconic central silhouette, detailed environmental storytelling around the perimeter, reserve a quiet upper band for an external HTML title treatment, no embedded words",
+    "heroPrompt": "Original key art for the fictional indie game Neon Drift Protocol; a razor-low electric racing machine carving through a self-reconfiguring elevated highway; a dense midnight megacity of folding road segments, cyan lane energy, and violet tower haze; velocity, precision, controlled danger; premium painterly graphic-novel finish with crisp silhouette design, controlled palette of #35F2FF and #9B5CFF, deep black-blue negative space, sophisticated game-publishing art direction; cinematic 16:9 panoramic composition, focal action weighted to the right, generous low-detail shadow space on the left for accessible HTML headline and actions, layered atmospheric depth, no embedded words",
+    "galleryPrompts": [
+      "Original in-world cinematic for Neon Drift Protocol: the track splitting into three luminous paths around the vehicle; a dense midnight megacity of folding road segments, cyan lane energy, and violet tower haze; 16:9 environmental storytelling frame, gameplay-readable staging, velocity, precision, controlled danger, palette led by #35F2FF and #9B5CFF, no HUD, no typography",
+      "Original in-world cinematic for Neon Drift Protocol: a close chase through a tunnel assembled from airborne road panels; a dense midnight megacity of folding road segments, cyan lane energy, and violet tower haze; 16:9 alternate-angle scene, distinctive interaction and scale, velocity, precision, controlled danger, palette led by #35F2FF and #9B5CFF, no HUD, no typography"
+    ],
+    "negativePrompt": "logos, watermarks, copyrighted characters, recognizable franchise imagery, brand marks, readable text, illegible pseudo-text, generic gradient background, stock-photo look, duplicated figures, cluttered UI, excessive bloom, low contrast focal point",
+    "visualKeywords": [
+      "cyber racing",
+      "reconfiguring city",
+      "electric cyan",
+      "violet atmosphere"
+    ]
+  },
+  {
+    "gameId": "cairnfall",
+    "cardPrompt": "Original key art for the fictional indie game Cairnfall; a tiny mountaineer beside a warm stone cairn on a fragmented floating peak; a vast alpine shelf above blue cloud seas, windblown snow and distant suspended mountains; solitude, endurance, fragile warmth; premium painterly graphic-novel finish with crisp silhouette design, controlled palette of #FFB45E and #8BD8E8, deep black-blue negative space, sophisticated game-publishing art direction; vertical 4:5 card composition, one unmistakable focal subject in the upper two thirds, readable at thumbnail size, leave calm lower-edge space for an HTML metadata overlay, no typography in the artwork",
+    "coverPrompt": "Original key art for the fictional indie game Cairnfall; a tiny mountaineer beside a warm stone cairn on a fragmented floating peak; a vast alpine shelf above blue cloud seas, windblown snow and distant suspended mountains; solitude, endurance, fragile warmth; premium painterly graphic-novel finish with crisp silhouette design, controlled palette of #FFB45E and #8BD8E8, deep black-blue negative space, sophisticated game-publishing art direction; vertical 2:3 retail-cover composition, strong depth and iconic central silhouette, detailed environmental storytelling around the perimeter, reserve a quiet upper band for an external HTML title treatment, no embedded words",
+    "heroPrompt": "Original key art for the fictional indie game Cairnfall; a tiny mountaineer beside a warm stone cairn on a fragmented floating peak; a vast alpine shelf above blue cloud seas, windblown snow and distant suspended mountains; solitude, endurance, fragile warmth; premium painterly graphic-novel finish with crisp silhouette design, controlled palette of #FFB45E and #8BD8E8, deep black-blue negative space, sophisticated game-publishing art direction; cinematic 16:9 panoramic composition, focal action weighted to the right, generous low-detail shadow space on the left for accessible HTML headline and actions, layered atmospheric depth, no embedded words",
+    "galleryPrompts": [
+      "Original in-world cinematic for Cairnfall: an expedition crossing a rope line between separated mountain shelves; a vast alpine shelf above blue cloud seas, windblown snow and distant suspended mountains; 16:9 environmental storytelling frame, gameplay-readable staging, solitude, endurance, fragile warmth, palette led by #FFB45E and #8BD8E8, no HUD, no typography",
+      "Original in-world cinematic for Cairnfall: a whiteout shelter ringed by carefully stacked glowing cairns; a vast alpine shelf above blue cloud seas, windblown snow and distant suspended mountains; 16:9 alternate-angle scene, distinctive interaction and scale, solitude, endurance, fragile warmth, palette led by #FFB45E and #8BD8E8, no HUD, no typography"
+    ],
+    "negativePrompt": "logos, watermarks, copyrighted characters, recognizable franchise imagery, brand marks, readable text, illegible pseudo-text, generic gradient background, stock-photo look, duplicated figures, cluttered UI, excessive bloom, low contrast focal point",
+    "visualKeywords": [
+      "alpine survival",
+      "stone cairns",
+      "floating mountain",
+      "amber camp light"
+    ]
+  },
+  {
+    "gameId": "rippleshot",
+    "cardPrompt": "Original key art for the fictional indie game RippleShot; a luminous game disc banking across a liquid-light arena and leaving curved wakes; an abstract competitive pool suspended in a dark stadium with concentric wave architecture; clean, kinetic, playful competition; premium painterly graphic-novel finish with crisp silhouette design, controlled palette of #49F8C7 and #4F7DFF, deep black-blue negative space, sophisticated game-publishing art direction; vertical 4:5 card composition, one unmistakable focal subject in the upper two thirds, readable at thumbnail size, leave calm lower-edge space for an HTML metadata overlay, no typography in the artwork",
+    "coverPrompt": "Original key art for the fictional indie game RippleShot; a luminous game disc banking across a liquid-light arena and leaving curved wakes; an abstract competitive pool suspended in a dark stadium with concentric wave architecture; clean, kinetic, playful competition; premium painterly graphic-novel finish with crisp silhouette design, controlled palette of #49F8C7 and #4F7DFF, deep black-blue negative space, sophisticated game-publishing art direction; vertical 2:3 retail-cover composition, strong depth and iconic central silhouette, detailed environmental storytelling around the perimeter, reserve a quiet upper band for an external HTML title treatment, no embedded words",
+    "heroPrompt": "Original key art for the fictional indie game RippleShot; a luminous game disc banking across a liquid-light arena and leaving curved wakes; an abstract competitive pool suspended in a dark stadium with concentric wave architecture; clean, kinetic, playful competition; premium painterly graphic-novel finish with crisp silhouette design, controlled palette of #49F8C7 and #4F7DFF, deep black-blue negative space, sophisticated game-publishing art direction; cinematic 16:9 panoramic composition, focal action weighted to the right, generous low-detail shadow space on the left for accessible HTML headline and actions, layered atmospheric depth, no embedded words",
+    "galleryPrompts": [
+      "Original in-world cinematic for RippleShot: two players curving intersecting wake trails around geometric goals; an abstract competitive pool suspended in a dark stadium with concentric wave architecture; 16:9 environmental storytelling frame, gameplay-readable staging, clean, kinetic, playful competition, palette led by #49F8C7 and #4F7DFF, no HUD, no typography",
+      "Original in-world cinematic for RippleShot: an overhead view of a precision bank shot multiplying through rippling gates; an abstract competitive pool suspended in a dark stadium with concentric wave architecture; 16:9 alternate-angle scene, distinctive interaction and scale, clean, kinetic, playful competition, palette led by #49F8C7 and #4F7DFF, no HUD, no typography"
+    ],
+    "negativePrompt": "logos, watermarks, copyrighted characters, recognizable franchise imagery, brand marks, readable text, illegible pseudo-text, generic gradient background, stock-photo look, duplicated figures, cluttered UI, excessive bloom, low contrast focal point",
+    "visualKeywords": [
+      "liquid physics",
+      "trick shot",
+      "mint glow",
+      "kinetic sports arena"
+    ]
+  },
+  {
+    "gameId": "veilshot",
+    "cardPrompt": "Original key art for the fictional indie game Veilshot; a hooded archer threading a luminous arrow-line between towers made of shadow; a masked city beneath a living eclipse, narrow roofs and magenta light seams; secretive, elegant, tense; premium painterly graphic-novel finish with crisp silhouette design, controlled palette of #FF4F9D and #7A6CFF, deep black-blue negative space, sophisticated game-publishing art direction; vertical 4:5 card composition, one unmistakable focal subject in the upper two thirds, readable at thumbnail size, leave calm lower-edge space for an HTML metadata overlay, no typography in the artwork",
+    "coverPrompt": "Original key art for the fictional indie game Veilshot; a hooded archer threading a luminous arrow-line between towers made of shadow; a masked city beneath a living eclipse, narrow roofs and magenta light seams; secretive, elegant, tense; premium painterly graphic-novel finish with crisp silhouette design, controlled palette of #FF4F9D and #7A6CFF, deep black-blue negative space, sophisticated game-publishing art direction; vertical 2:3 retail-cover composition, strong depth and iconic central silhouette, detailed environmental storytelling around the perimeter, reserve a quiet upper band for an external HTML title treatment, no embedded words",
+    "heroPrompt": "Original key art for the fictional indie game Veilshot; a hooded archer threading a luminous arrow-line between towers made of shadow; a masked city beneath a living eclipse, narrow roofs and magenta light seams; secretive, elegant, tense; premium painterly graphic-novel finish with crisp silhouette design, controlled palette of #FF4F9D and #7A6CFF, deep black-blue negative space, sophisticated game-publishing art direction; cinematic 16:9 panoramic composition, focal action weighted to the right, generous low-detail shadow space on the left for accessible HTML headline and actions, layered atmospheric depth, no embedded words",
+    "galleryPrompts": [
+      "Original in-world cinematic for Veilshot: a glowing thread bridge suspended over a forbidden courtyard; a masked city beneath a living eclipse, narrow roofs and magenta light seams; 16:9 environmental storytelling frame, gameplay-readable staging, secretive, elegant, tense, palette led by #FF4F9D and #7A6CFF, no HUD, no typography",
+      "Original in-world cinematic for Veilshot: the archer pinning a giant moving shadow to a bell tower; a masked city beneath a living eclipse, narrow roofs and magenta light seams; 16:9 alternate-angle scene, distinctive interaction and scale, secretive, elegant, tense, palette led by #FF4F9D and #7A6CFF, no HUD, no typography"
+    ],
+    "negativePrompt": "logos, watermarks, copyrighted characters, recognizable franchise imagery, brand marks, readable text, illegible pseudo-text, generic gradient background, stock-photo look, duplicated figures, cluttered UI, excessive bloom, low contrast focal point",
+    "visualKeywords": [
+      "shadow archery",
+      "eclipsed city",
+      "light threads",
+      "magenta stealth"
+    ]
+  },
+  {
+    "gameId": "signal-orchard",
+    "cardPrompt": "Original key art for the fictional indie game Signal Orchard; an observatory gardener tending plants whose leaves are radio waveforms and tiny constellations; a gentle hilltop orchard around an old signal dish under an emerald-blue night; hopeful, curious, restorative; premium painterly graphic-novel finish with crisp silhouette design, controlled palette of #A8FF78 and #42D8FF, deep black-blue negative space, sophisticated game-publishing art direction; vertical 4:5 card composition, one unmistakable focal subject in the upper two thirds, readable at thumbnail size, leave calm lower-edge space for an HTML metadata overlay, no typography in the artwork",
+    "coverPrompt": "Original key art for the fictional indie game Signal Orchard; an observatory gardener tending plants whose leaves are radio waveforms and tiny constellations; a gentle hilltop orchard around an old signal dish under an emerald-blue night; hopeful, curious, restorative; premium painterly graphic-novel finish with crisp silhouette design, controlled palette of #A8FF78 and #42D8FF, deep black-blue negative space, sophisticated game-publishing art direction; vertical 2:3 retail-cover composition, strong depth and iconic central silhouette, detailed environmental storytelling around the perimeter, reserve a quiet upper band for an external HTML title treatment, no embedded words",
+    "heroPrompt": "Original key art for the fictional indie game Signal Orchard; an observatory gardener tending plants whose leaves are radio waveforms and tiny constellations; a gentle hilltop orchard around an old signal dish under an emerald-blue night; hopeful, curious, restorative; premium painterly graphic-novel finish with crisp silhouette design, controlled palette of #A8FF78 and #42D8FF, deep black-blue negative space, sophisticated game-publishing art direction; cinematic 16:9 panoramic composition, focal action weighted to the right, generous low-detail shadow space on the left for accessible HTML headline and actions, layered atmospheric depth, no embedded words",
+    "galleryPrompts": [
+      "Original in-world cinematic for Signal Orchard: a new signal seed opening into a constellation-shaped flower; a gentle hilltop orchard around an old signal dish under an emerald-blue night; 16:9 environmental storytelling frame, gameplay-readable staging, hopeful, curious, restorative, palette led by #A8FF78 and #42D8FF, no HUD, no typography",
+      "Original in-world cinematic for Signal Orchard: visitors sharing tea while the orchard broadcasts rings into the stars; a gentle hilltop orchard around an old signal dish under an emerald-blue night; 16:9 alternate-angle scene, distinctive interaction and scale, hopeful, curious, restorative, palette led by #A8FF78 and #42D8FF, no HUD, no typography"
+    ],
+    "negativePrompt": "logos, watermarks, copyrighted characters, recognizable franchise imagery, brand marks, readable text, illegible pseudo-text, generic gradient background, stock-photo look, duplicated figures, cluttered UI, excessive bloom, low contrast focal point",
+    "visualKeywords": [
+      "radio garden",
+      "glowing plants",
+      "cozy observatory",
+      "generative music"
+    ]
+  },
+  {
+    "gameId": "last-train-to-helix",
+    "cardPrompt": "Original key art for the fictional indie game Last Train to Helix; a brass-black night train racing along a spiral rail wrapped around a dying world; a curved planetary horizon with a red-gold final sun and impossible elevated track; melancholy momentum, cinematic farewell; premium painterly graphic-novel finish with crisp silhouette design, controlled palette of #FFCF5A and #FF625F, deep black-blue negative space, sophisticated game-publishing art direction; vertical 4:5 card composition, one unmistakable focal subject in the upper two thirds, readable at thumbnail size, leave calm lower-edge space for an HTML metadata overlay, no typography in the artwork",
+    "coverPrompt": "Original key art for the fictional indie game Last Train to Helix; a brass-black night train racing along a spiral rail wrapped around a dying world; a curved planetary horizon with a red-gold final sun and impossible elevated track; melancholy momentum, cinematic farewell; premium painterly graphic-novel finish with crisp silhouette design, controlled palette of #FFCF5A and #FF625F, deep black-blue negative space, sophisticated game-publishing art direction; vertical 2:3 retail-cover composition, strong depth and iconic central silhouette, detailed environmental storytelling around the perimeter, reserve a quiet upper band for an external HTML title treatment, no embedded words",
+    "heroPrompt": "Original key art for the fictional indie game Last Train to Helix; a brass-black night train racing along a spiral rail wrapped around a dying world; a curved planetary horizon with a red-gold final sun and impossible elevated track; melancholy momentum, cinematic farewell; premium painterly graphic-novel finish with crisp silhouette design, controlled palette of #FFCF5A and #FF625F, deep black-blue negative space, sophisticated game-publishing art direction; cinematic 16:9 panoramic composition, focal action weighted to the right, generous low-detail shadow space on the left for accessible HTML headline and actions, layered atmospheric depth, no embedded words",
+    "galleryPrompts": [
+      "Original in-world cinematic for Last Train to Helix: passenger silhouettes lit in twelve windows as the train crosses open space; a curved planetary horizon with a red-gold final sun and impossible elevated track; 16:9 environmental storytelling frame, gameplay-readable staging, melancholy momentum, cinematic farewell, palette led by #FFCF5A and #FF625F, no HUD, no typography",
+      "Original in-world cinematic for Last Train to Helix: the locomotive entering a helix station while the final sunrise collapses; a curved planetary horizon with a red-gold final sun and impossible elevated track; 16:9 alternate-angle scene, distinctive interaction and scale, melancholy momentum, cinematic farewell, palette led by #FFCF5A and #FF625F, no HUD, no typography"
+    ],
+    "negativePrompt": "logos, watermarks, copyrighted characters, recognizable franchise imagery, brand marks, readable text, illegible pseudo-text, generic gradient background, stock-photo look, duplicated figures, cluttered UI, excessive bloom, low contrast focal point",
+    "visualKeywords": [
+      "cosmic night train",
+      "spiral planet",
+      "last sunset",
+      "brass machinery"
+    ]
+  },
+  {
+    "gameId": "moonvault-keepers",
+    "cardPrompt": "Original key art for the fictional indie game Moonvault Keepers; tiny librarians defending a spherical moon archive as shelves rotate through six gravity directions; a cutaway lunar vault packed with luminous books, ladders, and drifting paper creatures; whimsical urgency, cerebral teamwork; premium painterly graphic-novel finish with crisp silhouette design, controlled palette of #E5E8FF and #9A7CFF, deep black-blue negative space, sophisticated game-publishing art direction; vertical 4:5 card composition, one unmistakable focal subject in the upper two thirds, readable at thumbnail size, leave calm lower-edge space for an HTML metadata overlay, no typography in the artwork",
+    "coverPrompt": "Original key art for the fictional indie game Moonvault Keepers; tiny librarians defending a spherical moon archive as shelves rotate through six gravity directions; a cutaway lunar vault packed with luminous books, ladders, and drifting paper creatures; whimsical urgency, cerebral teamwork; premium painterly graphic-novel finish with crisp silhouette design, controlled palette of #E5E8FF and #9A7CFF, deep black-blue negative space, sophisticated game-publishing art direction; vertical 2:3 retail-cover composition, strong depth and iconic central silhouette, detailed environmental storytelling around the perimeter, reserve a quiet upper band for an external HTML title treatment, no embedded words",
+    "heroPrompt": "Original key art for the fictional indie game Moonvault Keepers; tiny librarians defending a spherical moon archive as shelves rotate through six gravity directions; a cutaway lunar vault packed with luminous books, ladders, and drifting paper creatures; whimsical urgency, cerebral teamwork; premium painterly graphic-novel finish with crisp silhouette design, controlled palette of #E5E8FF and #9A7CFF, deep black-blue negative space, sophisticated game-publishing art direction; cinematic 16:9 panoramic composition, focal action weighted to the right, generous low-detail shadow space on the left for accessible HTML headline and actions, layered atmospheric depth, no embedded words",
+    "galleryPrompts": [
+      "Original in-world cinematic for Moonvault Keepers: keepers rotating a whole book chamber to redirect a wave of voidlings; a cutaway lunar vault packed with luminous books, ladders, and drifting paper creatures; 16:9 environmental storytelling frame, gameplay-readable staging, whimsical urgency, cerebral teamwork, palette led by #E5E8FF and #9A7CFF, no HUD, no typography",
+      "Original in-world cinematic for Moonvault Keepers: a defense line assembled from floating shelves on the moon vault ceiling; a cutaway lunar vault packed with luminous books, ladders, and drifting paper creatures; 16:9 alternate-angle scene, distinctive interaction and scale, whimsical urgency, cerebral teamwork, palette led by #E5E8FF and #9A7CFF, no HUD, no typography"
+    ],
+    "negativePrompt": "logos, watermarks, copyrighted characters, recognizable franchise imagery, brand marks, readable text, illegible pseudo-text, generic gradient background, stock-photo look, duplicated figures, cluttered UI, excessive bloom, low contrast focal point",
+    "visualKeywords": [
+      "lunar library",
+      "rotating gravity",
+      "tower defense",
+      "violet moonlight"
+    ]
+  },
+  {
+    "gameId": "static-bloom",
+    "cardPrompt": "Original key art for the fictional indie game Static Bloom; a crystalline flower-city growing outward from a tuned radio waveform; an abstract field of charcoal static, cyan frequency lines, and pink faceted architecture; meditative, precise, synesthetic; premium painterly graphic-novel finish with crisp silhouette design, controlled palette of #FF79E6 and #61F3FF, deep black-blue negative space, sophisticated game-publishing art direction; vertical 4:5 card composition, one unmistakable focal subject in the upper two thirds, readable at thumbnail size, leave calm lower-edge space for an HTML metadata overlay, no typography in the artwork",
+    "coverPrompt": "Original key art for the fictional indie game Static Bloom; a crystalline flower-city growing outward from a tuned radio waveform; an abstract field of charcoal static, cyan frequency lines, and pink faceted architecture; meditative, precise, synesthetic; premium painterly graphic-novel finish with crisp silhouette design, controlled palette of #FF79E6 and #61F3FF, deep black-blue negative space, sophisticated game-publishing art direction; vertical 2:3 retail-cover composition, strong depth and iconic central silhouette, detailed environmental storytelling around the perimeter, reserve a quiet upper band for an external HTML title treatment, no embedded words",
+    "heroPrompt": "Original key art for the fictional indie game Static Bloom; a crystalline flower-city growing outward from a tuned radio waveform; an abstract field of charcoal static, cyan frequency lines, and pink faceted architecture; meditative, precise, synesthetic; premium painterly graphic-novel finish with crisp silhouette design, controlled palette of #FF79E6 and #61F3FF, deep black-blue negative space, sophisticated game-publishing art direction; cinematic 16:9 panoramic composition, focal action weighted to the right, generous low-detail shadow space on the left for accessible HTML headline and actions, layered atmospheric depth, no embedded words",
+    "galleryPrompts": [
+      "Original in-world cinematic for Static Bloom: a frequency dial isolating one bright rhythm from dense visual noise; an abstract field of charcoal static, cyan frequency lines, and pink faceted architecture; 16:9 environmental storytelling frame, gameplay-readable staging, meditative, precise, synesthetic, palette led by #FF79E6 and #61F3FF, no HUD, no typography",
+      "Original in-world cinematic for Static Bloom: tower-like petals unfolding in synchronized rings around a solved phrase; an abstract field of charcoal static, cyan frequency lines, and pink faceted architecture; 16:9 alternate-angle scene, distinctive interaction and scale, meditative, precise, synesthetic, palette led by #FF79E6 and #61F3FF, no HUD, no typography"
+    ],
+    "negativePrompt": "logos, watermarks, copyrighted characters, recognizable franchise imagery, brand marks, readable text, illegible pseudo-text, generic gradient background, stock-photo look, duplicated figures, cluttered UI, excessive bloom, low contrast focal point",
+    "visualKeywords": [
+      "radio static",
+      "crystal bloom",
+      "waveform architecture",
+      "ambient rhythm"
+    ]
+  },
+  {
+    "gameId": "ember-circuit",
+    "cardPrompt": "Original key art for the fictional indie game Ember Circuit; a compact furnace warrior with a dangerously bright reactor heart and vented limbs; a colossal descending foundry of chains, crucibles, molten channels, and black iron; ferocious, hot, mechanical; premium painterly graphic-novel finish with crisp silhouette design, controlled palette of #FF784A and #FFD35A, deep black-blue negative space, sophisticated game-publishing art direction; vertical 4:5 card composition, one unmistakable focal subject in the upper two thirds, readable at thumbnail size, leave calm lower-edge space for an HTML metadata overlay, no typography in the artwork",
+    "coverPrompt": "Original key art for the fictional indie game Ember Circuit; a compact furnace warrior with a dangerously bright reactor heart and vented limbs; a colossal descending foundry of chains, crucibles, molten channels, and black iron; ferocious, hot, mechanical; premium painterly graphic-novel finish with crisp silhouette design, controlled palette of #FF784A and #FFD35A, deep black-blue negative space, sophisticated game-publishing art direction; vertical 2:3 retail-cover composition, strong depth and iconic central silhouette, detailed environmental storytelling around the perimeter, reserve a quiet upper band for an external HTML title treatment, no embedded words",
+    "heroPrompt": "Original key art for the fictional indie game Ember Circuit; a compact furnace warrior with a dangerously bright reactor heart and vented limbs; a colossal descending foundry of chains, crucibles, molten channels, and black iron; ferocious, hot, mechanical; premium painterly graphic-novel finish with crisp silhouette design, controlled palette of #FF784A and #FFD35A, deep black-blue negative space, sophisticated game-publishing art direction; cinematic 16:9 panoramic composition, focal action weighted to the right, generous low-detail shadow space on the left for accessible HTML headline and actions, layered atmospheric depth, no embedded words",
+    "galleryPrompts": [
+      "Original in-world cinematic for Ember Circuit: the warrior redirecting reactor heat into a blazing dash through machinery; a colossal descending foundry of chains, crucibles, molten channels, and black iron; 16:9 environmental storytelling frame, gameplay-readable staging, ferocious, hot, mechanical, palette led by #FF784A and #FFD35A, no HUD, no typography",
+      "Original in-world cinematic for Ember Circuit: a near-meltdown duel on gears above a molten crucible; a colossal descending foundry of chains, crucibles, molten channels, and black iron; 16:9 alternate-angle scene, distinctive interaction and scale, ferocious, hot, mechanical, palette led by #FF784A and #FFD35A, no HUD, no typography"
+    ],
+    "negativePrompt": "logos, watermarks, copyrighted characters, recognizable franchise imagery, brand marks, readable text, illegible pseudo-text, generic gradient background, stock-photo look, duplicated figures, cluttered UI, excessive bloom, low contrast focal point",
+    "visualKeywords": [
+      "furnace automaton",
+      "molten foundry",
+      "heat management",
+      "orange action"
+    ]
+  },
+  {
+    "gameId": "echo-harbor",
+    "cardPrompt": "Original key art for the fictional indie game Echo Harbor; a lone lighthouse projecting overlapping memories of a half-submerged village; a blue-green harbor at fog tide with warm windows, tide pools, and ghost shorelines; wistful, quiet, mysterious; premium painterly graphic-novel finish with crisp silhouette design, controlled palette of #75D9E8 and #FFB27A, deep black-blue negative space, sophisticated game-publishing art direction; vertical 4:5 card composition, one unmistakable focal subject in the upper two thirds, readable at thumbnail size, leave calm lower-edge space for an HTML metadata overlay, no typography in the artwork",
+    "coverPrompt": "Original key art for the fictional indie game Echo Harbor; a lone lighthouse projecting overlapping memories of a half-submerged village; a blue-green harbor at fog tide with warm windows, tide pools, and ghost shorelines; wistful, quiet, mysterious; premium painterly graphic-novel finish with crisp silhouette design, controlled palette of #75D9E8 and #FFB27A, deep black-blue negative space, sophisticated game-publishing art direction; vertical 2:3 retail-cover composition, strong depth and iconic central silhouette, detailed environmental storytelling around the perimeter, reserve a quiet upper band for an external HTML title treatment, no embedded words",
+    "heroPrompt": "Original key art for the fictional indie game Echo Harbor; a lone lighthouse projecting overlapping memories of a half-submerged village; a blue-green harbor at fog tide with warm windows, tide pools, and ghost shorelines; wistful, quiet, mysterious; premium painterly graphic-novel finish with crisp silhouette design, controlled palette of #75D9E8 and #FFB27A, deep black-blue negative space, sophisticated game-publishing art direction; cinematic 16:9 panoramic composition, focal action weighted to the right, generous low-detail shadow space on the left for accessible HTML headline and actions, layered atmospheric depth, no embedded words",
+    "galleryPrompts": [
+      "Original in-world cinematic for Echo Harbor: a foghorn revealing a vanished street above the water for a few seconds; a blue-green harbor at fog tide with warm windows, tide pools, and ghost shorelines; 16:9 environmental storytelling frame, gameplay-readable staging, wistful, quiet, mysterious, palette led by #75D9E8 and #FFB27A, no HUD, no typography",
+      "Original in-world cinematic for Echo Harbor: the explorer mapping voices reflected in luminous tide pools; a blue-green harbor at fog tide with warm windows, tide pools, and ghost shorelines; 16:9 alternate-angle scene, distinctive interaction and scale, wistful, quiet, mysterious, palette led by #75D9E8 and #FFB27A, no HUD, no typography"
+    ],
+    "negativePrompt": "logos, watermarks, copyrighted characters, recognizable franchise imagery, brand marks, readable text, illegible pseudo-text, generic gradient background, stock-photo look, duplicated figures, cluttered UI, excessive bloom, low contrast focal point",
+    "visualKeywords": [
+      "fog harbor",
+      "memory lighthouse",
+      "submerged village",
+      "coastal mystery"
+    ]
+  },
+  {
+    "gameId": "null-garden",
+    "cardPrompt": "Original key art for the fictional indie game Null Garden; lush impossible plants bending around a perfectly empty black sphere; a geometric research greenhouse where roots, water, and light curve around placed voids; serene, uncanny, intellectually playful; premium painterly graphic-novel finish with crisp silhouette design, controlled palette of #9CFFB0 and #6A5BFF, deep black-blue negative space, sophisticated game-publishing art direction; vertical 4:5 card composition, one unmistakable focal subject in the upper two thirds, readable at thumbnail size, leave calm lower-edge space for an HTML metadata overlay, no typography in the artwork",
+    "coverPrompt": "Original key art for the fictional indie game Null Garden; lush impossible plants bending around a perfectly empty black sphere; a geometric research greenhouse where roots, water, and light curve around placed voids; serene, uncanny, intellectually playful; premium painterly graphic-novel finish with crisp silhouette design, controlled palette of #9CFFB0 and #6A5BFF, deep black-blue negative space, sophisticated game-publishing art direction; vertical 2:3 retail-cover composition, strong depth and iconic central silhouette, detailed environmental storytelling around the perimeter, reserve a quiet upper band for an external HTML title treatment, no embedded words",
+    "heroPrompt": "Original key art for the fictional indie game Null Garden; lush impossible plants bending around a perfectly empty black sphere; a geometric research greenhouse where roots, water, and light curve around placed voids; serene, uncanny, intellectually playful; premium painterly graphic-novel finish with crisp silhouette design, controlled palette of #9CFFB0 and #6A5BFF, deep black-blue negative space, sophisticated game-publishing art direction; cinematic 16:9 panoramic composition, focal action weighted to the right, generous low-detail shadow space on the left for accessible HTML headline and actions, layered atmospheric depth, no embedded words",
+    "galleryPrompts": [
+      "Original in-world cinematic for Null Garden: roots bridging across three carefully aligned pockets of nothingness; a geometric research greenhouse where roots, water, and light curve around placed voids; 16:9 environmental storytelling frame, gameplay-readable staging, serene, uncanny, intellectually playful, palette led by #9CFFB0 and #6A5BFF, no HUD, no typography",
+      "Original in-world cinematic for Null Garden: a pollinator tracing a warped orbit through a newly solved habitat; a geometric research greenhouse where roots, water, and light curve around placed voids; 16:9 alternate-angle scene, distinctive interaction and scale, serene, uncanny, intellectually playful, palette led by #9CFFB0 and #6A5BFF, no HUD, no typography"
+    ],
+    "negativePrompt": "logos, watermarks, copyrighted characters, recognizable franchise imagery, brand marks, readable text, illegible pseudo-text, generic gradient background, stock-photo look, duplicated figures, cluttered UI, excessive bloom, low contrast focal point",
+    "visualKeywords": [
+      "impossible botany",
+      "void sphere",
+      "spatial puzzle",
+      "greenhouse geometry"
+    ]
+  },
+  {
+    "gameId": "glass-titan",
+    "cardPrompt": "Original key art for the fictional indie game Glass Titan; a minute climber ascending the translucent shoulder of a sleeping crystal colossus; a mirror desert filled with prismatic fragments, enormous glass anatomy, and pink-blue refractions; awe, vulnerability, suspended danger; premium painterly graphic-novel finish with crisp silhouette design, controlled palette of #8DF5FF and #FF8CD8, deep black-blue negative space, sophisticated game-publishing art direction; vertical 4:5 card composition, one unmistakable focal subject in the upper two thirds, readable at thumbnail size, leave calm lower-edge space for an HTML metadata overlay, no typography in the artwork",
+    "coverPrompt": "Original key art for the fictional indie game Glass Titan; a minute climber ascending the translucent shoulder of a sleeping crystal colossus; a mirror desert filled with prismatic fragments, enormous glass anatomy, and pink-blue refractions; awe, vulnerability, suspended danger; premium painterly graphic-novel finish with crisp silhouette design, controlled palette of #8DF5FF and #FF8CD8, deep black-blue negative space, sophisticated game-publishing art direction; vertical 2:3 retail-cover composition, strong depth and iconic central silhouette, detailed environmental storytelling around the perimeter, reserve a quiet upper band for an external HTML title treatment, no embedded words",
+    "heroPrompt": "Original key art for the fictional indie game Glass Titan; a minute climber ascending the translucent shoulder of a sleeping crystal colossus; a mirror desert filled with prismatic fragments, enormous glass anatomy, and pink-blue refractions; awe, vulnerability, suspended danger; premium painterly graphic-novel finish with crisp silhouette design, controlled palette of #8DF5FF and #FF8CD8, deep black-blue negative space, sophisticated game-publishing art direction; cinematic 16:9 panoramic composition, focal action weighted to the right, generous low-detail shadow space on the left for accessible HTML headline and actions, layered atmospheric depth, no embedded words",
+    "galleryPrompts": [
+      "Original in-world cinematic for Glass Titan: a fracture racing ahead of the climber across the titan's forearm; a mirror desert filled with prismatic fragments, enormous glass anatomy, and pink-blue refractions; 16:9 environmental storytelling frame, gameplay-readable staging, awe, vulnerability, suspended danger, palette led by #8DF5FF and #FF8CD8, no HUD, no typography",
+      "Original in-world cinematic for Glass Titan: the giant's faceted eye opening beneath a web of climbing lines; a mirror desert filled with prismatic fragments, enormous glass anatomy, and pink-blue refractions; 16:9 alternate-angle scene, distinctive interaction and scale, awe, vulnerability, suspended danger, palette led by #8DF5FF and #FF8CD8, no HUD, no typography"
+    ],
+    "negativePrompt": "logos, watermarks, copyrighted characters, recognizable franchise imagery, brand marks, readable text, illegible pseudo-text, generic gradient background, stock-photo look, duplicated figures, cluttered UI, excessive bloom, low contrast focal point",
+    "visualKeywords": [
+      "crystal giant",
+      "colossal climbing",
+      "mirror desert",
+      "prismatic scale"
+    ]
+  },
+  {
+    "gameId": "tiny-kingdoms-loud-wars",
+    "cardPrompt": "Original key art for the fictional indie game Tiny Kingdoms, Loud Wars; three miniature toy kingdoms charging across a kitchen table fortress made from cups and cutlery; an oversized domestic battlefield with cardboard castles, bright banners, and tumbling dice; boisterous, tactile, mischievous; premium painterly graphic-novel finish with crisp silhouette design, controlled palette of #FFD84C and #FF5B6E, deep black-blue negative space, sophisticated game-publishing art direction; vertical 4:5 card composition, one unmistakable focal subject in the upper two thirds, readable at thumbnail size, leave calm lower-edge space for an HTML metadata overlay, no typography in the artwork",
+    "coverPrompt": "Original key art for the fictional indie game Tiny Kingdoms, Loud Wars; three miniature toy kingdoms charging across a kitchen table fortress made from cups and cutlery; an oversized domestic battlefield with cardboard castles, bright banners, and tumbling dice; boisterous, tactile, mischievous; premium painterly graphic-novel finish with crisp silhouette design, controlled palette of #FFD84C and #FF5B6E, deep black-blue negative space, sophisticated game-publishing art direction; vertical 2:3 retail-cover composition, strong depth and iconic central silhouette, detailed environmental storytelling around the perimeter, reserve a quiet upper band for an external HTML title treatment, no embedded words",
+    "heroPrompt": "Original key art for the fictional indie game Tiny Kingdoms, Loud Wars; three miniature toy kingdoms charging across a kitchen table fortress made from cups and cutlery; an oversized domestic battlefield with cardboard castles, bright banners, and tumbling dice; boisterous, tactile, mischievous; premium painterly graphic-novel finish with crisp silhouette design, controlled palette of #FFD84C and #FF5B6E, deep black-blue negative space, sophisticated game-publishing art direction; cinematic 16:9 panoramic composition, focal action weighted to the right, generous low-detail shadow space on the left for accessible HTML headline and actions, layered atmospheric depth, no embedded words",
+    "galleryPrompts": [
+      "Original in-world cinematic for Tiny Kingdoms, Loud Wars: a spoon catapult launching a tiny army over a cereal-box castle; an oversized domestic battlefield with cardboard castles, bright banners, and tumbling dice; 16:9 environmental storytelling frame, gameplay-readable staging, boisterous, tactile, mischievous, palette led by #FFD84C and #FF5B6E, no HUD, no typography",
+      "Original in-world cinematic for Tiny Kingdoms, Loud Wars: four rulers negotiating around a map moments before the tabletop erupts; an oversized domestic battlefield with cardboard castles, bright banners, and tumbling dice; 16:9 alternate-angle scene, distinctive interaction and scale, boisterous, tactile, mischievous, palette led by #FFD84C and #FF5B6E, no HUD, no typography"
+    ],
+    "negativePrompt": "logos, watermarks, copyrighted characters, recognizable franchise imagery, brand marks, readable text, illegible pseudo-text, generic gradient background, stock-photo look, duplicated figures, cluttered UI, excessive bloom, low contrast focal point",
+    "visualKeywords": [
+      "miniature kingdoms",
+      "tabletop battle",
+      "household fortress",
+      "party strategy"
+    ]
+  },
+  {
+    "gameId": "orbit-chef",
+    "cardPrompt": "Original key art for the fictional indie game Orbit Chef; a cheerful cook guiding a pan and colorful ingredients through zero-gravity heat rings; a cozy orbital restaurant windowed against a striped gas giant; warm, weightless, inventive; premium painterly graphic-novel finish with crisp silhouette design, controlled palette of #FF9E5E and #63E8D5, deep black-blue negative space, sophisticated game-publishing art direction; vertical 4:5 card composition, one unmistakable focal subject in the upper two thirds, readable at thumbnail size, leave calm lower-edge space for an HTML metadata overlay, no typography in the artwork",
+    "coverPrompt": "Original key art for the fictional indie game Orbit Chef; a cheerful cook guiding a pan and colorful ingredients through zero-gravity heat rings; a cozy orbital restaurant windowed against a striped gas giant; warm, weightless, inventive; premium painterly graphic-novel finish with crisp silhouette design, controlled palette of #FF9E5E and #63E8D5, deep black-blue negative space, sophisticated game-publishing art direction; vertical 2:3 retail-cover composition, strong depth and iconic central silhouette, detailed environmental storytelling around the perimeter, reserve a quiet upper band for an external HTML title treatment, no embedded words",
+    "heroPrompt": "Original key art for the fictional indie game Orbit Chef; a cheerful cook guiding a pan and colorful ingredients through zero-gravity heat rings; a cozy orbital restaurant windowed against a striped gas giant; warm, weightless, inventive; premium painterly graphic-novel finish with crisp silhouette design, controlled palette of #FF9E5E and #63E8D5, deep black-blue negative space, sophisticated game-publishing art direction; cinematic 16:9 panoramic composition, focal action weighted to the right, generous low-detail shadow space on the left for accessible HTML headline and actions, layered atmospheric depth, no embedded words",
+    "galleryPrompts": [
+      "Original in-world cinematic for Orbit Chef: ingredients spiraling between two co-op cooks around a central stove; a cozy orbital restaurant windowed against a striped gas giant; 16:9 environmental storytelling frame, gameplay-readable staging, warm, weightless, inventive, palette led by #FF9E5E and #63E8D5, no HUD, no typography",
+      "Original in-world cinematic for Orbit Chef: alien dinner guests orbiting a tiny kitchen while a dish assembles midair; a cozy orbital restaurant windowed against a striped gas giant; 16:9 alternate-angle scene, distinctive interaction and scale, warm, weightless, inventive, palette led by #FF9E5E and #63E8D5, no HUD, no typography"
+    ],
+    "negativePrompt": "logos, watermarks, copyrighted characters, recognizable franchise imagery, brand marks, readable text, illegible pseudo-text, generic gradient background, stock-photo look, duplicated figures, cluttered UI, excessive bloom, low contrast focal point",
+    "visualKeywords": [
+      "zero gravity cooking",
+      "orbital restaurant",
+      "alien cuisine",
+      "cozy space"
+    ]
+  },
+  {
+    "gameId": "threadbound-tactics",
+    "cardPrompt": "Original key art for the fictional indie game Threadbound Tactics; storybook champions on a woven tactical grid connected by luminous fate threads; a dark embroidery battlefield surrounded by upright cards and spools of enchanted thread; thoughtful, handcrafted, consequential; premium painterly graphic-novel finish with crisp silhouette design, controlled palette of #F5C1FF and #5EE5C8, deep black-blue negative space, sophisticated game-publishing art direction; vertical 4:5 card composition, one unmistakable focal subject in the upper two thirds, readable at thumbnail size, leave calm lower-edge space for an HTML metadata overlay, no typography in the artwork",
+    "coverPrompt": "Original key art for the fictional indie game Threadbound Tactics; storybook champions on a woven tactical grid connected by luminous fate threads; a dark embroidery battlefield surrounded by upright cards and spools of enchanted thread; thoughtful, handcrafted, consequential; premium painterly graphic-novel finish with crisp silhouette design, controlled palette of #F5C1FF and #5EE5C8, deep black-blue negative space, sophisticated game-publishing art direction; vertical 2:3 retail-cover composition, strong depth and iconic central silhouette, detailed environmental storytelling around the perimeter, reserve a quiet upper band for an external HTML title treatment, no embedded words",
+    "heroPrompt": "Original key art for the fictional indie game Threadbound Tactics; storybook champions on a woven tactical grid connected by luminous fate threads; a dark embroidery battlefield surrounded by upright cards and spools of enchanted thread; thoughtful, handcrafted, consequential; premium painterly graphic-novel finish with crisp silhouette design, controlled palette of #F5C1FF and #5EE5C8, deep black-blue negative space, sophisticated game-publishing art direction; cinematic 16:9 panoramic composition, focal action weighted to the right, generous low-detail shadow space on the left for accessible HTML headline and actions, layered atmospheric depth, no embedded words",
+    "galleryPrompts": [
+      "Original in-world cinematic for Threadbound Tactics: a single red thread carrying an attack effect through three linked units; a dark embroidery battlefield surrounded by upright cards and spools of enchanted thread; 16:9 environmental storytelling frame, gameplay-readable staging, thoughtful, handcrafted, consequential, palette led by #F5C1FF and #5EE5C8, no HUD, no typography",
+      "Original in-world cinematic for Threadbound Tactics: an overhead plan of patterned unit connections across a fabric grid; a dark embroidery battlefield surrounded by upright cards and spools of enchanted thread; 16:9 alternate-angle scene, distinctive interaction and scale, thoughtful, handcrafted, consequential, palette led by #F5C1FF and #5EE5C8, no HUD, no typography"
+    ],
+    "negativePrompt": "logos, watermarks, copyrighted characters, recognizable franchise imagery, brand marks, readable text, illegible pseudo-text, generic gradient background, stock-photo look, duplicated figures, cluttered UI, excessive bloom, low contrast focal point",
+    "visualKeywords": [
+      "woven battlefield",
+      "fate threads",
+      "tactical cards",
+      "storybook strategy"
+    ]
+  },
+  {
+    "gameId": "ghost-frequency",
+    "cardPrompt": "Original key art for the fictional indie game Ghost Frequency; a midnight radio host mixing spectral waveforms as a translucent caller forms above the console; an abandoned analog studio of glowing dials, vinyl loops, rain-dark windows, and violet air; haunted, intimate, musical; premium painterly graphic-novel finish with crisp silhouette design, controlled palette of #85FFF2 and #C56BFF, deep black-blue negative space, sophisticated game-publishing art direction; vertical 4:5 card composition, one unmistakable focal subject in the upper two thirds, readable at thumbnail size, leave calm lower-edge space for an HTML metadata overlay, no typography in the artwork",
+    "coverPrompt": "Original key art for the fictional indie game Ghost Frequency; a midnight radio host mixing spectral waveforms as a translucent caller forms above the console; an abandoned analog studio of glowing dials, vinyl loops, rain-dark windows, and violet air; haunted, intimate, musical; premium painterly graphic-novel finish with crisp silhouette design, controlled palette of #85FFF2 and #C56BFF, deep black-blue negative space, sophisticated game-publishing art direction; vertical 2:3 retail-cover composition, strong depth and iconic central silhouette, detailed environmental storytelling around the perimeter, reserve a quiet upper band for an external HTML title treatment, no embedded words",
+    "heroPrompt": "Original key art for the fictional indie game Ghost Frequency; a midnight radio host mixing spectral waveforms as a translucent caller forms above the console; an abandoned analog studio of glowing dials, vinyl loops, rain-dark windows, and violet air; haunted, intimate, musical; premium painterly graphic-novel finish with crisp silhouette design, controlled palette of #85FFF2 and #C56BFF, deep black-blue negative space, sophisticated game-publishing art direction; cinematic 16:9 panoramic composition, focal action weighted to the right, generous low-detail shadow space on the left for accessible HTML headline and actions, layered atmospheric depth, no embedded words",
+    "galleryPrompts": [
+      "Original in-world cinematic for Ghost Frequency: a ghost voice resolving from layered record loops over the mixing desk; an abandoned analog studio of glowing dials, vinyl loops, rain-dark windows, and violet air; 16:9 environmental storytelling frame, gameplay-readable staging, haunted, intimate, musical, palette led by #85FFF2 and #C56BFF, no HUD, no typography",
+      "Original in-world cinematic for Ghost Frequency: the station tower broadcasting a final cyan-violet signal across a sleeping town; an abandoned analog studio of glowing dials, vinyl loops, rain-dark windows, and violet air; 16:9 alternate-angle scene, distinctive interaction and scale, haunted, intimate, musical, palette led by #85FFF2 and #C56BFF, no HUD, no typography"
+    ],
+    "negativePrompt": "logos, watermarks, copyrighted characters, recognizable franchise imagery, brand marks, readable text, illegible pseudo-text, generic gradient background, stock-photo look, duplicated figures, cluttered UI, excessive bloom, low contrast focal point",
+    "visualKeywords": [
+      "pirate radio",
+      "spectral waveform",
+      "analog console",
+      "narrative rhythm"
+    ]
+  },
+  {
+    "gameId": "chrome-caravan",
+    "cardPrompt": "Original key art for the fictional indie game Chrome Caravan; a linked convoy of modular chrome vehicles crossing magnetic orange dunes; a metallic desert storm where scrap rises into the outline of a pursuing machine predator; resourceful, exposed, relentlessly mobile; premium painterly graphic-novel finish with crisp silhouette design, controlled palette of #FFB36A and #73D8FF, deep black-blue negative space, sophisticated game-publishing art direction; vertical 4:5 card composition, one unmistakable focal subject in the upper two thirds, readable at thumbnail size, leave calm lower-edge space for an HTML metadata overlay, no typography in the artwork",
+    "coverPrompt": "Original key art for the fictional indie game Chrome Caravan; a linked convoy of modular chrome vehicles crossing magnetic orange dunes; a metallic desert storm where scrap rises into the outline of a pursuing machine predator; resourceful, exposed, relentlessly mobile; premium painterly graphic-novel finish with crisp silhouette design, controlled palette of #FFB36A and #73D8FF, deep black-blue negative space, sophisticated game-publishing art direction; vertical 2:3 retail-cover composition, strong depth and iconic central silhouette, detailed environmental storytelling around the perimeter, reserve a quiet upper band for an external HTML title treatment, no embedded words",
+    "heroPrompt": "Original key art for the fictional indie game Chrome Caravan; a linked convoy of modular chrome vehicles crossing magnetic orange dunes; a metallic desert storm where scrap rises into the outline of a pursuing machine predator; resourceful, exposed, relentlessly mobile; premium painterly graphic-novel finish with crisp silhouette design, controlled palette of #FFB36A and #73D8FF, deep black-blue negative space, sophisticated game-publishing art direction; cinematic 16:9 panoramic composition, focal action weighted to the right, generous low-detail shadow space on the left for accessible HTML headline and actions, layered atmospheric depth, no embedded words",
+    "galleryPrompts": [
+      "Original in-world cinematic for Chrome Caravan: engineers transferring a module between vehicles without stopping; a metallic desert storm where scrap rises into the outline of a pursuing machine predator; 16:9 environmental storytelling frame, gameplay-readable staging, resourceful, exposed, relentlessly mobile, palette led by #FFB36A and #73D8FF, no HUD, no typography",
+      "Original in-world cinematic for Chrome Caravan: discarded parts levitating behind the convoy to form a many-legged hunter; a metallic desert storm where scrap rises into the outline of a pursuing machine predator; 16:9 alternate-angle scene, distinctive interaction and scale, resourceful, exposed, relentlessly mobile, palette led by #FFB36A and #73D8FF, no HUD, no typography"
+    ],
+    "negativePrompt": "logos, watermarks, copyrighted characters, recognizable franchise imagery, brand marks, readable text, illegible pseudo-text, generic gradient background, stock-photo look, duplicated figures, cluttered UI, excessive bloom, low contrast focal point",
+    "visualKeywords": [
+      "modular convoy",
+      "magnetic desert",
+      "adaptive machine",
+      "chrome survival"
+    ]
+  },
+  {
+    "gameId": "mosslight-station",
+    "cardPrompt": "Original key art for the fictional indie game Mosslight Station; a tiny forest railway station relit by bioluminescent moss and lantern plants; rain-soft tracks under giant ferns, an old signal box, and a warm wooden platform; gentle, nostalgic, welcoming; premium painterly graphic-novel finish with crisp silhouette design, controlled palette of #8FFF8A and #FFD56A, deep black-blue negative space, sophisticated game-publishing art direction; vertical 4:5 card composition, one unmistakable focal subject in the upper two thirds, readable at thumbnail size, leave calm lower-edge space for an HTML metadata overlay, no typography in the artwork",
+    "coverPrompt": "Original key art for the fictional indie game Mosslight Station; a tiny forest railway station relit by bioluminescent moss and lantern plants; rain-soft tracks under giant ferns, an old signal box, and a warm wooden platform; gentle, nostalgic, welcoming; premium painterly graphic-novel finish with crisp silhouette design, controlled palette of #8FFF8A and #FFD56A, deep black-blue negative space, sophisticated game-publishing art direction; vertical 2:3 retail-cover composition, strong depth and iconic central silhouette, detailed environmental storytelling around the perimeter, reserve a quiet upper band for an external HTML title treatment, no embedded words",
+    "heroPrompt": "Original key art for the fictional indie game Mosslight Station; a tiny forest railway station relit by bioluminescent moss and lantern plants; rain-soft tracks under giant ferns, an old signal box, and a warm wooden platform; gentle, nostalgic, welcoming; premium painterly graphic-novel finish with crisp silhouette design, controlled palette of #8FFF8A and #FFD56A, deep black-blue negative space, sophisticated game-publishing art direction; cinematic 16:9 panoramic composition, focal action weighted to the right, generous low-detail shadow space on the left for accessible HTML headline and actions, layered atmospheric depth, no embedded words",
+    "galleryPrompts": [
+      "Original in-world cinematic for Mosslight Station: the first small train arriving beneath a canopy of luminous leaves; rain-soft tracks under giant ferns, an old signal box, and a warm wooden platform; 16:9 environmental storytelling frame, gameplay-readable staging, gentle, nostalgic, welcoming, palette led by #8FFF8A and #FFD56A, no HUD, no typography",
+      "Original in-world cinematic for Mosslight Station: creature passengers planting new moss around a restored signal lever; rain-soft tracks under giant ferns, an old signal box, and a warm wooden platform; 16:9 alternate-angle scene, distinctive interaction and scale, gentle, nostalgic, welcoming, palette led by #8FFF8A and #FFD56A, no HUD, no typography"
+    ],
+    "negativePrompt": "logos, watermarks, copyrighted characters, recognizable franchise imagery, brand marks, readable text, illegible pseudo-text, generic gradient background, stock-photo look, duplicated figures, cluttered UI, excessive bloom, low contrast focal point",
+    "visualKeywords": [
+      "forest railway",
+      "glowing moss",
+      "cozy restoration",
+      "night travelers"
+    ]
+  },
+  {
+    "gameId": "hexwake",
+    "cardPrompt": "Original key art for the fictional indie game Hexwake; a folded-paper fleet sailing a turquoise hexagonal sea shaped by spell cards; a graphic archipelago of inked waves, gold currents, weather sigils, and sea monsters; strategic, adventurous, tactile; premium painterly graphic-novel finish with crisp silhouette design, controlled palette of #50E3D2 and #FFCE62, deep black-blue negative space, sophisticated game-publishing art direction; vertical 4:5 card composition, one unmistakable focal subject in the upper two thirds, readable at thumbnail size, leave calm lower-edge space for an HTML metadata overlay, no typography in the artwork",
+    "coverPrompt": "Original key art for the fictional indie game Hexwake; a folded-paper fleet sailing a turquoise hexagonal sea shaped by spell cards; a graphic archipelago of inked waves, gold currents, weather sigils, and sea monsters; strategic, adventurous, tactile; premium painterly graphic-novel finish with crisp silhouette design, controlled palette of #50E3D2 and #FFCE62, deep black-blue negative space, sophisticated game-publishing art direction; vertical 2:3 retail-cover composition, strong depth and iconic central silhouette, detailed environmental storytelling around the perimeter, reserve a quiet upper band for an external HTML title treatment, no embedded words",
+    "heroPrompt": "Original key art for the fictional indie game Hexwake; a folded-paper fleet sailing a turquoise hexagonal sea shaped by spell cards; a graphic archipelago of inked waves, gold currents, weather sigils, and sea monsters; strategic, adventurous, tactile; premium painterly graphic-novel finish with crisp silhouette design, controlled palette of #50E3D2 and #FFCE62, deep black-blue negative space, sophisticated game-publishing art direction; cinematic 16:9 panoramic composition, focal action weighted to the right, generous low-detail shadow space on the left for accessible HTML headline and actions, layered atmospheric depth, no embedded words",
+    "galleryPrompts": [
+      "Original in-world cinematic for Hexwake: a storm card permanently carving a new current through the hex map; a graphic archipelago of inked waves, gold currents, weather sigils, and sea monsters; 16:9 environmental storytelling frame, gameplay-readable staging, strategic, adventurous, tactile, palette led by #50E3D2 and #FFCE62, no HUD, no typography",
+      "Original in-world cinematic for Hexwake: three paper vessels surrounding a many-tentacled ink creature; a graphic archipelago of inked waves, gold currents, weather sigils, and sea monsters; 16:9 alternate-angle scene, distinctive interaction and scale, strategic, adventurous, tactile, palette led by #50E3D2 and #FFCE62, no HUD, no typography"
+    ],
+    "negativePrompt": "logos, watermarks, copyrighted characters, recognizable franchise imagery, brand marks, readable text, illegible pseudo-text, generic gradient background, stock-photo look, duplicated figures, cluttered UI, excessive bloom, low contrast focal point",
+    "visualKeywords": [
+      "hex ocean",
+      "paper ships",
+      "nautical deckbuilder",
+      "magical currents"
+    ]
+  },
+  {
+    "gameId": "lanterns-of-the-deep",
+    "cardPrompt": "Original key art for the fictional indie game Lanterns of the Deep; a tiny submersible following living gold lanterns through monumental drowned ruins; a near-black abyss with teal columns, drifting silt, and the silhouette of a vast gentle creature; sublime, hushed, cautiously hopeful; premium painterly graphic-novel finish with crisp silhouette design, controlled palette of #70F6E2 and #FFC85C, deep black-blue negative space, sophisticated game-publishing art direction; vertical 4:5 card composition, one unmistakable focal subject in the upper two thirds, readable at thumbnail size, leave calm lower-edge space for an HTML metadata overlay, no typography in the artwork",
+    "coverPrompt": "Original key art for the fictional indie game Lanterns of the Deep; a tiny submersible following living gold lanterns through monumental drowned ruins; a near-black abyss with teal columns, drifting silt, and the silhouette of a vast gentle creature; sublime, hushed, cautiously hopeful; premium painterly graphic-novel finish with crisp silhouette design, controlled palette of #70F6E2 and #FFC85C, deep black-blue negative space, sophisticated game-publishing art direction; vertical 2:3 retail-cover composition, strong depth and iconic central silhouette, detailed environmental storytelling around the perimeter, reserve a quiet upper band for an external HTML title treatment, no embedded words",
+    "heroPrompt": "Original key art for the fictional indie game Lanterns of the Deep; a tiny submersible following living gold lanterns through monumental drowned ruins; a near-black abyss with teal columns, drifting silt, and the silhouette of a vast gentle creature; sublime, hushed, cautiously hopeful; premium painterly graphic-novel finish with crisp silhouette design, controlled palette of #70F6E2 and #FFC85C, deep black-blue negative space, sophisticated game-publishing art direction; cinematic 16:9 panoramic composition, focal action weighted to the right, generous low-detail shadow space on the left for accessible HTML headline and actions, layered atmospheric depth, no embedded words",
+    "galleryPrompts": [
+      "Original in-world cinematic for Lanterns of the Deep: lanterns revealing a complete temple only within overlapping pools of light; a near-black abyss with teal columns, drifting silt, and the silhouette of a vast gentle creature; 16:9 environmental storytelling frame, gameplay-readable staging, sublime, hushed, cautiously hopeful, palette led by #70F6E2 and #FFC85C, no HUD, no typography",
+      "Original in-world cinematic for Lanterns of the Deep: the submersible passing beneath an immense translucent sea creature; a near-black abyss with teal columns, drifting silt, and the silhouette of a vast gentle creature; 16:9 alternate-angle scene, distinctive interaction and scale, sublime, hushed, cautiously hopeful, palette led by #70F6E2 and #FFC85C, no HUD, no typography"
+    ],
+    "negativePrompt": "logos, watermarks, copyrighted characters, recognizable franchise imagery, brand marks, readable text, illegible pseudo-text, generic gradient background, stock-photo look, duplicated figures, cluttered UI, excessive bloom, low contrast focal point",
+    "visualKeywords": [
+      "deep sea ruins",
+      "living lanterns",
+      "tiny submarine",
+      "abyssal wonder"
+    ]
+  },
+  {
+    "gameId": "pocket-planet-foundry",
+    "cardPrompt": "Original key art for the fictional indie game Pocket Planet Foundry; hands assembling a tiny clockwork planet from biome wedges, gears, and miniature moons; a bright cosmic workbench scattered with brass tools and orbiting ecosystem parts; inventive, toy-like, satisfying; premium painterly graphic-novel finish with crisp silhouette design, controlled palette of #70E7FF and #FF8C72, deep black-blue negative space, sophisticated game-publishing art direction; vertical 4:5 card composition, one unmistakable focal subject in the upper two thirds, readable at thumbnail size, leave calm lower-edge space for an HTML metadata overlay, no typography in the artwork",
+    "coverPrompt": "Original key art for the fictional indie game Pocket Planet Foundry; hands assembling a tiny clockwork planet from biome wedges, gears, and miniature moons; a bright cosmic workbench scattered with brass tools and orbiting ecosystem parts; inventive, toy-like, satisfying; premium painterly graphic-novel finish with crisp silhouette design, controlled palette of #70E7FF and #FF8C72, deep black-blue negative space, sophisticated game-publishing art direction; vertical 2:3 retail-cover composition, strong depth and iconic central silhouette, detailed environmental storytelling around the perimeter, reserve a quiet upper band for an external HTML title treatment, no embedded words",
+    "heroPrompt": "Original key art for the fictional indie game Pocket Planet Foundry; hands assembling a tiny clockwork planet from biome wedges, gears, and miniature moons; a bright cosmic workbench scattered with brass tools and orbiting ecosystem parts; inventive, toy-like, satisfying; premium painterly graphic-novel finish with crisp silhouette design, controlled palette of #70E7FF and #FF8C72, deep black-blue negative space, sophisticated game-publishing art direction; cinematic 16:9 panoramic composition, focal action weighted to the right, generous low-detail shadow space on the left for accessible HTML headline and actions, layered atmospheric depth, no embedded words",
+    "galleryPrompts": [
+      "Original in-world cinematic for Pocket Planet Foundry: a newly wound planet unfolding forests and weather around its equator; a bright cosmic workbench scattered with brass tools and orbiting ecosystem parts; 16:9 environmental storytelling frame, gameplay-readable staging, inventive, toy-like, satisfying, palette led by #70E7FF and #FF8C72, no HUD, no typography",
+      "Original in-world cinematic for Pocket Planet Foundry: tiny inhabitants building a town beside visible climate gears; a bright cosmic workbench scattered with brass tools and orbiting ecosystem parts; 16:9 alternate-angle scene, distinctive interaction and scale, inventive, toy-like, satisfying, palette led by #70E7FF and #FF8C72, no HUD, no typography"
+    ],
+    "negativePrompt": "logos, watermarks, copyrighted characters, recognizable franchise imagery, brand marks, readable text, illegible pseudo-text, generic gradient background, stock-photo look, duplicated figures, cluttered UI, excessive bloom, low contrast focal point",
+    "visualKeywords": [
+      "miniature planet",
+      "clockwork ecosystem",
+      "world builder",
+      "cosmic workbench"
+    ]
+  },
+  {
+    "gameId": "skyrail-syndicate",
+    "cardPrompt": "Original key art for the fictional indie game Skyrail Syndicate; masked rail thieves leaping between airborne trains while firing new track into open sky; a vertical neon city beneath suspended rails, clouds, cables, and falling carriages; reckless, agile, exhilarating; premium painterly graphic-novel finish with crisp silhouette design, controlled palette of #4EEBFF and #FF536F, deep black-blue negative space, sophisticated game-publishing art direction; vertical 4:5 card composition, one unmistakable focal subject in the upper two thirds, readable at thumbnail size, leave calm lower-edge space for an HTML metadata overlay, no typography in the artwork",
+    "coverPrompt": "Original key art for the fictional indie game Skyrail Syndicate; masked rail thieves leaping between airborne trains while firing new track into open sky; a vertical neon city beneath suspended rails, clouds, cables, and falling carriages; reckless, agile, exhilarating; premium painterly graphic-novel finish with crisp silhouette design, controlled palette of #4EEBFF and #FF536F, deep black-blue negative space, sophisticated game-publishing art direction; vertical 2:3 retail-cover composition, strong depth and iconic central silhouette, detailed environmental storytelling around the perimeter, reserve a quiet upper band for an external HTML title treatment, no embedded words",
+    "heroPrompt": "Original key art for the fictional indie game Skyrail Syndicate; masked rail thieves leaping between airborne trains while firing new track into open sky; a vertical neon city beneath suspended rails, clouds, cables, and falling carriages; reckless, agile, exhilarating; premium painterly graphic-novel finish with crisp silhouette design, controlled palette of #4EEBFF and #FF536F, deep black-blue negative space, sophisticated game-publishing art direction; cinematic 16:9 panoramic composition, focal action weighted to the right, generous low-detail shadow space on the left for accessible HTML headline and actions, layered atmospheric depth, no embedded words",
+    "galleryPrompts": [
+      "Original in-world cinematic for Skyrail Syndicate: a thief curving a fresh rail path around a tower during a jump; a vertical neon city beneath suspended rails, clouds, cables, and falling carriages; 16:9 environmental storytelling frame, gameplay-readable staging, reckless, agile, exhilarating, palette led by #4EEBFF and #FF536F, no HUD, no typography",
+      "Original in-world cinematic for Skyrail Syndicate: two co-op crews uncoupling a stolen carriage above the city void; a vertical neon city beneath suspended rails, clouds, cables, and falling carriages; 16:9 alternate-angle scene, distinctive interaction and scale, reckless, agile, exhilarating, palette led by #4EEBFF and #FF536F, no HUD, no typography"
+    ],
+    "negativePrompt": "logos, watermarks, copyrighted characters, recognizable franchise imagery, brand marks, readable text, illegible pseudo-text, generic gradient background, stock-photo look, duplicated figures, cluttered UI, excessive bloom, low contrast focal point",
+    "visualKeywords": [
+      "airborne trains",
+      "rail heist",
+      "kinetic platforming",
+      "cyan red skyline"
+    ]
+  },
+  {
+    "gameId": "starless-courier",
+    "cardPrompt": "Original key art for the fictional indie game Starless Courier; a tiny courier craft carrying the only white beacon through a constellation with no stars; near-total blue-black space visible only through one fading ribbon of traveled light; minimal, lonely, quietly determined; premium painterly graphic-novel finish with crisp silhouette design, controlled palette of #F4F6FF and #697CFF, deep black-blue negative space, sophisticated game-publishing art direction; vertical 4:5 card composition, one unmistakable focal subject in the upper two thirds, readable at thumbnail size, leave calm lower-edge space for an HTML metadata overlay, no typography in the artwork",
+    "coverPrompt": "Original key art for the fictional indie game Starless Courier; a tiny courier craft carrying the only white beacon through a constellation with no stars; near-total blue-black space visible only through one fading ribbon of traveled light; minimal, lonely, quietly determined; premium painterly graphic-novel finish with crisp silhouette design, controlled palette of #F4F6FF and #697CFF, deep black-blue negative space, sophisticated game-publishing art direction; vertical 2:3 retail-cover composition, strong depth and iconic central silhouette, detailed environmental storytelling around the perimeter, reserve a quiet upper band for an external HTML title treatment, no embedded words",
+    "heroPrompt": "Original key art for the fictional indie game Starless Courier; a tiny courier craft carrying the only white beacon through a constellation with no stars; near-total blue-black space visible only through one fading ribbon of traveled light; minimal, lonely, quietly determined; premium painterly graphic-novel finish with crisp silhouette design, controlled palette of #F4F6FF and #697CFF, deep black-blue negative space, sophisticated game-publishing art direction; cinematic 16:9 panoramic composition, focal action weighted to the right, generous low-detail shadow space on the left for accessible HTML headline and actions, layered atmospheric depth, no embedded words",
+    "galleryPrompts": [
+      "Original in-world cinematic for Starless Courier: the courier looping its own fading path to locate a silent outpost; near-total blue-black space visible only through one fading ribbon of traveled light; 16:9 environmental storytelling frame, gameplay-readable staging, minimal, lonely, quietly determined, palette led by #F4F6FF and #697CFF, no HUD, no typography",
+      "Original in-world cinematic for Starless Courier: multiple completed delivery trails briefly forming a new constellation; near-total blue-black space visible only through one fading ribbon of traveled light; 16:9 alternate-angle scene, distinctive interaction and scale, minimal, lonely, quietly determined, palette led by #F4F6FF and #697CFF, no HUD, no typography"
+    ],
+    "negativePrompt": "logos, watermarks, copyrighted characters, recognizable franchise imagery, brand marks, readable text, illegible pseudo-text, generic gradient background, stock-photo look, duplicated figures, cluttered UI, excessive bloom, low contrast focal point",
+    "visualKeywords": [
+      "dark constellation",
+      "light trail",
+      "minimal space",
+      "arcade courier"
+    ]
+  },
+  {
+    "gameId": "circuit-familiar",
+    "cardPrompt": "Original key art for the fictional indie game Circuit Familiar; a palm-sized round robot arranging glowing command cards across a giant circuit ruin; an oversized electronic temple of copper paths, switches, and warm magical sparks; curious, clever, companionable; premium painterly graphic-novel finish with crisp silhouette design, controlled palette of #70FFD4 and #FFB65C, deep black-blue negative space, sophisticated game-publishing art direction; vertical 4:5 card composition, one unmistakable focal subject in the upper two thirds, readable at thumbnail size, leave calm lower-edge space for an HTML metadata overlay, no typography in the artwork",
+    "coverPrompt": "Original key art for the fictional indie game Circuit Familiar; a palm-sized round robot arranging glowing command cards across a giant circuit ruin; an oversized electronic temple of copper paths, switches, and warm magical sparks; curious, clever, companionable; premium painterly graphic-novel finish with crisp silhouette design, controlled palette of #70FFD4 and #FFB65C, deep black-blue negative space, sophisticated game-publishing art direction; vertical 2:3 retail-cover composition, strong depth and iconic central silhouette, detailed environmental storytelling around the perimeter, reserve a quiet upper band for an external HTML title treatment, no embedded words",
+    "heroPrompt": "Original key art for the fictional indie game Circuit Familiar; a palm-sized round robot arranging glowing command cards across a giant circuit ruin; an oversized electronic temple of copper paths, switches, and warm magical sparks; curious, clever, companionable; premium painterly graphic-novel finish with crisp silhouette design, controlled palette of #70FFD4 and #FFB65C, deep black-blue negative space, sophisticated game-publishing art direction; cinematic 16:9 panoramic composition, focal action weighted to the right, generous low-detail shadow space on the left for accessible HTML headline and actions, layered atmospheric depth, no embedded words",
+    "galleryPrompts": [
+      "Original in-world cinematic for Circuit Familiar: the familiar executing a chain of movement, mirror, and pulse commands; an oversized electronic temple of copper paths, switches, and warm magical sparks; 16:9 environmental storytelling frame, gameplay-readable staging, curious, clever, companionable, palette led by #70FFD4 and #FFB65C, no HUD, no typography",
+      "Original in-world cinematic for Circuit Familiar: a failed command sequence becoming a playful new learned behavior; an oversized electronic temple of copper paths, switches, and warm magical sparks; 16:9 alternate-angle scene, distinctive interaction and scale, curious, clever, companionable, palette led by #70FFD4 and #FFB65C, no HUD, no typography"
+    ],
+    "negativePrompt": "logos, watermarks, copyrighted characters, recognizable franchise imagery, brand marks, readable text, illegible pseudo-text, generic gradient background, stock-photo look, duplicated figures, cluttered UI, excessive bloom, low contrast focal point",
+    "visualKeywords": [
+      "tiny robot",
+      "visual programming",
+      "circuit temple",
+      "tactical puzzle"
+    ]
+  }
+]
